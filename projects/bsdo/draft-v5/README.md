@@ -20,6 +20,12 @@ Nền xanh đậm, ánh sáng dọc cạnh kính và chuyển động tập trun
 
 Bốn cửa sổ gom vào điểm sáng. Laptop hiện từ điểm đó rồi thu về khung BSDO ở tâm sáu phân hệ. Các cảnh tính năng vào thẳng giao diện. Popup doanh số có nhãn nhóm Kết quả, Bộ lọc hoặc Phân tích. Customer 360 nhấn vị trí bấm trước khi chuyển thẻ Khách hàng A về góc. Thứ tự và thời lượng của chín đoạn đọc đi theo storyboard.
 
+## CRM và chuyển cảnh
+
+CRM dùng khung tương tác của V4 trong bố cục chính diện ở V5. Khung lịch sử tích lũy Cuộc gọi, Thăm khách, Lịch làm việc, Công việc và Follow-up. Thẻ bên phải theo lời đọc và kết thúc ở Hồ sơ Khách hàng A. Bộ tạo đọc cảnh 07 của V4 để tái sử dụng lịch sử, nội dung thẻ và icon của dự án.
+
+Lớp viền kính đi trước giao diện, các cảnh tính năng lần lượt trượt từ hai hướng rồi dừng. Trong CRM, mỗi thẻ vào từ phải, hoạt động tương ứng sáng lên trong lịch sử và thẻ đi sang trái khi nhường chỗ. Chuyển động giữ giao diện chính diện. [SaaS Product Promo MOGRT – Universal Website Promo](https://app.envato.com/search/video-templates/c6117653-98f3-4b0b-9431-c7f6c85f3269?itemType=video-templates&term=saas+promo+web).
+
 ## Sửa và xuất lại
 
 - Chạy `git lfs pull` để lấy audio và video. `index.html` là composition gốc. Chín cảnh trong `compositions/` chứa giao diện HTML chỉnh sửa được. `assets/motion.js` điều khiển các chuyển động trên một timeline GSAP cho mỗi cảnh.

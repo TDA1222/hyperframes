@@ -9,6 +9,7 @@ const puppeteer = createRequire(path.join(repo, "packages/studio/package.json"))
 const layout = path.join(project, "../storyboard-v5");
 const board = JSON.parse(fs.readFileSync(path.join(layout, "detail/frames.json")));
 const fps = board.fps;
+const v4Crm = fs.readFileSync(path.join(project, "../draft-v4/compositions/scene-07.html"), "utf8");
 const seconds = (frames) => (frames / fps).toFixed(6);
 
 async function build() {
@@ -66,7 +67,7 @@ async function build() {
         ),
       };
       const scene = await page.evaluate(
-        ({ key, frames }) => {
+        ({ key, frames, crmTemplate }) => {
           const baseId = {
             "01": 4,
             "02": 8,
@@ -96,12 +97,19 @@ async function build() {
             badge.textContent = "Dữ liệu minh họa";
             base.append(badge);
           }
+          if (["04", "05", "06", "07", "08"].includes(key)) {
+            const app = base.querySelector(".app");
+            const outline = document.createElement("div");
+            outline.className = "promo-outline";
+            outline.ariaHidden = "true";
+            outline.setAttribute("data-layout-ignore", "");
+            app.before(outline);
+          }
           const overlay = base.querySelector(".screen-overlay");
           const steps =
             {
               "04": [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29],
               "05": [32, 38, 39, 40],
-              "06": [43, 44, 45, 46, 47, 48, 49],
               "07": [52, 53, 54, 55, 56],
             }[key] || [];
           if (key === "04") {
@@ -121,7 +129,7 @@ async function build() {
             const source = art(id).querySelector(".screen-overlay");
             state.append(
               ...source.querySelectorAll(
-                ".detail-focus, .screen-highlight, .crm-callout, .dashboard-callout, .customer-pick, .customer-overlay",
+                ".detail-focus, .screen-highlight, .dashboard-callout, .customer-pick, .customer-overlay",
               ),
             );
             state.querySelector(".detail-pointer")?.remove();
@@ -146,6 +154,40 @@ async function build() {
             ripple.ariaHidden = "true";
             overlay.append(pointer, ripple);
           }
+          if (key === "06") {
+            const template = document.createElement("template");
+            template.innerHTML = crmTemplate;
+            const panel = template.content
+              .querySelector("template")
+              .content.querySelector(".crm-panel");
+            const header = base.querySelector(".ui-header");
+            header.querySelector("b").textContent = "Customer 360 › CRM";
+            header.querySelector("span").textContent = "Khách hàng A";
+            base.querySelector(".ui-main").replaceChildren(header, panel);
+            overlay.remove();
+            panel
+              .querySelectorAll('[data-popup="meeting"], [data-event="meeting"]')
+              .forEach((item) => item.remove());
+            panel.querySelector(".crm-summary p").textContent = "5 hoạt động đã ghi nhận";
+            panel.querySelector('[data-event="reminder"]').textContent = "Follow-up";
+            const reminder = panel.querySelector('[data-popup="reminder"] h3');
+            reminder.lastChild.textContent = "Nhắc nhở Follow-up";
+            const body = document.createElement("div");
+            body.className = "crm-focus";
+            body.append(...panel.querySelectorAll(".crm-popup, .crm-summary"));
+            const indicator = document.createElement("p");
+            indicator.className = "crm-empty";
+            indicator.textContent = "Hoạt động chăm sóc";
+            const history = document.createElement("article");
+            history.className = "crm-popup crm-history-card";
+            const historyTitle = document.createElement("h3");
+            historyTitle.textContent = "Lịch sử tương tác";
+            const historyText = document.createElement("p");
+            historyText.textContent = "3 hoạt động đã ghi vào hồ sơ";
+            history.append(historyTitle, historyText);
+            body.append(indicator, history);
+            panel.append(body);
+          }
           if (key === "09") {
             const subtitle = base.querySelector(".outro p");
             const second = document.createElement("span");
@@ -154,7 +196,7 @@ async function build() {
           }
           return base.outerHTML;
         },
-        { key, frames },
+        { key, frames, crmTemplate: key === "06" ? v4Crm : "" },
       );
       const id = `scene-${key}`;
       fs.writeFileSync(

@@ -95,17 +95,6 @@ body,
   z-index: 2;
 }
 
-.scene .frame-06 .ui-header span {
-  visibility: hidden;
-}
-
-.scene .frame-06 .crm-callout {
-  top: 1.4%;
-  right: 2%;
-  bottom: auto;
-  padding: 0.4cqw 0.7cqw;
-}
-
 /* Deep-green stage and a bright edge separate the workspace from the background. */
 .scene .art {
   background:
@@ -386,4 +375,118 @@ body,
 .scene .sample-label {
   background: #213e32;
   color: #edf4ec;
+}
+
+.promo-outline {
+  position: absolute;
+  inset: 7% 8%;
+  border: 1px solid #a2efdf;
+  border-radius: 8px;
+  background: #73ffd817;
+  box-shadow: 0 0 20px #7cf8d75c;
+  pointer-events: none;
+}
+
+.scene .frame-08 .promo-outline {
+  inset: 24% 27%;
+}
+
+.scene .frame-06 .crm-panel {
+  display: grid;
+  grid-template-columns: 38% minmax(0, 1fr);
+  gap: 3%;
+  height: calc(100% - 4.35cqw);
+  padding-top: 2%;
+}
+
+.scene .frame-06 .crm-history {
+  margin: 0;
+  padding: 8%;
+  border: 1px solid #607d6c;
+  border-radius: 8px;
+  background: #eaf5ed;
+  color: #173c2b;
+}
+
+.scene .frame-06 .crm-panel h3 {
+  margin: 0;
+  font-size: 2.85cqw;
+  line-height: 1.22;
+}
+
+.scene .frame-06 .crm-panel p {
+  margin-top: 0.7cqw;
+  font-size: 2.05cqw;
+  color: #3a6452;
+}
+
+.scene .frame-06 .crm-events {
+  list-style: none;
+  margin: 1.8cqw 0 0 0.55cqw;
+  padding: 0 0 0 1cqw;
+  border-left: 2px solid #83c4a6;
+}
+
+.scene .frame-06 .crm-events li {
+  position: relative;
+  padding: 0.65cqw 0.35cqw 0.65cqw 0.7cqw;
+  font-size: 2.05cqw;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+.scene .frame-06 .crm-events li::before {
+  content: "";
+  position: absolute;
+  left: -1.35cqw;
+  top: calc(50% - 2.5px);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #238b5c;
+}
+
+.scene .frame-06 .crm-focus {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  color: #10392c;
+}
+
+.scene .frame-06 :is(.crm-popup, .crm-summary) {
+  position: absolute;
+  inset: 17% 3% auto 0;
+  min-height: 47%;
+  display: grid;
+  align-content: center;
+  padding: 2.6cqw 2.4cqw;
+  background: linear-gradient(137deg, #fafffc, #e1f8e9);
+  border: 1px solid #a4dfbf;
+  border-radius: 10px;
+  box-shadow: 0 0 14px #53e7bb4f;
+  color: #10392c;
+}
+
+.scene .frame-06 .crm-panel .crm-empty {
+  position: absolute;
+  inset: 25% 4% auto;
+  color: #bcdfcf;
+  font-size: 2.6cqw;
+}
+
+.scene .frame-06 .crm-popup h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.75cqw;
+}
+
+.scene .frame-06 .crm-popup .icon {
+  width: 3.1cqw;
+  height: 3.1cqw;
+  flex: 0 0 auto;
+  color: #16734f;
+}
+
+.scene .frame-06 .crm-summary {
+  border-left: 4px solid #299342;
 }

@@ -2,6 +2,7 @@
   <div id="root" data-composition-id="scene-06" data-width="640" data-height="360">
     <div class="art frame-06 detail-art">
       <div class="light"></div>
+      <div class="promo-outline" aria-hidden="true" data-layout-ignore=""></div>
       <div class="app">
         <div class="ui-screen ui-crm">
           <div class="ui-sidebar">
@@ -10,103 +11,119 @@
             ><span>Báo cáo</span>
           </div>
           <div class="ui-main">
-            <header class="ui-header"><b>CRM tích hợp</b><span>Sales Miền Nam</span></header>
-            <p class="ui-filters">Khách hàng A　·　Lịch sử tương tác</p>
-            <div class="ui-stats">
-              <div class="ui-stat"><span>Tương tác</span><b>86</b></div>
-              <div class="ui-stat"><span>Cuộc gọi</span><b>34</b></div>
-              <div class="ui-stat"><span>Thăm khách</span><b>28</b></div>
-              <div class="ui-stat"><span>Công việc</span><b>12</b></div>
-            </div>
-            <p class="ui-tabs">Hoạt động　　Lịch làm việc　　Công việc　　Follow-up</p>
-            <section class="ui-panel">
-              <h4>Danh sách hoạt động</h4>
-              <table class="ui-table">
-                <thead>
-                  <tr>
-                    <th>Hoạt động</th>
-                    <th>Ngày</th>
-                    <th>Phụ trách</th>
-                    <th>Trạng thái</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Gọi xác nhận đơn</td>
-                    <td>12/06</td>
-                    <td>Sales A</td>
-                    <td>Đã hoàn tất</td>
-                  </tr>
-                  <tr>
-                    <td>Thăm khách hàng</td>
-                    <td>15/06</td>
-                    <td>Sales A</td>
-                    <td>Đã lên lịch</td>
-                  </tr>
-                  <tr>
-                    <td>Lịch làm việc</td>
-                    <td>17/06</td>
-                    <td>Sales A</td>
-                    <td>Đã lên lịch</td>
-                  </tr>
-                  <tr>
-                    <td>Theo dõi công việc</td>
-                    <td>18/06</td>
-                    <td>Sales B</td>
-                    <td>Đang xử lý</td>
-                  </tr>
-                  <tr>
-                    <td>Follow-up</td>
-                    <td>20/06</td>
-                    <td>Sales B</td>
-                    <td>Cần thực hiện</td>
-                  </tr>
-                </tbody>
-              </table>
-            </section>
-          </div>
-        </div>
-        <div class="screen-overlay">
-          <div class="overlay-state" data-state="43">
-            <div class="screen-highlight crm-activity-region"></div>
-            <div class="glass crm-callout active-detail">
-              <strong>Cuộc gọi</strong><span>Đã ghi nhận</span>
-            </div>
-          </div>
-          <div class="overlay-state" data-state="44">
-            <div class="screen-highlight crm-activity-region"></div>
-            <div class="glass crm-callout active-detail">
-              <strong>Thăm khách hàng</strong><span>Đã hẹn ngày</span>
-            </div>
-          </div>
-          <div class="overlay-state" data-state="45">
-            <div class="screen-highlight crm-activity-region"></div>
-            <div class="glass crm-callout active-detail">
-              <strong>Lịch làm việc</strong><span>Lịch hẹn sắp tới</span>
-            </div>
-          </div>
-          <div class="overlay-state" data-state="46">
-            <div class="screen-highlight crm-activity-region"></div>
-            <div class="glass crm-callout active-detail">
-              <strong>Lịch sử tương tác</strong><span>Cuộc gọi · Thăm khách · Lịch làm việc</span>
-            </div>
-          </div>
-          <div class="overlay-state" data-state="47">
-            <div class="screen-highlight crm-activity-region"></div>
-            <div class="glass crm-callout active-detail">
-              <strong>Công việc</strong><span>Đang theo dõi</span>
-            </div>
-          </div>
-          <div class="overlay-state" data-state="48">
-            <div class="screen-highlight crm-activity-region"></div>
-            <div class="glass crm-callout active-detail">
-              <strong>Follow-up</strong><span>Việc cần làm tiếp</span>
-            </div>
-          </div>
-          <div class="overlay-state" data-state="49">
-            <div class="screen-highlight crm-customer-region"></div>
-            <div class="glass crm-callout active-detail">
-              <strong>Hồ sơ Khách hàng A</strong><span>Cuộc gọi · Thăm khách · Follow-up</span>
+            <header class="ui-header"><b>Customer 360 › CRM</b><span>Khách hàng A</span></header>
+            <div class="crm-panel">
+              <aside class="crm-history reveal">
+                <h3>Khách hàng A</h3>
+                <p>Lịch sử tương tác</p>
+                <ol class="crm-events">
+                  <li class="reveal" data-event="call">Cuộc gọi</li>
+                  <li class="reveal" data-event="visit">Thăm khách</li>
+
+                  <li class="reveal" data-event="schedule">Lịch làm việc</li>
+                  <li class="reveal" data-event="task">Công việc</li>
+                  <li class="reveal" data-event="reminder">Follow-up</li>
+                </ol>
+              </aside>
+
+              <div class="crm-focus">
+                <div class="crm-summary tile reveal">
+                  <h3>Hồ sơ Khách hàng A</h3>
+                  <p>5 hoạt động đã ghi nhận</p>
+                </div>
+                <div class="popup crm-popup reveal" data-popup="call">
+                  <h3>
+                    <svg
+                      class="icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M6 3 3 6c0 8 7 15 15 15l3-3-4-4-3 2a10 10 0 0 1-6-6l2-3-4-4Z"
+                      ></path></svg
+                    >Ghi nhận cuộc gọi
+                  </h3>
+                  <p>Nhu cầu thức ăn</p>
+                </div>
+                <div class="popup crm-popup reveal" data-popup="visit">
+                  <h3>
+                    <svg
+                      class="icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M3 6h18v15H3V6Zm4-3v5m10-5v5M3 11h18m-13 4h2m4 0h2"></path></svg
+                    >Lịch thăm khách
+                  </h3>
+                  <p>Thăm trang trại</p>
+                </div>
+                <div class="popup crm-popup reveal" data-popup="schedule">
+                  <h3>
+                    <svg
+                      class="icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M3 6h18v15H3V6Zm4-3v5m10-5v5M3 11h18m-13 4h2m4 0h2"></path></svg
+                    >Lịch làm việc
+                  </h3>
+                  <p>10:00 · Thứ Tư</p>
+                </div>
+                <div class="popup crm-popup reveal" data-popup="task">
+                  <h3>
+                    <svg
+                      class="icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M5 3h14v18H5V3Zm3 6 2 2 3-3m-5 8h8m-1-6h1"></path></svg
+                    >Theo dõi công việc
+                  </h3>
+                  <p>Cập nhật báo giá</p>
+                </div>
+                <div class="popup crm-popup reveal" data-popup="reminder">
+                  <h3>
+                    <svg
+                      class="icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M12 22a10 10 0 1 1 0-20 10 10 0 0 1 0 20Zm0-16v6l4 3"></path></svg
+                    >Nhắc nhở Follow-up
+                  </h3>
+                  <p>Xác nhận lịch giao</p>
+                </div>
+                <p class="crm-empty">Hoạt động chăm sóc</p>
+                <article class="crm-popup crm-history-card">
+                  <h3>Lịch sử tương tác</h3>
+                  <p>3 hoạt động đã ghi vào hồ sơ</p>
+                </article>
+              </div>
             </div>
           </div>
         </div>

@@ -158,19 +158,130 @@
     );
   }
 
-  function introduceApp(tl, scene) {
+  function introduceApp(tl, scene, direction = 1, duration = 0.56) {
     const app = scene.querySelector(".app");
+    const outline = scene.querySelector(".promo-outline");
+    tl.fromTo(
+      outline,
+      { x: direction * 34, scale: 0.91, opacity: 0.54 },
+      {
+        x: -direction * 13,
+        scale: 1.03,
+        opacity: 0,
+        duration: duration + 0.15,
+        ease: "power2.out",
+      },
+      0,
+    );
     tl.fromTo(
       app,
-      { opacity: 0.85, scale: 0.965, y: 11 },
+      { opacity: 0.66, scale: 0.895, x: direction * 31 },
       {
         opacity: 1,
         scale: 1,
-        y: 0,
-        ease: "power4.out",
-        duration: 0.36,
+        x: 0,
+        duration,
+        ease: "power3.out",
       },
-      0,
+      0.04,
+    );
+  }
+
+  function finishApp(tl, scene, direction, end) {
+    tl.to(
+      scene.querySelector(".app"),
+      {
+        x: 26 * direction,
+        opacity: 0.55,
+        scale: 0.97,
+        duration: 0.26,
+        ease: "power2.in",
+      },
+      end - 0.26,
+    );
+  }
+
+  function showCrm(tl, scene, time) {
+    introduceApp(tl, scene, 1, 0.64);
+    const history = scene.querySelector(".crm-history");
+    const summary = scene.querySelector(".crm-summary");
+    const placeholder = scene.querySelector(".crm-empty");
+    const entries = [
+      ["call", 43],
+      ["visit", 44],
+      ["schedule", 45],
+      ["task", 47],
+      ["reminder", 48],
+    ];
+    const historyCard = scene.querySelector(".crm-history-card");
+    const states = entries.map(([event, cue]) => ({
+      cue,
+      card: scene.querySelector('[data-popup="' + event + '"]'),
+      row: scene.querySelector('[data-event="' + event + '"]'),
+    }));
+    tl.fromTo(
+      history,
+      { x: -17, opacity: 0.5 },
+      {
+        x: 0,
+        opacity: 1,
+        duration: 0.48,
+        ease: "power4.out",
+      },
+      time(42) - 0.13,
+    );
+    tl.to(placeholder, { opacity: 0, duration: 0.23 }, time(43) - 0.09);
+    states.forEach(({ card, row, cue }, index) => {
+      const at = time(cue);
+      const next = index === 2 ? time(46) : time(states[index + 1]?.cue ?? 49);
+      tl.fromTo(
+        card,
+        { x: 18, opacity: 0, clipPath: "inset(0 0 0 18% round 10px)" },
+        {
+          x: 0,
+          opacity: 1,
+          clipPath: "inset(0 0 0 0% round 10px)",
+          duration: 0.35,
+          ease: "power4.out",
+        },
+        at,
+      );
+      tl.to(card, { x: -9, opacity: 0, duration: 0.16, ease: "power2.in" }, next - 0.16);
+      tl.fromTo(
+        row,
+        { x: 12, opacity: 0 },
+        { x: 0, opacity: 1, duration: 0.32, ease: "power3.out" },
+        at + 0.16,
+      );
+      tl.fromTo(
+        row,
+        { backgroundColor: "#cbfddc" },
+        { backgroundColor: "#eaf5ed", duration: 0.5 },
+        at + 0.16,
+      );
+    });
+    tl.fromTo(
+      historyCard,
+      { x: 18, opacity: 0 },
+      {
+        x: 0,
+        opacity: 1,
+        duration: 0.35,
+        ease: "power3.out",
+      },
+      time(46),
+    );
+    tl.to(historyCard, { x: -9, opacity: 0, duration: 0.16, ease: "power2.in" }, time(47) - 0.16);
+    tl.fromTo(
+      summary,
+      { x: 18, opacity: 0 },
+      {
+        x: 0,
+        opacity: 1,
+        duration: 0.36,
+        ease: "power3.out",
+      },
+      time(49),
     );
   }
 
@@ -252,7 +363,7 @@
   }
 
   function openCustomer(tl, scene, time) {
-    introduceApp(tl, scene);
+    introduceApp(tl, scene, -1);
     const docked = scene.querySelector(".screen-overlay > .customer-pin");
     const large = scene.querySelector('[data-state="32"] .customer-pick');
     const pointer = scene.querySelector(".video-pointer");
@@ -321,6 +432,7 @@
   }
 
   function showBenefits(tl, scene, time) {
+    introduceApp(tl, scene, 1, 0.51);
     scene.querySelectorAll(".benefits .glass").forEach((card, i) => {
       tl.fromTo(
         card,
@@ -379,12 +491,9 @@
     "03": connectModules,
     "04": showMetrics,
     "05": openCustomer,
-    "06": (tl, scene, time) => {
-      introduceApp(tl, scene);
-      sequence(tl, scene, time, 43, 49);
-    },
+    "06": showCrm,
     "07": (tl, scene, time) => {
-      introduceApp(tl, scene);
+      introduceApp(tl, scene, -1, 0.62);
       sequence(tl, scene, time, 52, 56, { offset: 0, duration: 0.13 });
     },
     "08": showBenefits,
@@ -396,8 +505,11 @@
       const id = "scene-" + key;
       const scene = document.getElementById(id).querySelector(".art");
       const { first, end, beats } = window.bsdoV5Plan[key];
-      const tl = gsap.timeline({ paused: true }).to({}, { duration: (end - first) / 30 }, 0);
+      const duration = (end - first) / 30;
+      const tl = gsap.timeline({ paused: true }).to({}, { duration }, 0);
       renderScene[key](tl, scene, (frame) => beats[frame]);
+      const exit = { "04": -1, "05": 1, "06": -1, "07": 1 }[key];
+      if (exit) finishApp(tl, scene, exit, duration);
       timelines[id] = tl;
     },
   };
