@@ -2,6 +2,9 @@
 
 ## Lượt duyệt hiện tại
 
+- [Storyboard V5 chi tiết theo lời thoại](../../deliverables/BSDO_Storyboard_V5_ChiTiet.pdf) là tài liệu duyệt mới nhất. Gồm 81 khung minh họa trong 10 phần, gồm nhịp 04B. Mỗi khung có timecode vào–ra, lời đọc nguyên văn hoặc khoảng nghỉ, bố cục và chỉ dẫn chuyển động. [Dữ liệu khung](storyboard-v5/detail/frames.json) và [nguồn trình bày](storyboard-v5/detail/index.html) nằm cùng nhánh.
+- Mốc cụm lời dựa trên bản đọc Adam nam miền Nam đang dùng. Các điểm chia trong câu lấy từ nhận dạng từ cục bộ, làm mốc tham chiếu khi dựng. Tổng 2.942 frame ở 30 fps. Kiểm tra đã đối chiếu đủ nguyên văn 27 cụm thoại, không hụt khoảng timecode từ đầu đến cuối.
+
 - [Storyboard V5](../../deliverables/BSDO_Storyboard_V5.pdf) bám thứ tự chín hình trong `hinh.docx`, gồm trang bảng màu và chín khung 16:9. [Bảng tổng quan](../../deliverables/BSDO_Storyboard_V5_Overview.jpg) và [nguồn chỉnh sửa](storyboard-v5/index.html) nằm cùng nhánh.
 - Bảng màu thương hiệu theo ảnh người dùng gửi gồm xanh chủ đạo `#299342`, xanh đậm `#005812`, xanh chanh `#00E722` và trắng `#EDF4EC`. Chín khung dùng cùng hệ màu cho tiêu đề, sidebar, thẻ, biểu đồ, đường nối và trạng thái. Gradient `#00E722 → #005812` có mẫu trên trang bìa và được dùng ở cảnh giới thiệu, cột nổi bật và cảnh kết. Đỏ đánh dấu điểm đứt kết nối.
 - Khung 02 chỉ hiện màn hình BSDO / Business Platform ở giữa, với vòng sáng xanh chanh trên nền xanh đậm. Phần giới thiệu chức năng bắt đầu ở khung 03.
@@ -24,6 +27,6 @@
 
 ## Bước tiếp theo
 
-1. Duyệt bảng màu và chín khung V5 trước khi dựng video.
+1. Duyệt storyboard V5 chi tiết theo lời thoại và các mốc hành động trước khi dựng video.
 2. Khi V5 được duyệt, dựng bản nháp 360p từ storyboard trên cùng nhánh. Chỉ xuất 1080p khi có đồng ý riêng. Video 80 giây/1080p và 99 giây/360p là các bản cũ.
 3. Trước khi đổi tài khoản, lưu source, audio, mốc dựng và kết quả kiểm tra ở đây, rồi commit và push cùng nhánh. Gói ZIP là bản chụp lúc bàn giao ban đầu.

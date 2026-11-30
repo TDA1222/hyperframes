@@ -2,6 +2,8 @@
 
 **Bắt đầu bằng [PROJECT_STATE.md](PROJECT_STATE.md), rồi đọc [START_HERE.md](START_HERE.md).**
 
+[Storyboard V5 chi tiết theo lời thoại · 81 khung](../../deliverables/BSDO_Storyboard_V5_ChiTiet.pdf) · [Nguồn storyboard chi tiết](storyboard-v5/detail/index.html)
+
 [Storyboard V5 để duyệt](../../deliverables/BSDO_Storyboard_V5.pdf) · [Tổng quan 9 khung](../../deliverables/BSDO_Storyboard_V5_Overview.jpg) · [Nguồn hình và ghi chú](storyboard-v5/index.html)
 
 [Storyboard V4 đã duyệt](approved-v4/storyboard.json) · [Word kịch bản và 24 khung hình](approved-v4/BSDO_Kich_ban_Storyboard_V4.docx)
