@@ -22,13 +22,66 @@
     tl.fromTo(breaks, { opacity: 0 }, { opacity: 1, duration: 0.25 }, time(3));
     tl.to(breaks, { opacity: 0, duration: 0.24 }, time(5));
     const center = scene.getBoundingClientRect();
-    windows.forEach((panel, i) => {
+    const gather = time(5);
+    windows.forEach((panel, index) => {
       const box = panel.getBoundingClientRect();
-      const x = center.left + center.width / 2 - box.left - box.width / 2;
-      const y = center.top + center.height * 0.5 - box.top - box.height / 2;
-      const at = time(5) + i * 0.055;
-      tl.to(panel, { x, y, scale: 0.16, opacity: 0, duration: 1.48, ease: "power3.inOut" }, at);
+      const dx = center.left + center.width / 2 - box.left - box.width / 2;
+      const dy = center.top + center.height * 0.5 - box.top - box.height / 2;
+      const progress = { value: 0 };
+      const place = gsap.quickSetter(panel, "css");
+      tl.to(
+        progress,
+        {
+          value: 1,
+          duration: 1.22,
+          ease: "power2.inOut",
+          onUpdate() {
+            const p = progress.value;
+            const arc = 0.36 * Math.sin(p * Math.PI);
+            place({
+              x: dx * p - dy * arc,
+              y: dy * p + dx * arc,
+              scale: 1 - 0.91 * p,
+              opacity: 1 - p * p,
+            });
+          },
+        },
+        gather + index * 0.09,
+      );
     });
+    const circles = scene.querySelectorAll(".gather-orbits i");
+    circles.forEach((circle, index) => {
+      const sign = index === 0 ? 1 : -1;
+      tl.fromTo(
+        circle,
+        { rotation: -38 * sign, opacity: 0, scale: 1.35 },
+        {
+          rotation: 84 * sign,
+          opacity: 0.72,
+          scale: 0.82,
+          duration: 0.92,
+          ease: "power2.inOut",
+        },
+        gather + index * 0.12,
+      );
+      tl.to(
+        circle,
+        { scale: 0.38, opacity: 0, duration: 0.49, ease: "power3.inOut" },
+        gather + 1.06,
+      );
+    });
+    const flare = scene.querySelector(".gather-beam");
+    tl.fromTo(
+      flare,
+      { scaleX: 0.05, opacity: 0 },
+      {
+        scaleX: 1,
+        opacity: 0.95,
+        duration: 0.48,
+        ease: "power3.inOut",
+      },
+      gather + 1.04,
+    );
     tl.to(scene.querySelector(".opening-title"), { opacity: 0, duration: 0.28 }, time(5) + 0.32);
     tl.fromTo(
       scene.querySelector(".merge-light"),
@@ -44,49 +97,63 @@
   }
 
   function revealLaptop(tl, scene, time) {
+    const rig = scene.querySelector(".hero-rig");
     const device = scene.querySelector(".device");
+    const stand = scene.querySelector(".stand");
+    const orbit = scene.querySelector(".hero-orbit");
+    const flare = scene.querySelector(".gather-beam");
     tl.fromTo(
-      scene.querySelector(".hero-orbit"),
-      { opacity: 0.18, scale: 0.35 },
+      flare,
+      { scaleX: 1, opacity: 0.95 },
       {
-        opacity: 1,
+        scaleX: 1.18,
+        opacity: 0,
+        duration: 0.38,
+        ease: "power2.out",
+      },
+      0,
+    );
+    tl.fromTo(
+      orbit,
+      { opacity: 0.16, scale: 0.68 },
+      {
+        opacity: 0.83,
         scale: 1,
-        duration: 1,
+        duration: 0.85,
         ease: "power3.out",
       },
       0,
     );
     tl.fromTo(
-      device,
-      { opacity: 0.32, scaleX: 0.2, scaleY: 0.065, y: 8 },
+      rig,
+      { scale: 0.37, y: 15 },
       {
-        opacity: 1,
-        scaleX: 1,
-        scaleY: 1,
+        scale: 1,
         y: 0,
+        duration: 0.92,
         ease: "power4.out",
-        duration: 0.73,
       },
       0,
     );
+    tl.fromTo(device, { opacity: 0.67 }, { opacity: 1, duration: 0.42, ease: "power2.out" }, 0);
     tl.fromTo(
-      scene.querySelector(".stand"),
-      { opacity: 0, scaleX: 0.2 },
+      stand,
+      { opacity: 0, scaleX: 0.7 },
       {
         opacity: 1,
         scaleX: 1,
-        duration: 0.47,
+        duration: 0.44,
         ease: "power3.out",
       },
-      0.24,
+      0.25,
     );
     tl.fromTo(
       scene.querySelector(".wordmark"),
-      { opacity: 0, y: 6 },
+      { opacity: 0, y: 5 },
       {
         opacity: 1,
         y: 0,
-        duration: 0.42,
+        duration: 0.38,
         ease: "power3.out",
       },
       time(7),
@@ -94,27 +161,26 @@
     const beam = scene.querySelector(".beam");
     tl.fromTo(
       beam,
-      { opacity: 0.34, rotation: -8 },
+      { opacity: 0.38, rotation: -6 },
       {
-        opacity: 0.93,
-        rotation: 8,
+        opacity: 0.72,
+        rotation: 7,
         ease: "power2.inOut",
-        duration: 1,
+        duration: 1.63,
       },
-      time(8),
+      time(8) + 0.27,
     );
-    tl.to(beam, { opacity: 0.45, duration: 0.7, ease: "power2.out" }, time(9));
-    const fold = tl.duration() - 0.56;
-    tl.to(device, { scale: 0.59, y: 15, duration: 0.55, ease: "power3.inOut" }, fold);
     tl.to(
-      scene.querySelectorAll(".stand, .hero-floor"),
-      {
-        opacity: 0,
-        duration: 0.32,
-        ease: "power2.in",
-      },
-      fold,
+      rig,
+      { scale: 1.26, x: -10, y: -5, duration: 1.64, ease: "power2.inOut" },
+      time(8) + 0.28,
     );
+    tl.to(beam, { opacity: 0.42, duration: 0.72, ease: "power2.out" }, time(9) + 0.12);
+
+    const fold = tl.duration() - 0.74;
+    tl.to(stand, { opacity: 0, duration: 0.36, ease: "power2.in" }, fold);
+    tl.to(rig, { scale: 0.59, x: 0, y: 15, duration: 0.72, ease: "power3.inOut" }, fold);
+    tl.to(scene.querySelector(".hero-floor"), { opacity: 0, duration: 0.38 }, fold);
   }
 
   function connectModules(tl, scene, time) {
@@ -485,6 +551,52 @@
     );
   }
 
+  function showDashboard(tl, scene, time) {
+    introduceApp(tl, scene, -1, 0.68);
+    const app = scene.querySelector(".app");
+    const stats = scene.querySelectorAll(".ui-main > .ui-stats > .ui-stat");
+    const visuals = scene.querySelectorAll(".ui-main > .ui-dashboard-charts > .ui-panel");
+    const table = scene.querySelector(".ui-main > .ui-panel");
+    tl.fromTo(
+      stats,
+      { opacity: 0, y: 9 },
+      {
+        opacity: 1,
+        y: 0,
+        stagger: 0.11,
+        duration: 0.47,
+        ease: "power3.out",
+      },
+      time(51) - 0.12,
+    );
+    tl.fromTo(
+      visuals,
+      { opacity: 0, y: 12 },
+      {
+        opacity: 1,
+        y: 0,
+        stagger: 0.11,
+        duration: 0.51,
+        ease: "power3.out",
+      },
+      time(51) + 0.32,
+    );
+    tl.fromTo(
+      table,
+      { opacity: 0, y: 10 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 0.46,
+        ease: "power3.out",
+      },
+      time(51) + 0.67,
+    );
+    tl.to(app, { scale: 1.06, x: -12, duration: 0.98, ease: "power2.inOut" }, time(52) - 0.26);
+    tl.to(app, { scale: 1, x: 0, duration: 0.72, ease: "power2.inOut" }, time(54) - 0.21);
+    sequence(tl, scene, time, 52, 56, { offset: 0, duration: 0.13 });
+  }
+
   const renderScene = {
     "01": openWindows,
     "02": revealLaptop,
@@ -492,10 +604,7 @@
     "04": showMetrics,
     "05": openCustomer,
     "06": showCrm,
-    "07": (tl, scene, time) => {
-      introduceApp(tl, scene, -1, 0.62);
-      sequence(tl, scene, time, 52, 56, { offset: 0, duration: 0.13 });
-    },
+    "07": showDashboard,
     "08": showBenefits,
     "09": signOff,
   };

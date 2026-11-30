@@ -26,6 +26,12 @@ CRM dùng khung tương tác của V4 trong bố cục chính diện ở V5. Khu
 
 Lớp viền kính đi trước giao diện, các cảnh tính năng lần lượt trượt từ hai hướng rồi dừng. Trong CRM, mỗi thẻ vào từ phải, hoạt động tương ứng sáng lên trong lịch sử và thẻ đi sang trái khi nhường chỗ. Chuyển động giữ giao diện chính diện. [SaaS Product Promo MOGRT – Universal Website Promo](https://app.envato.com/search/video-templates/c6117653-98f3-4b0b-9431-c7f6c85f3269?itemType=video-templates&term=saas+promo+web).
 
+## Màu sáng và nhịp chuyển động mới
+
+Nền xanh sáng, giao diện trắng và tiêu đề đậm tham chiếu ảnh bìa video trên trang Resident. [Video Resident](https://www.youtube.com/watch?v=jpfFKQh3cTM) · [Trang chính chủ](https://resident.vn/).
+
+Bốn cửa sổ gom theo cung cong khi các vòng sáng quay vào một tâm. Vệt sáng ngang nối từ khung cuối của cảnh 01 sang khung đầu cảnh 02. Cách gom và nối cảnh tham chiếu đoạn 00:19–00:28 của mẫu Envato. Laptop tiến gần theo một chuyển động chung cho màn hình và chân máy. Dashboard mở khung trước, sau đó lần lượt hiện KPI, biểu đồ và bảng theo nhịp trong đoạn 00:06–00:11 của mẫu. [Animated SaaS Product Promo](https://app.envato.com/search/video-templates/340eda1b-01e0-4ce5-89d2-e6b2160d0db9?itemType=video-templates&term=saas+promo+web).
+
 ## Sửa và xuất lại
 
 - Chạy `git lfs pull` để lấy audio và video. `index.html` là composition gốc. Chín cảnh trong `compositions/` chứa giao diện HTML chỉnh sửa được. `assets/motion.js` điều khiển các chuyển động trên một timeline GSAP cho mỗi cảnh.

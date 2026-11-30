@@ -6,7 +6,7 @@ body,
   height: 360px;
   margin: 0;
   overflow: hidden;
-  background: #092c17;
+  background: #dff7db;
 }
 
 .scene,
@@ -95,28 +95,38 @@ body,
   z-index: 2;
 }
 
-/* Deep-green stage and a bright edge separate the workspace from the background. */
+/* A bright presentation stage behind the front-facing BSDO screens. */
 .scene .art {
   background:
-    radial-gradient(ellipse at 50% 112%, #117946 0%, transparent 55%),
-    radial-gradient(ellipse at 47% 70%, #145735 0%, transparent 65%),
-    linear-gradient(155deg, #0b281d, #061510 80%);
+    radial-gradient(ellipse at 24% 14%, #f4fff0 0%, transparent 54%),
+    linear-gradient(135deg, #dcf9d8, #a8e8a4 60%, #6ed784);
 }
 .scene .art:not(.frame-01, .frame-02)::before {
-  opacity: 0.2;
+  opacity: 0.17;
 }
 .scene .art > .light {
-  opacity: 0.21;
+  opacity: 0.44;
+}
+.scene .art::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle, #00581226 1px, transparent 1.4px) 0 0 / 8px 8px;
+  mask-image: radial-gradient(ellipse at 92% 4%, #000 6%, transparent 48%);
 }
 .scene .frame-01,
 .scene .frame-02 {
-  background: radial-gradient(ellipse at 50% 68%, #15653d 0, transparent 57%), #071a13;
+  background:
+    radial-gradient(ellipse at 62% 35%, #c8ffbe 0, transparent 56%),
+    linear-gradient(130deg, #83dc83, #31ae59);
 }
 .scene .frame-01 .fragment {
   width: 29%;
   padding: 0.95cqw;
   border-radius: 0.85cqw;
-  box-shadow: 0 7px 19px #0005;
+  box-shadow: 0 7px 19px #115a333b;
 }
 .scene .frame-01 .fragment strong {
   padding: 0.6cqw;
@@ -144,25 +154,26 @@ body,
   width: max-content;
   background: transparent;
   padding: 0;
-  font-size: 3.9cqw;
-  letter-spacing: 0.02em;
+  color: #083f25;
+  font-size: 4.7cqw;
+  font-weight: 800;
+  letter-spacing: -0.025em;
 }
 .scene .frame-01 .merge-light {
   inset: 34% 26% 29%;
   background: radial-gradient(ellipse, #f5fff3 0, #54ff76 17%, #18ba57aa 34%, transparent 66%);
 }
 .scene .frame-02 .device {
-  border-color: #a1fabe;
+  border-color: #16382a;
   box-shadow:
-    0 0 6px #8efeb4,
-    0 0 25px #30f1688f,
-    0 15px 30px #071b15a8;
+    0 0 1px 1px #2a7953,
+    0 16px 32px #0950314f;
   background:
     linear-gradient(148deg, transparent 40%, #e7fff180 41% 47%, transparent 48%),
     radial-gradient(ellipse at 45% 32%, #fff, #e1f5e8 76%, #a0d5ad);
 }
 .scene .frame-02 .hero-floor {
-  opacity: 0.53;
+  opacity: 0.37;
 }
 .scene .frame-03 .modules .glass {
   --tile-accent: #298447;
@@ -284,7 +295,9 @@ body,
 }
 
 .scene .frame-09 {
-  background: radial-gradient(ellipse at 50% 40%, #164d33, #071c15 68%);
+  background:
+    radial-gradient(ellipse at 50% 43%, #aaff9d 6%, transparent 68%),
+    linear-gradient(135deg, #67d87b, #2c9d62);
 }
 .scene .frame-09 .light {
   opacity: 0.32;
@@ -300,7 +313,7 @@ body,
   background: none;
 }
 .scene .frame-09 .outro :is(.wordmark, p) {
-  color: #f1fff1;
+  color: #073d25;
 }
 
 .scene .frame-04 [data-state="19"] .detail-value {
@@ -308,13 +321,11 @@ body,
 }
 
 .scene .frame-03 .core {
-  border-color: #8ae6a7;
-  box-shadow:
-    0 0 4px #b8ffd2,
-    0 0 25px #31df737d;
+  border-color: #3c895c;
+  box-shadow: 0 5px 18px #22804d4a;
 }
 .scene .frame-03 .module-links {
-  stroke: #7bffa7;
+  stroke: #157b46;
 }
 .scene .frame-05 .customer-pick .glass {
   box-shadow:
@@ -322,68 +333,74 @@ body,
     0 5px 16px #1338224d;
 }
 .scene .frame-08 .app {
-  box-shadow:
-    0 0 4px #8efeb4,
-    0 0 22px #2de47159,
-    0 10px 26px #061611a6;
+  box-shadow: 0 8px 23px #07592e52;
 }
 
 .scene .ui-screen {
-  background: #102d23;
-  color: #edf4ec;
+  background: #f7fcf7;
+  color: #143c29;
 }
 .scene .ui-sidebar {
-  background: linear-gradient(155deg, #164b37, #0b261d);
+  background: linear-gradient(155deg, #18743d, #005812);
+}
+.scene .ui-sidebar .ui-selected {
+  border-left: 3px solid #00e722;
+  background: #edf4ec;
 }
 .scene .ui-header {
-  border-color: #345b4a;
+  border-color: #b4d7b9;
+}
+.scene .ui-header b {
+  color: #094929;
+  font-size: 3.2cqw;
+  font-weight: 800;
 }
 .scene .ui-header span,
 .scene .ui-profile-name small,
 .scene .ui-plot-labels {
-  color: #b9dfc9;
+  color: #356145;
 }
 .scene .ui-filters,
 .scene .ui-tabs,
 .scene .ui-table th,
 .scene .ui-status {
-  background: #234839;
-  color: #e1f6e7;
+  background: #e4f5e4;
+  color: #185537;
 }
 .scene .ui-tabs {
-  border-color: #517a65;
+  border-color: #94c6a4;
 }
 .scene .ui-panel,
 .scene .ui-stat,
 .scene .ui-customer-profile {
-  background: #1b3c2f;
-  border-color: #385f4b;
+  background: #fff;
+  border-color: #cce4d0;
 }
 .scene .ui-stat b {
-  color: #ceffc7;
+  color: #005812;
 }
 .scene .ui-table :is(th, td) {
-  border-color: #365a47;
+  border-color: #d5e7d8;
 }
 .scene .ui-plot .chart {
-  background: repeating-linear-gradient(to top, #426754 0 1px, #1b3c2f 1px 25%);
-  border-color: #426754;
+  background: repeating-linear-gradient(to top, #d5e9da 0 1px, #fff 1px 25%);
+  border-color: #c0d9c5;
 }
 .scene .ui-donut::before {
-  background: #1b3c2f;
+  background: #fff;
 }
 .scene .sample-label {
-  background: #213e32;
-  color: #edf4ec;
+  background: #eaf7ea;
+  color: #165436;
 }
 
 .promo-outline {
   position: absolute;
   inset: 7% 8%;
-  border: 1px solid #a2efdf;
+  border: 1px solid #34925c;
   border-radius: 8px;
-  background: #73ffd817;
-  box-shadow: 0 0 20px #7cf8d75c;
+  background: #f4fff075;
+  box-shadow: 0 6px 18px #1a8a4a33;
   pointer-events: none;
 }
 
@@ -470,7 +487,7 @@ body,
 .scene .frame-06 .crm-panel .crm-empty {
   position: absolute;
   inset: 25% 4% auto;
-  color: #bcdfcf;
+  color: #3c7652;
   font-size: 2.6cqw;
 }
 
@@ -489,4 +506,49 @@ body,
 
 .scene .frame-06 .crm-summary {
   border-left: 4px solid #299342;
+}
+
+.hero-rig {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 49%;
+}
+
+.gather-orbits {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.gather-orbits i {
+  grid-area: 1 / 1;
+  display: block;
+  width: 69%;
+  aspect-ratio: 1.7;
+  border: 2px solid transparent;
+  border-top-color: #eeffe8;
+  border-bottom-color: #187950;
+  border-radius: 50%;
+  box-shadow: inset 0 0 18px #b7ffc275;
+}
+.gather-orbits i + i {
+  width: 51%;
+  aspect-ratio: 1.55;
+  border-top-color: #0a6742;
+  border-bottom-color: #edffe8;
+}
+.gather-beam {
+  position: absolute;
+  inset: 48.2% 31% 48.2%;
+  z-index: 1;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #fff, #8bff79 33%, transparent 72%);
+  box-shadow: 0 0 19px #6df78590;
+  pointer-events: none;
+}
+.scene .frame-01 .fragment,
+.scene .frame-01 .breaks,
+.scene .frame-01 .opening-title {
+  z-index: 2;
 }

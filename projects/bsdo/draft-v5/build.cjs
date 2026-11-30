@@ -89,7 +89,26 @@ async function build() {
           if (key === "01") {
             const flash = document.createElement("div");
             flash.className = "merge-light";
-            base.append(flash);
+            const orbits = document.createElement("div");
+            orbits.className = "gather-orbits";
+            orbits.setAttribute("data-layout-ignore", "");
+            orbits.ariaHidden = "true";
+            orbits.append(document.createElement("i"), document.createElement("i"));
+            base.append(orbits, flash);
+          }
+          if (key === "01" || key === "02") {
+            const light = document.createElement("div");
+            light.className = "gather-beam";
+            light.setAttribute("data-layout-ignore", "");
+            light.ariaHidden = "true";
+            base.append(light);
+          }
+          if (key === "02") {
+            const device = base.querySelector(".device");
+            const rig = document.createElement("div");
+            rig.className = "hero-rig";
+            device.before(rig);
+            rig.append(device, base.querySelector(".stand"));
           }
           if (["04", "05", "06", "07"].includes(key)) {
             const badge = document.createElement("span");
