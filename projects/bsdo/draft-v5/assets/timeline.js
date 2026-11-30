@@ -110,6 +110,16 @@ window.bsdoV5Plan = {
       55: 8.666667,
       56: 9.033333,
     },
+    phrases: {
+      dashboard: 1.266667,
+      connect: 2.366667,
+      indicators: 2.933333,
+      overview: 4,
+      monitor: 8.1,
+      analysis: 8.666667,
+      decision: 9.266667,
+      evidence: 10.2,
+    },
   },
   "08": {
     first: 2104,

@@ -5,7 +5,7 @@
 | Mốc      | Nội dung                      |
 | -------- | ----------------------------- |
 | 00:00.00 | Dữ liệu phân tán              |
-| 00:06.27 | Laptop BSDO                   |
+| 00:06.27 | Khung chữ BSDO                |
 | 00:14.13 | Sáu phân hệ                   |
 | 00:23.20 | Doanh số, sản lượng và chỉ số |
 | 00:33.80 | Customer 360                  |
@@ -35,6 +35,22 @@ Bốn cửa sổ gom theo cung cong khi các vòng sáng quay vào một tâm. V
 ## Lượt dựng Shotcraft
 
 [Thiết kế và bảng cảnh](SHOTCRAFT.md) ghi cách áp dụng các mẫu cảnh vào cả chín phần. Bản này dùng cùng composition HyperFrames với giao diện HTML. Mốc thoại khớp các tệp nguồn V5.
+
+## Mở đầu bản sớm và mốc Dashboard
+
+Hai phần mở dùng hình từ bản 80 giây tại commit `5a6fcbe91`. Tệp `assets/intro-v1.mp4` là 342 khung hình đầu đã hạ xuống 640 × 360, cộng 82 khung giữ hình BSDO. Tệp không có tiếng. Hai đoạn giọng Adam V5 chạy theo mốc gốc. Ảnh giữ lấy từ khung cuối để hòa nhẹ vào sáu phân hệ.
+
+Cửa sổ các tính năng giữ nguyên vị trí và kích thước trong khi đọc. Các thẻ CRM đổi nội dung trong cùng một vùng. Mốc Dashboard nằm trong `dashboardPhrases` của `build.cjs`, tính từ đầu tệp giọng phần 07 và làm tròn theo 30 fps.
+
+| Mốc trên video | Ý trong lời đọc          | Hình tương ứng                         |
+| -------------- | ------------------------ | -------------------------------------- |
+| 00:59.80       | Dashboard tổng quan      | Hiện khung công cụ                     |
+| 01:00.90       | Kết nối chỉ số trọng yếu | Mở bốn KPI                             |
+| 01:02.53       | Góc nhìn toàn diện       | Hiện biểu đồ, cơ cấu và bảng khu vực   |
+| 01:06.63       | Theo dõi                 | Nhấn mục Đạt kế hoạch                  |
+| 01:07.20       | Phân tích                | Nhấn biểu đồ và vùng đối chiếu khu vực |
+| 01:07.80       | Ra quyết định            | Hiện nhãn quyết định                   |
+| 01:08.73       | Dựa trên dữ liệu         | Nhấn bảng kết quả khu vực              |
 
 ## Sửa và xuất lại
 

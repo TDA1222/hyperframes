@@ -1,5 +1,7 @@
 # Thiết kế lượt dựng Shotcraft
 
+Tài liệu này ghi lại lượt dựng trước khi khôi phục phần mở từ bản 80 giây đầu tiên. Xem [mốc bản hiện tại](README.md).
+
 BSDO là video giới thiệu nền tảng kết nối dữ liệu kinh doanh, khách hàng và Sales. Lượt này chỉnh cả chín cảnh dựa trên [lời đọc đã chốt](../storyboard-v5/detail/script-docx.json). Bố cục phần mềm dựng bằng HTML từ storyboard, dữ liệu minh họa, giữ góc nhìn chính diện. Bản duyệt 640 × 360 ở 30 fps dùng giọng Adam nam miền Nam.
 
 Bề mặt giao diện trắng, nền xanh dịu, chữ Noto Sans đậm và các nhóm màu xanh BSDO. Mỗi cảnh có một đối tượng ưu tiên. Cửa sổ đứng yên khi có chữ cần đọc. Các động tác dùng gia tốc đầu và giảm tốc để vào đúng vị trí. Các khoảng giữ cuối là một phần của timeline.

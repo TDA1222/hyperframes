@@ -1,5 +1,13 @@
 # Duyệt kỹ thuật bản V5 360p
 
+## Lượt mở đầu và Dashboard
+
+- Phần hình từ bản 80 giây xuất hiện suốt 424 khung đầu. 342 khung đầu phát ở 30 fps. 82 khung cuối giữ hình BSDO để hết lời giới thiệu. Kiểm tra nối cảnh ở 14,13–14,65 giây.
+- Cảnh Dashboard quét từ 59,8 đến 68,73 giây theo các cụm từ trong lời đọc. Đã kiểm tra toàn cảnh khi đọc “hỗ trợ Sales và Ban lãnh đạo”, bốn KPI khi nói “chỉ số”, thẻ Đạt kế hoạch khi nói “theo dõi”, biểu đồ và đối chiếu vùng khi nói “phân tích”, nhãn quyết định và bảng khi đọc “dựa trên dữ liệu”.
+- HyperFrames không báo lỗi. Có 51 phép kiểm tra tương phản và một cảnh báo tràn của lớp trang trí. Các cảnh báo nhịp gồm khoảng giữ có chủ ý, các popup ngắn theo lời và chữ nhỏ trong dữ liệu nền.
+
+## Lượt Shotcraft trước
+
 - Đã đối chiếu bố cục với V4 và video xem trước của mẫu Envato. Đã xem mẫu của chín phần, các điểm nối và mẫu thu nhỏ. Bản mới dùng nền xanh đậm, mép sáng và popup sáng nổi trên giao diện. Bốn cửa sổ gom về tâm trước khi laptop hiện. Laptop ở cảnh 02 chỉ mang tên nền tảng. Hai ảnh tại 18,96 và 19,10 giây giống nhau từng pixel. Đã kiểm tra thẻ Khách hàng A đổi vị trí trước khi hiện lần lượt ba popup.
 - HyperFrames lint và trình duyệt không có lỗi. Đã chạy 95 phép kiểm tra tương phản. Ba cảnh báo lint về lớp trang trí dùng z-index âm và một cảnh báo tràn hình ở vệt sáng nền Dashboard. Có 42 cảnh báo thời gian đọc và 6 cảnh báo cỡ chữ từ bộ kiểm tra. Ở 360p, các popup ngắn và chi tiết trong bảng nền là phần khó đọc nhất. Các tiêu điểm dùng chữ lớn riêng theo từng nhịp.
 - FFmpeg giải mã trọn 2.446 khung H.264 và tiếng AAC stereo 48 kHz. Đối chiếu dạng sóng cho cả chín đoạn đọc khớp vị trí trong sai số 1 ms. Mức tổng hợp −16,58 LUFS, true peak −1,13 dBTP. Độ tự nhiên và phát âm của giọng tổng hợp cần được duyệt bằng tai.

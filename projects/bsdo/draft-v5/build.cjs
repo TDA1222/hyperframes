@@ -12,6 +12,18 @@ const fps = board.fps;
 const v4Crm = fs.readFileSync(path.join(project, "../draft-v4/compositions/scene-07.html"), "utf8");
 const seconds = (frames) => (frames / fps).toFixed(6);
 
+// Seconds measured from the start of the Dashboard narration clip.
+const dashboardPhrases = {
+  dashboard: 0.4,
+  connect: 1.5,
+  indicators: 2.08,
+  overview: 3.14,
+  monitor: 7.24,
+  analysis: 7.8,
+  decision: 8.4,
+  evidence: 9.34,
+};
+
 async function build() {
   const url = process.argv[2];
   if (!url) throw new Error("Pass the local URL of storyboard-v5/detail/.");
@@ -66,11 +78,18 @@ async function build() {
           beats.map((beat) => [beat.frame, Number(seconds(beat.start - first))]),
         ),
       };
+      if (key === "07") {
+        plan[key].phrases = Object.fromEntries(
+          Object.entries(dashboardPhrases).map(([label, at]) => [
+            label,
+            Number(seconds(voice - first + Math.round(at * fps))),
+          ]),
+        );
+      }
+      if (key === "01" || key === "02") continue;
       const scene = await page.evaluate(
         ({ key, frames, crmTemplate }) => {
           const baseId = {
-            "01": 4,
-            "02": 8,
             "03": 17,
             "04": 19,
             "05": 37,
@@ -86,41 +105,12 @@ async function build() {
           };
           const base = art(baseId);
           base.removeAttribute("id");
-          if (key === "01") {
-            const flash = document.createElement("div");
-            flash.className = "merge-light";
-            const paths = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-            paths.setAttribute("class", "gather-paths");
-            paths.setAttribute("viewBox", "0 0 640 360");
-            paths.setAttribute("aria-hidden", "true");
-            paths.setAttribute("data-layout-ignore", "");
-            for (let i = 0; i < 4; i++)
-              paths.append(document.createElementNS(paths.namespaceURI, "path"));
-            base.append(paths);
-            const orbits = document.createElement("div");
-            orbits.className = "gather-orbits";
-            orbits.setAttribute("data-layout-ignore", "");
-            orbits.ariaHidden = "true";
-            orbits.append(document.createElement("i"), document.createElement("i"));
-            base.append(orbits, flash);
-          }
-          if (key === "01" || key === "02") {
-            const light = document.createElement("div");
-            light.className = "gather-beam";
-            light.setAttribute("data-layout-ignore", "");
-            light.ariaHidden = "true";
-            base.append(light);
-          }
-          if (key === "02") {
-            const device = base.querySelector(".device");
-            const rig = document.createElement("div");
-            rig.className = "hero-rig";
-            device.before(rig);
-            rig.append(device, base.querySelector(".stand"));
-            const sweep = document.createElement("span");
-            sweep.className = "hero-glass-sweep";
-            sweep.ariaHidden = "true";
-            device.append(sweep);
+          if (key === "03") {
+            const bridge = document.createElement("img");
+            bridge.className = "v1-bridge";
+            bridge.setAttribute("src", "assets/intro-v1-hold.jpg");
+            bridge.alt = "";
+            base.append(bridge);
           }
           const titles = {
             "04": "Phân tích kinh doanh",
@@ -140,14 +130,6 @@ async function build() {
             badge.className = "sample-label";
             badge.textContent = "Dữ liệu minh họa";
             base.append(badge);
-          }
-          if (["04", "05", "06", "07", "08"].includes(key)) {
-            const app = base.querySelector(".app");
-            const outline = document.createElement("div");
-            outline.className = "promo-outline";
-            outline.ariaHidden = "true";
-            outline.setAttribute("data-layout-ignore", "");
-            app.before(outline);
           }
           const overlay = base.querySelector(".screen-overlay");
           const steps =
@@ -277,12 +259,20 @@ async function build() {
     const start = (frame) => seconds(frame);
     const audio = (id, file, at, duration, track, role, volume) =>
       `<audio id="${id}" class="clip" src="assets/${file}" data-start="${at}" data-duration="${duration}" data-track-index="${track}" data-audio-role="${role}" data-volume="${volume}"></audio>`;
-    const clips = Object.entries(plan).flatMap(([key, beat]) => [
-      `<div id="scene-${key}" class="clip scene" data-composition-id="scene-${key}" data-composition-src="compositions/scene-${key}.html" data-width="640" data-height="360" data-start="${start(beat.first)}" data-duration="${start(beat.end - beat.first)}" data-track-index="0" data-track-kind="graphics"></div>`,
-      audio(`voice-${key}`, `voice/${key}.flac`, start(beat.voice), beat.duration, 1, "voice", 1),
-    ]);
+    const clips = [
+      `<video id="intro-v1" class="clip v1-opening" src="assets/intro-v1.mp4" muted playsinline data-start="0" data-duration="${start(plan["03"].first)}" data-track-index="0" data-track-kind="graphics" data-has-audio="false"></video>`,
+    ];
+    for (const [key, beat] of Object.entries(plan)) {
+      if (key !== "01" && key !== "02") {
+        clips.push(
+          `<div id="scene-${key}" class="clip scene" data-composition-id="scene-${key}" data-composition-src="compositions/scene-${key}.html" data-width="640" data-height="360" data-start="${start(beat.first)}" data-duration="${start(beat.end - beat.first)}" data-track-index="0" data-track-kind="graphics"></div>`,
+        );
+      }
+      clips.push(
+        audio(`voice-${key}`, `voice/${key}.flac`, start(beat.voice), beat.duration, 1, "voice", 1),
+      );
+    }
     clips.push(
-      audio("sfx-converge", "whoosh-short.mp3", start(161), 0.53, 2, "sfx", 0.1),
       audio("sfx-pop", "pop.mp3", start(748), 0.25, 2, "sfx", 0.11),
       audio("sfx-click", "click-soft.mp3", start(1172), 0.2, 2, "sfx", 0.14),
       audio("sfx-outro", "chime.mp3", start(2265), 1.15, 2, "sfx", 0.11),
