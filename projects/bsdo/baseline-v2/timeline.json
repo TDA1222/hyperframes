@@ -1,0 +1,38 @@
+[
+  {
+    "scene": "s1",
+    "duration": 15
+  },
+  {
+    "scene": "s2",
+    "duration": 9
+  },
+  {
+    "scene": "s3",
+    "duration": 15
+  },
+  {
+    "scene": "s4",
+    "duration": 12
+  },
+  {
+    "scene": "s5",
+    "duration": 14
+  },
+  {
+    "scene": "s6",
+    "duration": 13
+  },
+  {
+    "scene": "s7",
+    "duration": 11
+  },
+  {
+    "scene": "s8",
+    "duration": 4
+  },
+  {
+    "scene": "s9",
+    "duration": 6
+  }
+]

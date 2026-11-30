@@ -1,0 +1,65 @@
+{
+  "language": "vi-VN",
+  "voice_request": "Nam miền Nam, tự tin, rõ ràng, nhịp vừa phải",
+  "status": "awaiting_model_download_access",
+  "scenes": [
+    {"id":"s1","lead":0.2,"lines":[
+      {"id":"s1-problem","text":"Dữ liệu phân tán. Thông tin thiếu kết nối. Làm sao để quản lý kinh doanh hiệu quả hơn?","gap_after":0.5},
+      {"id":"s1-brand","text":"Bi ét đi ô, Business Platform, kết nối dữ liệu kinh doanh, khách hàng và hoạt động Sales trên cùng một nền tảng.","display":"BSDO Business Platform kết nối dữ liệu kinh doanh, khách hàng và hoạt động Sales trên cùng một nền tảng.","gap_after":0.5}
+    ]},
+    {"id":"s2","lead":0.25,"lines":[
+      {"id":"s2-sales","text":"Doanh số,","gap_after":0.15},
+      {"id":"s2-volume","text":"sản lượng,","gap_after":0.15},
+      {"id":"s2-people","text":"đội ngũ kinh doanh,","gap_after":0.15},
+      {"id":"s2-customer","text":"khách hàng,","gap_after":0.15},
+      {"id":"s2-crm","text":"xi a em,","display":"CRM,","gap_after":0.15},
+      {"id":"s2-dashboard","text":"và Dashboard.","gap_after":0.3},
+      {"id":"s2-system","text":"Tất cả được kết nối trong một hệ thống thống nhất.","gap_after":0.5}
+    ]},
+    {"id":"s3","lead":0.25,"lines":[
+      {"id":"s3-sales","text":"Theo dõi doanh số,","gap_after":0.5},
+      {"id":"s3-volume","text":"sản lượng,","gap_after":0.2},
+      {"id":"s3-kpi","text":"cây pi ai,","display":"KPI,","gap_after":0.1},
+      {"id":"s3-growth","text":"và tăng trưởng","gap_after":0.1},
+      {"id":"s3-time","text":"theo thời gian,","gap_after":0.1},
+      {"id":"s3-region","text":"khu vực,","gap_after":0.1},
+      {"id":"s3-product","text":"sản phẩm và khách hàng.","gap_after":0.25},
+      {"id":"s3-compare","text":"So sánh kết quả, nhận diện xu hướng","gap_after":0.15},
+      {"id":"s3-goal","text":"và xác định những mục tiêu cần tập trung.","gap_after":0.5}
+    ]},
+    {"id":"s4","lead":0.25,"lines":[
+      {"id":"s4-detail","text":"Nắm bắt phạm vi phụ trách và kết quả của từng nhân viên.","gap_after":0.25},
+      {"id":"s4-work","text":"Giúp đội ngũ chủ động theo dõi công việc,","gap_after":0.2},
+      {"id":"s4-manager","text":"cấp quản lý đánh giá và điều phối hiệu quả.","gap_after":0.6}
+    ]},
+    {"id":"s5","lead":0.8,"lines":[
+      {"id":"s5-open","text":"Customer ba sáu mươi,","display":"Customer 360","gap_after":0.2},
+      {"id":"s5-expand","text":"tập trung thông tin và lịch sử mua hàng trong một hồ sơ.","gap_after":0.3},
+      {"id":"s5-overview","text":"Giúp Sales hiểu rõ khách hàng,","gap_after":0.2},
+      {"id":"s5-needs","text":"nắm bắt nhu cầu","gap_after":0.2},
+      {"id":"s5-potential","text":"và phát hiện tiềm năng phát triển.","gap_after":0.6}
+    ]},
+    {"id":"s6","lead":0.25,"lines":[
+      {"id":"s6-call","text":"Quản lý cuộc gọi,","gap_after":0.2},
+      {"id":"s6-visit","text":"lịch thăm,","gap_after":0.2},
+      {"id":"s6-history","text":"và toàn bộ lịch sử tương tác với khách hàng.","gap_after":0.3},
+      {"id":"s6-task","text":"Theo dõi công việc,","gap_after":0.2},
+      {"id":"s6-reminder","text":"nhắc lịch chăm sóc,","gap_after":0.2},
+      {"id":"s6-link","text":"và kết nối từng hoạt động với hồ sơ khách hàng.","gap_after":0.6}
+    ]},
+    {"id":"s7","lead":0.25,"lines":[
+      {"id":"s7-overview","text":"Dashboard mang đến góc nhìn toàn diện về hoạt động kinh doanh.","gap_after":0.25},
+      {"id":"s7-metrics","text":"Hỗ trợ đội ngũ Sales và Ban lãnh đạo theo dõi, phân tích","gap_after":0.2},
+      {"id":"s7-decision","text":"và ra quyết định dựa trên dữ liệu.","gap_after":0.6}
+    ]},
+    {"id":"s8","lead":0.2,"lines":[
+      {"id":"s8-customer","text":"Hiểu khách hàng hơn.","gap_after":0.25},
+      {"id":"s8-proactive","text":"Chủ động hơn.","gap_after":0.25},
+      {"id":"s8-effective","text":"Hiệu quả hơn.","gap_after":0.4}
+    ]},
+    {"id":"s9","lead":0.35,"lines":[
+      {"id":"s9-brand","text":"Bi ét đi ô, Business Platform.","display":"BSDO Business Platform.","gap_after":0.35},
+      {"id":"s9-tagline","text":"Kết nối dữ liệu. Thúc đẩy kinh doanh.","gap_after":1.5}
+    ]}
+  ]
+}

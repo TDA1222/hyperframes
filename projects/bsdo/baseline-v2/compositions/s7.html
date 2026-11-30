@@ -1,0 +1,16 @@
+<template><style>#root{position:absolute;inset:0;overflow:hidden}</style><div id="root" data-composition-id="s7" data-width="640" data-height="360" data-duration="11"><div class="stage"><div class="arc" aria-hidden="true" data-layout-ignore></div><div class="ground" aria-hidden="true" data-layout-ignore></div><div id="s7-world" class="world"><div id="s7-dashboard" class="glass" style="left:75px;top:65px;width:1130px;height:610px"><div class="chrome"><i></i><i></i><i></i></div><div class="screenshot" style="left:12px;top:43px;right:12px;bottom:12px"><canvas id="s7-dashboard-canvas" width="1920" height="1080" data-page="22"></canvas></div></div><div id="s7-revenue" class="surface" style="left:120px;top:150px;width:300px;height:180px" ><div class="label">Doanh số</div><div id="s7-num0" class="metric">4.850 tỷ</div><div class="up">▲ 8,3%</div></div><div id="s7-volume" class="surface" style="left:450px;top:150px;width:380px;height:180px" ><div class="label">Sản lượng</div><div id="s7-num1" class="metric">312.450 tấn</div><div class="up">▲ 12,5%</div></div><div id="s7-customers" class="surface" style="left:860px;top:150px;width:300px;height:180px" ><div class="label">Khách hàng</div><div id="s7-num2" class="metric">1.245</div><div class="up">▲ 5,6%</div></div><div id="s7-scope" class="surface row" style="left:380px;top:80px;width:520px;height:80px" ><span class="filter">Toàn quốc</span><span id="s7-north" class="filter">Miền Bắc</span><span class="filter">Miền Nam</span></div><svg id="s7-cursor" class="cursor" style="left:1130px;top:550px" viewBox="0 0 50 65"><path d="M5 3 43 35 27 38 21 57 5 3Z" fill="white" stroke="#07372b" stroke-width="3" stroke-linejoin="round"/></svg></div></div></div><script>(function(){const tl=gsap.timeline({paused:true});tl.to({t:0},{t:11,duration:11,ease:'none'},0);
+const clock={time:0};const canvas=document.getElementById('s7-dashboard-canvas');function paint(){BSDOScreen.draw(canvas,22,clock.time);}
+tl.to(clock,{time:11,duration:11,ease:'none',onUpdate:paint},0);window.__hf=window.__hf||{};window.__hf.buildReady=window.__hf.buildReady||{};window.__hf.buildReady.s7=BSDOScreen.load(22).ready.then(paint);
+tl.fromTo('#s7-dashboard',{opacity:0,scale:.82,y:40},{opacity:1,scale:1,y:0,duration:.9,ease:'power3.out'},0);
+tl.fromTo('#s7-revenue,#s7-volume,#s7-customers',{opacity:0,y:35,scale:.85},{opacity:1,y:0,scale:1,duration:.6,stagger:.35,ease:'power3.out'},1.6);
+tl.fromTo('#s7-num0,#s7-num1,#s7-num2',{opacity:0,y:15},{opacity:1,y:0,duration:.6,stagger:.35},2.8);
+tl.to('#s7-revenue,#s7-volume,#s7-customers',{opacity:0,y:-25,duration:.5,stagger:.12},4.4);
+tl.fromTo('#s7-scope',{opacity:0,y:-30},{opacity:1,y:0,duration:.55},5.1);
+tl.fromTo('#s7-cursor',{opacity:0},{opacity:1,duration:.2},5.4);tl.to('#s7-cursor',{x:-520,y:-440,duration:.85,ease:'power2.inOut'},5.5);
+tl.to('#s7-north',{backgroundColor:'#176a45',color:'#fff',duration:.3},6.35);
+tl.to('#s7-dashboard',{scale:1.12,x:-70,y:5,duration:.8,ease:'power3.inOut'},6.5);
+tl.to('#s7-scope,#s7-cursor',{opacity:0,duration:.4},7.7);
+tl.to('#s7-dashboard',{scale:.9,x:0,y:0,duration:1.1,ease:'power3.inOut'},8);
+tl.to('#s7-world',{opacity:0,scale:.85,duration:.5},10.5);
+
+window.__timelines=window.__timelines||{};window.__timelines['s7']=tl;})();</script></template>
