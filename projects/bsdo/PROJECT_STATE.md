@@ -3,7 +3,8 @@
 ## Lượt duyệt hiện tại
 
 - [Storyboard V5](../../deliverables/BSDO_Storyboard_V5.pdf) bám thứ tự chín hình trong `hinh.docx`, gồm trang bảng màu và chín khung 16:9. [Bảng tổng quan](../../deliverables/BSDO_Storyboard_V5_Overview.jpg) và [nguồn chỉnh sửa](storyboard-v5/index.html) nằm cùng nhánh.
-- Hướng màu dựa vào ảnh Word. Mở đầu xanh đen, phần sản phẩm phối lục bảo, xanh ngọc phát sáng, cyan và trắng kính. Đỏ dùng cho điểm đứt kết nối. Thương hiệu dùng chữ BSDO / Business Platform, thiết bị vật lý xuất hiện ở phần mở đầu.
+- Bảng màu bám ảnh Word, với lục bảo dẫn xuyên suốt. Các cảnh chuyển từ xanh đen sang cyan và xanh ngọc phát sáng. Lam điện nhấn dữ liệu, tím chàm nhấn CRM, hổ phách nhấn mục tiêu và tác vụ. Đỏ đánh dấu điểm đứt kết nối.
+- Khung 02 chỉ hiện màn hình BSDO / Business Platform ở giữa, với vòng sáng cyan và ánh ngọc. Phần giới thiệu chức năng bắt đầu ở khung 03.
 - Nhịp 04B giữ phần đội ngũ trong lời đọc V4. Các mốc trên storyboard là tham chiếu từ bản giọng Adam nam miền Nam đã có. Trạng thái V5 đang chờ duyệt màu và khung hình.
 
 ## Bản dựng V4 để đối chiếu

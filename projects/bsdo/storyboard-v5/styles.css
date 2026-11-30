@@ -77,7 +77,7 @@ figure {
 }
 .palette {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 9px;
 }
 .palette div {
@@ -238,9 +238,17 @@ aside h3 {
   container-type: inline-size;
   aspect-ratio: 16 / 9;
   border-radius: 12px;
+  --upper: #15578b;
+  --lower: #008569;
+  --sheen: #44dfb6;
+  --spill: #50cbe399;
+  --focal: #e9fffb;
+  --ridge: #87e7c5;
+  --ridge-edge: #007a56;
   background:
-    radial-gradient(ellipse at 50% 40%, #fff 4%, #f3fff9aa 39%, transparent 70%),
-    linear-gradient(170deg, #aee4f7, #e9fbfb 50%, #b3efdd 75%, #52cd9b);
+    radial-gradient(ellipse at 16% 9%, var(--spill), transparent 58%),
+    radial-gradient(ellipse at 55% 38%, var(--focal) 1%, transparent 62%),
+    linear-gradient(141deg, var(--upper) 2%, var(--sheen) 55%, var(--lower) 93%);
   color: var(--forest);
 }
 .art .light {
@@ -253,8 +261,14 @@ aside h3 {
   border-radius: 47% 51% 0 0;
   transform: rotate(-5deg);
   border-top: 1px solid #ebfff7;
-  background: linear-gradient(95deg, #32bf9a, #b3ffd7 42%, #22b477 83%, #087b57);
-  box-shadow: 0 -6px 24px #ebfff3e8;
+  background: linear-gradient(
+    99deg,
+    var(--ridge-edge),
+    var(--ridge) 42%,
+    var(--sheen) 65%,
+    var(--ridge-edge)
+  );
+  box-shadow: 0 -5px 23px #c6ffe288;
 }
 .art .light::after {
   content: "";
@@ -298,9 +312,6 @@ aside h3 {
 .wordmark span {
   font-size: 3.1cqw;
   font-weight: 700;
-}
-.frame-01 {
-  background: radial-gradient(ellipse at 50% 35%, #416c73, #143f46 54%, #092e31);
 }
 .frame-01 .light {
   opacity: 0.11;
@@ -393,30 +404,53 @@ aside h3 {
 }
 .beam {
   position: absolute;
-  z-index: -1;
   inset: 0;
-  background: conic-gradient(
-    from 300deg at 50% 79%,
-    transparent 0 5%,
-    #e6fff5a8 7% 10%,
-    transparent 12% 16%,
-    #eafff599 18% 20%,
-    transparent 22% 24%,
-    #d5ffde90 27% 29%,
-    transparent 31% 100%
-  );
+  background:
+    conic-gradient(
+      from 306deg at 50% 82%,
+      transparent 0 15%,
+      #8aefd449 16% 18%,
+      transparent 19% 26%,
+      #8cefff52 27% 30%,
+      transparent 31%
+    ),
+    radial-gradient(ellipse at 50% 72%, #80ffe7c2, transparent 49%);
+}
+.hero-orbit {
+  position: absolute;
+  inset: -8% 16% 14%;
+  border-radius: 50%;
+  border: 1px solid #a8fffaa2;
+  outline: 1px solid #84dcfb78;
+  outline-offset: 2.1cqw;
+  box-shadow:
+    0 0 3.4cqw #60d9cf9c,
+    inset 0 0 4cqw #3eb5dc80;
+}
+.hero-floor {
+  position: absolute;
+  inset: 79% 19% 9%;
+  border: 1px solid #b2ffe7bd;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #95ffd8ce, #12717a9e 63%, #032c40 91%);
+  box-shadow:
+    0 0 2.6cqw #47fbc5b3,
+    0 1.5cqw 3cqw #001d28a8;
 }
 .device {
   position: absolute;
-  inset: 15% 24% 22% 16%;
-  border: 0.9cqw solid #063e3c;
+  inset: 16% 21% 25%;
+  border: 0.86cqw solid #0b2933;
   border-radius: 1.4cqw;
   display: grid;
   place-items: center;
-  background: radial-gradient(ellipse at 50% 35%, #fff, #e1fbf3 60%, #68ddb8);
+  background:
+    linear-gradient(148deg, transparent 40%, #dcfff37a 41% 47%, transparent 48%),
+    radial-gradient(ellipse at 48% 36%, #fff, #bdf8e4 63%, #44c6b2 100%);
   box-shadow:
-    0 0 2.6cqw #f2fff9,
-    0 1.3cqw 3cqw #16423555;
+    0 0 0 1px #b6f9fc,
+    0 0 3.2cqw #6ffbe5cc,
+    0 1.7cqw 3.4cqw #001e34aa;
 }
 .device .wordmark strong {
   font-size: 8cqw;
@@ -428,21 +462,10 @@ aside h3 {
   position: absolute;
   width: 15%;
   height: 12%;
-  left: 38.5%;
-  top: 77%;
-  background: linear-gradient(#134e47, #b1e6cf);
+  left: 42.5%;
+  top: 74%;
+  background: linear-gradient(117deg, #0c2f43 8%, #266d73 55%, #6cbfb7);
   clip-path: polygon(31% 0, 69% 0, 79% 74%, 100% 87%, 100% 100%, 0 100%, 0 87%, 21% 74%);
-}
-.intro-tags {
-  position: absolute;
-  top: 26%;
-  right: 5%;
-  display: grid;
-  gap: 1.05cqw;
-  width: 21%;
-}
-.intro-tags .glass {
-  padding: 1.15cqw 1cqw;
 }
 .modules {
   position: absolute;
@@ -455,9 +478,6 @@ aside h3 {
 .modules .glass {
   text-align: center;
   padding: 1.25cqw;
-}
-.modules .glass:nth-child(2n) {
-  background: #ebfff5;
 }
 .core {
   position: absolute;
@@ -814,4 +834,224 @@ aside h3 {
   padding: 0.55cqw 0.8cqw;
   border-radius: 0.5cqw;
   background: #e2f6ed;
+}
+
+/* The horizon and etched traces carry the same visual language across the nine frames. */
+.art:not(.frame-01, .frame-02)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      121deg,
+      transparent 0 8cqw,
+      #dbfff02b 8.12cqw,
+      transparent 8.28cqw 12cqw
+    ),
+    linear-gradient(153deg, transparent 6%, #ecfff54d 25%, transparent 52%);
+  mask-image: radial-gradient(ellipse, transparent 37%, #000 100%);
+}
+.frame-01 {
+  background:
+    radial-gradient(ellipse at 23% 14%, #247da97d, transparent 48%),
+    radial-gradient(ellipse at 85% 72%, #1d9f7582, transparent 54%),
+    linear-gradient(141deg, #101d35, #163e4b 45%, #032927 92%);
+}
+.frame-02 {
+  --upper: #071831;
+  --lower: #003f31;
+  --sheen: #184e64;
+  --spill: #396fcd8e;
+  --focal: #41bba66e;
+  --ridge: #59b9b9;
+  --ridge-edge: #002b36;
+}
+.frame-02 .light {
+  bottom: -44%;
+  height: 52%;
+  opacity: 0.94;
+  transform: rotate(-3deg);
+}
+.frame-03 {
+  --upper: #12628d;
+  --lower: #0b8d65;
+  --sheen: #44d4ad;
+  --spill: #85defab8;
+  --focal: #e0fff1;
+  --ridge: #8df5bf;
+  --ridge-edge: #0c705c;
+}
+.frame-04 {
+  --upper: #194681;
+  --lower: #087155;
+  --sheen: #40b7bc;
+  --spill: #5c97fabb;
+  --focal: #82e8dc;
+  --ridge: #81ead3;
+  --ridge-edge: #075973;
+}
+.frame-05 {
+  --upper: #07584e;
+  --lower: #096343;
+  --sheen: #24bd99;
+  --spill: #66f4bdaf;
+  --focal: #c1fff0;
+  --ridge: #69f0b9;
+  --ridge-edge: #006849;
+}
+.frame-06 {
+  --upper: #2b2559;
+  --lower: #064e50;
+  --sheen: #536bd0;
+  --spill: #8a77d7b2;
+  --focal: #78dfdeb2;
+  --ridge: #86e2d2;
+  --ridge-edge: #1e3861;
+}
+.frame-07 {
+  --upper: #101c3e;
+  --lower: #063b42;
+  --sheen: #156d79;
+  --spill: #3189dd9f;
+  --focal: #6ae7de93;
+  --ridge: #56dacc;
+  --ridge-edge: #073658;
+}
+.frame-08 {
+  --upper: #2d81a4;
+  --lower: #078662;
+  --sheen: #74dfbf;
+  --spill: #ffd8a2c0;
+  --focal: #fff6d6;
+  --ridge: #c2f0a3;
+  --ridge-edge: #058359;
+}
+.frame-09 {
+  --upper: #155d9e;
+  --lower: #00694e;
+  --sheen: #41cdb0;
+  --spill: #7bd6fcde;
+  --focal: #f6fffa;
+  --ridge: #91f4c2;
+  --ridge-edge: #006b57;
+}
+.frame-09 .halo {
+  outline: 1px solid #effff8c2;
+  outline-offset: 2.5cqw;
+  box-shadow:
+    0 0 3cqw #d0ffef,
+    inset 0 0 4cqw #e4ffff;
+}
+.frame-09 .outro {
+  inset: 21% 24% 24%;
+  border-radius: 40%;
+  background: radial-gradient(ellipse, #eefffcf1, transparent 75%);
+}
+.frame-09 .outro p {
+  font-size: 2.35cqw;
+}
+.app {
+  box-shadow:
+    0 1.4cqw 3cqw #041f373f,
+    0 0 1cqw #90fff28a;
+}
+.app-nav {
+  background: linear-gradient(151deg, #064d4b, #112742 84%);
+}
+.frame-06 .app-nav {
+  background: linear-gradient(142deg, #413476, #1b2853 84%);
+}
+.frame-06 .app-bar {
+  background: #eeeafe;
+}
+.frame-07 .app-bar {
+  background: #dbeffa;
+}
+.frame-04 .app-bar {
+  background: #e7f4ff;
+}
+.module-links {
+  stroke: #cafcff;
+  filter: drop-shadow(0 0 0.22cqw #2bffe7);
+}
+.modules .glass:nth-child(6n + 1),
+.customer-board .glass:nth-child(6n + 5),
+.crm-actions .glass:nth-child(3n + 1),
+.metrics .glass:nth-child(4n + 2),
+.benefits .glass:nth-child(4n + 1) {
+  --edge: #3f79e5;
+  --tint: #e6efff;
+  --card-ink: #1d488a;
+}
+.modules .glass:nth-child(6n + 4),
+.modules .glass:nth-child(6n + 5),
+.customer-board .glass:nth-child(6n + 3),
+.crm-actions .glass:nth-child(3n + 3),
+.metrics .glass:nth-child(4n + 3),
+.benefits .glass:nth-child(4n + 4) {
+  --edge: #7764c7;
+  --tint: #f2edff;
+  --card-ink: #483181;
+}
+.modules .glass:nth-child(6n + 3),
+.customer-board .glass:nth-child(6n + 2),
+.crm-actions .glass:nth-child(3n + 2),
+.metrics .glass:nth-child(4n + 4),
+.benefits .glass:nth-child(4n + 2) {
+  --edge: #e8a858;
+  --tint: #fff1dc;
+  --card-ink: #744415;
+}
+.modules .glass,
+.customer-board .glass,
+.crm-actions .glass,
+.metrics .glass,
+.benefits .glass {
+  color: var(--card-ink, #07563f);
+  background: linear-gradient(150deg, #fff, var(--tint, #dff9ed));
+  border-top: 0.27cqw solid var(--edge, #2abe88);
+}
+.modules .icon {
+  color: var(--card-ink, var(--jade));
+}
+.frame-04 .chart i:nth-child(-n + 3),
+.frame-07 .chart i:nth-child(-n + 3) {
+  background: linear-gradient(#69befe, #305ca8);
+}
+.frame-07 .chart i:last-child {
+  background: linear-gradient(#ffcf7c, #bb6d38);
+}
+.frame-06 .calendar span:not(.selected) {
+  background: #edf0fc;
+}
+.art-caption {
+  left: 50%;
+  right: auto;
+  width: max-content;
+  max-width: 90%;
+  transform: translateX(-50%);
+  padding: 0.36cqw 0.85cqw;
+  border-radius: 0.42cqw;
+  color: #fff;
+  background: #0b4248;
+}
+
+@media print {
+  .cover-content {
+    margin: 19px 0 15px;
+  }
+  .palette {
+    gap: 6px;
+  }
+  .palette div {
+    padding: 6px;
+  }
+  .palette i {
+    height: 19px;
+    margin-bottom: 3px;
+  }
+  .cover-note {
+    margin-top: 9px;
+  }
 }
