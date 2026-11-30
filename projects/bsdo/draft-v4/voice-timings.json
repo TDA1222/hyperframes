@@ -1,0 +1,215 @@
+{
+  "provider": "VieNeu 3.8.5",
+  "model": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+  "voice": "Adam",
+  "region": "Nam",
+  "gender": "male",
+  "temperature": 0.45,
+  "scenes": [
+    {
+      "id": 1,
+      "duration": 4.626437,
+      "path": "assets/voice/scene-01.flac",
+      "cues": {
+        "scattered": {
+          "offset": 0.0,
+          "duration": 1.654625,
+          "text": "Dữ liệu phân tán, thiếu kết nối."
+        },
+        "unified": {
+          "offset": 1.814625,
+          "duration": 2.811812,
+          "text": "Thông tin kinh doanh chưa được tập trung trên một nền tảng thống nhất."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "duration": 6.632896,
+      "path": "assets/voice/scene-02.flac",
+      "cues": {
+        "platform": {
+          "offset": 0.0,
+          "duration": 6.632896,
+          "text": "BSDO Business Platform – nền tảng kết nối dữ liệu kinh doanh, khách hàng và hoạt động Sales trên cùng một hệ thống."
+        }
+      }
+    },
+    {
+      "id": 3,
+      "duration": 7.013542,
+      "path": "assets/voice/scene-03.flac",
+      "cues": {
+        "modules": {
+          "offset": 0.0,
+          "duration": 4.677708,
+          "text": "Từ doanh số, sản lượng, đội ngũ kinh doanh, khách hàng đến CRM và Dashboard tổng quan."
+        },
+        "linked": {
+          "offset": 4.837708,
+          "duration": 2.175833,
+          "text": "Tất cả được kết nối trên một nền tảng thống nhất."
+        }
+      }
+    },
+    {
+      "id": 4,
+      "duration": 10.366812,
+      "path": "assets/voice/scene-04.flac",
+      "cues": {
+        "revenue": {
+          "offset": 0.0,
+          "duration": 1.066833,
+          "text": "Theo dõi doanh số,"
+        },
+        "volume": {
+          "offset": 1.566833,
+          "duration": 4.680292,
+          "text": "sản lượng, KPI và tăng trưởng theo thời gian, khu vực, tỉnh thành, sản phẩm và khách hàng."
+        },
+        "targets": {
+          "offset": 6.407125,
+          "duration": 3.959687,
+          "text": "Phân tích xu hướng, so sánh kết quả và xác định những mục tiêu cần tập trung."
+        }
+      }
+    },
+    {
+      "id": 5,
+      "duration": 6.941375,
+      "path": "assets/voice/scene-05.flac",
+      "cues": {
+        "rep": {
+          "offset": 0.0,
+          "duration": 2.900771,
+          "text": "Nắm bắt phạm vi phụ trách và kết quả của từng nhân viên."
+        },
+        "manager": {
+          "offset": 3.060771,
+          "duration": 3.880604,
+          "text": "Giúp đội ngũ chủ động theo dõi công việc, cấp quản lý đánh giá và điều phối hiệu quả."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "duration": 13.159042,
+      "path": "assets/voice/scene-06.flac",
+      "cues": {
+        "profile": {
+          "offset": 0.0,
+          "duration": 3.582167,
+          "text": "Customer 360 tập trung thông tin khách hàng trên một hồ sơ duy nhất."
+        },
+        "details": {
+          "offset": 3.742167,
+          "duration": 4.796208,
+          "text": "Từ trang trại, quy mô chăn nuôi, lịch sử mua hàng đến sản phẩm sử dụng, doanh số và sản lượng."
+        },
+        "overview": {
+          "offset": 8.698375,
+          "duration": 1.498958,
+          "text": "Giúp Sales hiểu rõ khách hàng,"
+        },
+        "needs": {
+          "offset": 10.357333,
+          "duration": 0.891875,
+          "text": "nắm bắt nhu cầu"
+        },
+        "potential": {
+          "offset": 11.409208,
+          "duration": 1.749833,
+          "text": "và phát hiện tiềm năng phát triển."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "duration": 11.542813,
+      "path": "assets/voice/scene-07.flac",
+      "cues": {
+        "calls": {
+          "offset": 0.0,
+          "duration": 5.121479,
+          "text": "CRM tích hợp trong Customer 360 giúp ghi nhận cuộc gọi, thăm khách hàng và cuộc họp."
+        },
+        "schedule": {
+          "offset": 5.281479,
+          "duration": 2.964125,
+          "text": "Lập lịch làm việc, theo dõi công việc, nhắc lịch chăm sóc"
+        },
+        "history": {
+          "offset": 8.405604,
+          "duration": 3.137208,
+          "text": "và kết nối toàn bộ lịch sử tương tác với hồ sơ khách hàng."
+        }
+      }
+    },
+    {
+      "id": 8,
+      "duration": 12.806979,
+      "path": "assets/voice/scene-08.flac",
+      "cues": {
+        "metrics": {
+          "offset": 0.0,
+          "duration": 5.767771,
+          "text": "Dashboard tổng quan kết nối các chỉ số trọng yếu về doanh số, sản lượng, khách hàng và hiệu quả kinh doanh."
+        },
+        "levels": {
+          "offset": 5.927771,
+          "duration": 2.481875,
+          "text": "Từ toàn quốc đến khu vực, chi nhánh và khách hàng,"
+        },
+        "decisions": {
+          "offset": 8.569646,
+          "duration": 4.237333,
+          "text": "hỗ trợ Sales và Ban lãnh đạo phân tích, ra quyết định kịp thời dựa trên dữ liệu."
+        }
+      }
+    },
+    {
+      "id": 9,
+      "duration": 4.049125,
+      "path": "assets/voice/scene-09.flac",
+      "cues": {
+        "search": {
+          "offset": 0.0,
+          "duration": 1.197104,
+          "text": "Ít thời gian tìm kiếm."
+        },
+        "understand": {
+          "offset": 1.357104,
+          "duration": 0.971917,
+          "text": "Hiểu khách hàng hơn."
+        },
+        "proactive": {
+          "offset": 2.489021,
+          "duration": 0.705042,
+          "text": "Chủ động hơn."
+        },
+        "efficient": {
+          "offset": 3.354062,
+          "duration": 0.695063,
+          "text": "Hiệu quả hơn."
+        }
+      }
+    },
+    {
+      "id": 10,
+      "duration": 4.261271,
+      "path": "assets/voice/scene-10.flac",
+      "cues": {
+        "brand": {
+          "offset": 0.0,
+          "duration": 2.042979,
+          "text": "BSDO Business Platform."
+        },
+        "tagline": {
+          "offset": 2.202979,
+          "duration": 2.058292,
+          "text": "Kết nối dữ liệu. Thúc đẩy kinh doanh."
+        }
+      }
+    }
+  ]
+}

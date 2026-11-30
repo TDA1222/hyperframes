@@ -1,0 +1,159 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-07" data-width="640" data-height="360">
+    <section id="scene-07-art" class="stage">
+      <div class="title">
+        <h1>CRM</h1>
+        <p class="subhead">QUẢN LÝ TƯƠNG TÁC KHÁCH HÀNG</p>
+        <div class="accent"></div>
+      </div>
+      <div class="content">
+        <div class="app reveal">
+          <aside class="sidebar">
+            <strong class="side-brand">BSDO</strong><span class="side-sub">Business Platform</span
+            ><span class="side-item">Tổng quan</span><span class="side-item">Doanh số</span
+            ><span class="side-item">Sản lượng</span><span class="side-item">Đội ngũ</span
+            ><span class="side-item">Customer 360</span><span class="side-item active">CRM</span>
+          </aside>
+          <main class="app-main">
+            <div class="app-header">
+              <h2>Customer 360 › CRM</h2>
+              <span class="window-controls" aria-hidden="true">– □ ×</span>
+            </div>
+            <div class="crm-panel">
+              <div class="crm-summary tile reveal">
+                <h3>Hồ sơ Khách hàng A</h3>
+                <p>6 hoạt động đã ghi nhận</p>
+              </div>
+              <aside class="crm-history reveal">
+                <h3>Khách hàng A</h3>
+                <p>Lịch sử tương tác</p>
+                <ol class="crm-events">
+                  <li class="reveal" data-event="call">Cuộc gọi</li>
+                  <li class="reveal" data-event="visit">Thăm khách</li>
+                  <li class="reveal" data-event="meeting">Cuộc họp</li>
+                  <li class="reveal" data-event="schedule">Lịch làm việc</li>
+                  <li class="reveal" data-event="task">Công việc</li>
+                  <li class="reveal" data-event="reminder">Nhắc chăm sóc</li>
+                </ol>
+              </aside>
+              <div class="popup crm-popup reveal" data-popup="call">
+                <h3>
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M6 3 3 6c0 8 7 15 15 15l3-3-4-4-3 2a10 10 0 0 1-6-6l2-3-4-4Z" /></svg
+                  >Ghi nhận cuộc gọi
+                </h3>
+                <p>Nhu cầu thức ăn</p>
+              </div>
+              <div class="popup crm-popup reveal" data-popup="visit">
+                <h3>
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 6h18v15H3V6Zm4-3v5m10-5v5M3 11h18m-13 4h2m4 0h2" /></svg
+                  >Lịch thăm khách
+                </h3>
+                <p>Thăm trang trại</p>
+              </div>
+              <div class="popup crm-popup reveal" data-popup="meeting">
+                <h3>
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM6 21v-1a6 6 0 0 1 12 0v1H6ZM4 10a2.5 2.5 0 1 1 0-5m16 5a2.5 2.5 0 1 0 0-5M1 19v-2a4 4 0 0 1 4-4m18 6v-2a4 4 0 0 0-4-4"
+                    /></svg
+                  >Ghi nhận cuộc họp
+                </h3>
+                <p>Kế hoạch cung ứng</p>
+              </div>
+              <div class="popup crm-popup reveal" data-popup="schedule">
+                <h3>
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 6h18v15H3V6Zm4-3v5m10-5v5M3 11h18m-13 4h2m4 0h2" /></svg
+                  >Lịch làm việc
+                </h3>
+                <p>10:00 · Thứ Tư</p>
+              </div>
+              <div class="popup crm-popup reveal" data-popup="task">
+                <h3>
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 3h14v18H5V3Zm3 6 2 2 3-3m-5 8h8m-1-6h1" /></svg
+                  >Theo dõi công việc
+                </h3>
+                <p>Cập nhật báo giá</p>
+              </div>
+              <div class="popup crm-popup reveal" data-popup="reminder">
+                <h3>
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 22a10 10 0 1 1 0-20 10 10 0 0 1 0 20Zm0-16v6l4 3" /></svg
+                  >Nhắc lịch chăm sóc
+                </h3>
+                <p>Xác nhận lịch giao</p>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.bsdo.mount(7);
+  </script>
+</template>

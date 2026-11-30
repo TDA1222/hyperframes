@@ -8,4 +8,6 @@ Nguồn và trạng thái cập nhật được lưu ở thư mục này để c
 
 [ZIP bàn giao ban đầu](../../deliverables/BSDO_Business_Handoff.zip) là bản chụp lúc bàn giao, không tự cập nhật khi source thay đổi.
 
-Chưa dựng theo V4. baseline-v2 là bản cũ để tái sử dụng. Chỉ render nháp 360p có giọng nam miền Nam; 1080p chờ người dùng đồng ý riêng.
+[Nguồn bản nháp V4 có lời đọc](draft-v4/README.md) · [MP4 360p để duyệt](../../deliverables/BSDO_V4_360p.mp4)
+
+Bản 1080p V4 cần được người dùng đồng ý riêng. Các bản V2 được lưu để đối chiếu.

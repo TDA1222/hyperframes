@@ -1,0 +1,102 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-01" data-width="640" data-height="360">
+    <section id="scene-01-art" class="stage">
+      <div class="title">
+        <h1>DỮ LIỆU PHÂN TÁN</h1>
+        <div class="accent"></div>
+      </div>
+      <div class="content">
+        <img
+          class="employee reveal"
+          src="assets/employee.jpg"
+          alt="Nhân viên đang làm việc với laptop"
+        /><svg class="breaks reveal" viewBox="0 0 640 360" aria-hidden="true">
+          <path d="M209 78Q320 15 431 78M137 110v118m365-118v118" />
+          <g class="break-mark reveal">
+            <circle cx="320" cy="46" r="11" />
+            <line x1="316" y1="42" x2="324" y2="50" />
+            <line x1="316" y1="50" x2="324" y2="42" />
+          </g>
+          <g class="break-mark reveal">
+            <circle cx="137" cy="166" r="11" />
+            <line x1="133" y1="162" x2="141" y2="170" />
+            <line x1="133" y1="170" x2="141" y2="162" />
+          </g>
+          <g class="break-mark reveal">
+            <circle cx="502" cy="166" r="11" />
+            <line x1="498" y1="162" x2="506" y2="170" />
+            <line x1="498" y1="170" x2="506" y2="162" />
+          </g>
+        </svg>
+        <div class="scatter tile a reveal">
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M3 21h18M6 18v-6m6 6V8m6 10V3M5 7l5-3 3 1 5-3" /></svg
+          ><span>Báo cáo doanh số</span>
+        </div>
+        <div class="scatter tile b reveal">
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 3 3 7l9 4 9-4-9-4ZM3 7v10l9 4 9-4V7m-9 4v10M7 5l9 4" /></svg
+          ><span>Sản lượng</span>
+        </div>
+        <div class="scatter tile c reveal">
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21v-1a8 7 0 0 1 16 0v1H4Z" /></svg
+          ><span>Khách hàng</span>
+        </div>
+        <div class="scatter tile d reveal">
+          <svg
+            class="icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM6 21v-1a6 6 0 0 1 12 0v1H6ZM4 10a2.5 2.5 0 1 1 0-5m16 5a2.5 2.5 0 1 0 0-5M1 19v-2a4 4 0 0 1 4-4m18 6v-2a4 4 0 0 0-4-4"
+            /></svg
+          ><span>Hoạt động Sales</span>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.bsdo.mount(1);
+  </script>
+</template>

@@ -1,0 +1,98 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-04" data-width="640" data-height="360">
+    <section id="scene-04-art" class="stage">
+      <div class="title">
+        <h1>DOANH SỐ &amp; SẢN LƯỢNG</h1>
+        <div class="accent"></div>
+      </div>
+      <div class="content">
+        <div class="app reveal">
+          <aside class="sidebar">
+            <strong class="side-brand">BSDO</strong><span class="side-sub">Business Platform</span
+            ><span class="side-item">Tổng quan</span
+            ><span class="side-item active revenue-nav">Doanh số</span
+            ><span class="side-item volume-nav">Sản lượng</span
+            ><span class="side-item">Đội ngũ</span><span class="side-item">Customer 360</span
+            ><span class="side-item">CRM</span>
+          </aside>
+          <main class="app-main">
+            <div class="app-header">
+              <h2 class="metric-title">
+                <span class="revenue-title">Doanh số</span
+                ><span class="volume-title reveal">Sản lượng</span>
+              </h2>
+              <span class="window-controls" aria-hidden="true">– □ ×</span>
+            </div>
+            <div class="metric-pane revenue-pane reveal">
+              <div class="metric-summary">
+                <div>
+                  <small>Tổng doanh số</small><b class="metric-value reveal">1.256 tỷ VNĐ</b>
+                </div>
+                <span class="badge metric-growth reveal">▲ 12,8%</span>
+              </div>
+              <div class="chart">
+                <i class="bar" style="--h: 24%"></i><i class="bar" style="--h: 40%"></i
+                ><i class="bar" style="--h: 48%"></i><i class="bar" style="--h: 57%"></i
+                ><i class="bar" style="--h: 73%"></i><i class="bar" style="--h: 84%"></i
+                ><svg
+                  class="trend reveal"
+                  viewBox="0 0 360 100"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                >
+                  <polyline points="29,70 89,58 151,62 208,42 270,33 331,17" />
+                </svg>
+              </div>
+              <div class="chart-labels">
+                <span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span
+                ><span>T6</span>
+              </div>
+              <div class="filter-strip reveal">
+                <span>Thời gian</span><span>Khu vực</span><span>Tỉnh thành</span
+                ><span>Sản phẩm</span><span>Khách hàng</span>
+              </div>
+              <div class="filter-strip target-strip reveal">
+                <span>KPI</span><span>Tăng trưởng</span><span>Kết quả ↔ Mục tiêu</span>
+              </div>
+            </div>
+            <div class="metric-pane volume-pane reveal">
+              <div class="metric-summary">
+                <div>
+                  <small>Tổng sản lượng</small><b class="metric-value reveal">28.450 tấn</b>
+                </div>
+                <span class="badge metric-growth reveal">▲ 9,6%</span>
+              </div>
+              <div class="chart">
+                <i class="target-line reveal" aria-hidden="true"></i>
+                <i class="bar" style="--h: 30%"></i><i class="bar" style="--h: 46%"></i
+                ><i class="bar" style="--h: 51%"></i><i class="bar" style="--h: 64%"></i
+                ><i class="bar" style="--h: 77%"></i><i class="bar" style="--h: 94%"></i>
+              </div>
+              <div class="chart-labels">
+                <span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span
+                ><span>T6</span>
+              </div>
+              <div class="filter-strip reveal">
+                <span>Thời gian</span><span>Khu vực</span><span>Tỉnh thành</span
+                ><span>Sản phẩm</span><span>Khách hàng</span>
+              </div>
+              <div class="filter-strip target-strip reveal">
+                <span>KPI</span><span>Tăng trưởng</span><span>Kết quả ↔ Mục tiêu</span>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.bsdo.mount(4);
+  </script>
+</template>

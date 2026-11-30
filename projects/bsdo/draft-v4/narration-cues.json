@@ -1,0 +1,49 @@
+{
+  "1": {
+    "scattered": "Dữ liệu phân tán, thiếu kết nối.",
+    "unified": "Thông tin kinh doanh chưa được tập trung trên một nền tảng thống nhất."
+  },
+  "2": {
+    "platform": "BSDO Business Platform – nền tảng kết nối dữ liệu kinh doanh, khách hàng và hoạt động Sales trên cùng một hệ thống."
+  },
+  "3": {
+    "modules": "Từ doanh số, sản lượng, đội ngũ kinh doanh, khách hàng đến CRM và Dashboard tổng quan.",
+    "linked": "Tất cả được kết nối trên một nền tảng thống nhất."
+  },
+  "4": {
+    "revenue": "Theo dõi doanh số,",
+    "volume": "sản lượng, KPI và tăng trưởng theo thời gian, khu vực, tỉnh thành, sản phẩm và khách hàng.",
+    "targets": "Phân tích xu hướng, so sánh kết quả và xác định những mục tiêu cần tập trung."
+  },
+  "5": {
+    "rep": "Nắm bắt phạm vi phụ trách và kết quả của từng nhân viên.",
+    "manager": "Giúp đội ngũ chủ động theo dõi công việc, cấp quản lý đánh giá và điều phối hiệu quả."
+  },
+  "6": {
+    "profile": "Customer 360 tập trung thông tin khách hàng trên một hồ sơ duy nhất.",
+    "details": "Từ trang trại, quy mô chăn nuôi, lịch sử mua hàng đến sản phẩm sử dụng, doanh số và sản lượng.",
+    "overview": "Giúp Sales hiểu rõ khách hàng,",
+    "needs": "nắm bắt nhu cầu",
+    "potential": "và phát hiện tiềm năng phát triển."
+  },
+  "7": {
+    "calls": "CRM tích hợp trong Customer 360 giúp ghi nhận cuộc gọi, thăm khách hàng và cuộc họp.",
+    "schedule": "Lập lịch làm việc, theo dõi công việc, nhắc lịch chăm sóc",
+    "history": "và kết nối toàn bộ lịch sử tương tác với hồ sơ khách hàng."
+  },
+  "8": {
+    "metrics": "Dashboard tổng quan kết nối các chỉ số trọng yếu về doanh số, sản lượng, khách hàng và hiệu quả kinh doanh.",
+    "levels": "Từ toàn quốc đến khu vực, chi nhánh và khách hàng,",
+    "decisions": "hỗ trợ Sales và Ban lãnh đạo phân tích, ra quyết định kịp thời dựa trên dữ liệu."
+  },
+  "9": {
+    "search": "Ít thời gian tìm kiếm.",
+    "understand": "Hiểu khách hàng hơn.",
+    "proactive": "Chủ động hơn.",
+    "efficient": "Hiệu quả hơn."
+  },
+  "10": {
+    "brand": "BSDO Business Platform.",
+    "tagline": "Kết nối dữ liệu. Thúc đẩy kinh doanh."
+  }
+}

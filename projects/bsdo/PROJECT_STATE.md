@@ -1,18 +1,20 @@
 # PROJECT_STATE — BSDO
 
-## Đọc đầu tiên khi tiếp tục
-- Trạng thái: storyboard V4 đã được người dùng duyệt; CHƯA dựng theo V4.
-- Yêu cầu đầy đủ: START_HERE.md và approved-v4/storyboard.json.
-- Nguồn chuẩn để chuyển qua lại tài khoản: thư mục projects/bsdo/ trên nhánh bsdo-video-download.
-- baseline-v2/ là code cũ để tận dụng, không phải bản dựng đúng V4.
-- Giọng: nam miền Nam; chưa tạo. Người dùng báo đã bật Internet và xuất bản môi trường, cần kiểm tra kết nối mô hình ở máy thực thi mới.
-- Tiếp theo: tạo/đo voice; cập nhật 10 phần/24 khung V4; căn animation theo timestamps; kiểm tra và render 360p có voice để duyệt.
-- Chỉ dùng chữ BSDO/Business Platform, không biểu tượng logo. Từ ô 05 trở đi không laptop; mỗi phần có trang tiêu đề riêng; chuyển độc lập.
-- Không ép tổng thời lượng. Không xuất 1080p khi chưa được đồng ý riêng.
-- Video 80s/1080p và 99s/360p hiện có là bản cũ.
+## Trạng thái hiện tại
 
-## Cập nhật trước khi đổi tài khoản
-1. Lưu toàn bộ source đã sửa và các file âm thanh cần thiết vào thư mục dự án.
-2. Ghi trạng thái thực tế, đường dẫn bản dựng, kết quả kiểm tra và bước tiếp theo vào file này.
-3. Commit và push cùng nhánh, xác nhận push thành công rồi báo người dùng commit/link mới nhất.
-4. Không coi thông tin trong ZIP bàn giao ban đầu là mới nhất nếu thư mục dự án đã thay đổi.
+- Nhánh bàn giao chung `bsdo-video-download` tại `TDA1222/hyperframes`.
+- Storyboard V4 đã được người dùng duyệt. Đã dựng đủ 10 phần và đối chiếu với 24 khung V4. Tệp duyệt gốc trong `approved-v4/` giữ nguyên nội dung tại thời điểm bàn giao.
+- [Nguồn bản nháp V4](draft-v4/README.md) chứa composition HTML, chuyển động GSAP, 10 tệp thoại FLAC và mốc từng cụm đọc. Giọng tổng hợp Adam, preset nam miền Nam của VieNeu 3.8.5 / VieNeu-TTS-v3-Turbo.
+- [BSDO_V4_360p.mp4](../../deliverables/BSDO_V4_360p.mp4) là bản chờ duyệt hình và giọng. H.264 640 × 360, 30 fps, 2.942 khung hình, dài 98,067 giây. Âm thanh AAC stereo 48 kHz. Dựng theo thời lượng đọc đã đo.
+- Hình chỉ dùng chữ BSDO / Business Platform cho thương hiệu. Laptop xuất hiện trong khung 02 và 04. Từ khung 05, các phần dùng nền desktop và cửa sổ phần mềm. Số liệu và hồ sơ khách hàng trên màn hình là minh họa.
+
+## Kết quả kiểm tra
+
+- Hyperframes lint qua 11 tệp HTML. Browser check qua 27 mốc bố cục và 36 phép kiểm tra tương phản, với 0 lỗi. Còn 26 cảnh báo nhịp đọc, chủ yếu ở tiêu đề 1 giây và các popup đổi theo lời.
+- Đã đối chiếu 24 ảnh trích từ MP4 với storyboard. FFmpeg giải mã toàn bộ hình và tiếng thành công. Cả 10 đoạn thoại trong bản mix khớp mốc nguồn trong vòng 1 khung hình. Mức tổng hợp −15,5 LUFS, true peak −1,7 dBFS.
+
+## Bước tiếp theo
+
+1. Người dùng duyệt bản 360p, ưu tiên nhịp đọc, phát âm tên tiếng Anh và thời gian đọc popup CRM/Customer 360.
+2. Nếu có góp ý, cập nhật nguồn và dựng lại 360p trên cùng nhánh. Chỉ xuất 1080p khi có đồng ý riêng. Video 80 giây/1080p và 99 giây/360p là các bản cũ.
+3. Trước khi đổi tài khoản, lưu source, audio, mốc dựng và kết quả kiểm tra ở đây, rồi commit và push cùng nhánh. Gói ZIP là bản chụp lúc bàn giao ban đầu.

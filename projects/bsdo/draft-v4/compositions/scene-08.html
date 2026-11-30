@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-08" data-width="640" data-height="360">
+    <section id="scene-08-art" class="stage">
+      <div class="title">
+        <h1>DASHBOARD TỔNG QUAN</h1>
+        <p class="subhead">PHÂN TÍCH ĐA CẤP</p>
+        <div class="accent"></div>
+      </div>
+      <div class="content">
+        <div class="app reveal">
+          <aside class="sidebar">
+            <strong class="side-brand">BSDO</strong><span class="side-sub">Business Platform</span
+            ><span class="side-item active">Tổng quan</span><span class="side-item">Doanh số</span
+            ><span class="side-item">Sản lượng</span><span class="side-item">Đội ngũ</span
+            ><span class="side-item">Customer 360</span><span class="side-item">CRM</span>
+          </aside>
+          <main class="app-main">
+            <div class="app-header">
+              <h2>Dashboard tổng quan</h2>
+              <span class="window-controls" aria-hidden="true">– □ ×</span>
+            </div>
+            <div class="dashboard">
+              <div class="levels reveal">
+                <span data-level="0">Toàn quốc</span><span data-level="1">Khu vực</span
+                ><span data-level="2">Chi nhánh</span><span data-level="3">Khách hàng</span>
+              </div>
+              <div class="stats">
+                <div class="stat reveal">
+                  <small>Doanh số</small><strong class="kpi-number reveal">32,8 tỷ</strong>
+                </div>
+                <div class="stat reveal">
+                  <small>Sản lượng</small><strong class="kpi-number reveal">1.460 tấn</strong>
+                </div>
+                <div class="stat reveal">
+                  <small>Khách hàng</small><strong class="kpi-number reveal">320</strong>
+                </div>
+                <div class="stat reveal">
+                  <small>Kế hoạch</small><strong class="kpi-number reveal">40,0 tỷ</strong>
+                </div>
+              </div>
+              <div class="dashboard-chart reveal">
+                <div class="chart-heading">Doanh số theo tháng</div>
+                <div class="chart">
+                  <i class="bar" style="--h: 22%"></i><i class="bar" style="--h: 32%"></i
+                  ><i class="bar" style="--h: 47%"></i><i class="bar" style="--h: 57%"></i
+                  ><i class="bar" style="--h: 71%"></i><i class="bar" style="--h: 91%"></i
+                  ><svg
+                    class="trend reveal"
+                    viewBox="0 0 360 100"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  >
+                    <polyline points="29,70 89,58 151,62 208,42 270,33 331,17" />
+                  </svg>
+                </div>
+                <div class="chart-labels">
+                  <span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span
+                  ><span>T6</span>
+                </div>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+    window.bsdo.mount(8);
+  </script>
+</template>
