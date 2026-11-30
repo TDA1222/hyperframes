@@ -1,0 +1,34 @@
+# BSDO V5 · Bản nháp 360p
+
+[Bản nháp MP4](../../../deliverables/BSDO_V5_360p.mp4) dài 81,53 giây, 640 × 360 ở 30 fps. Chín phần theo đúng [bản chép lời trong Word](../storyboard-v5/detail/script-docx.json). Giọng đọc tổng hợp Adam, preset nam miền Nam của VieNeu 3.8.5 / VieNeu-TTS-v3-Turbo. Chín tệp FLAC dùng đúng các đoạn đã đo thời gian cho storyboard.
+
+| Mốc      | Nội dung                      |
+| -------- | ----------------------------- |
+| 00:00.00 | Dữ liệu phân tán              |
+| 00:06.27 | Laptop BSDO                   |
+| 00:14.13 | Sáu phân hệ                   |
+| 00:23.20 | Doanh số, sản lượng và chỉ số |
+| 00:33.80 | Customer 360                  |
+| 00:47.10 | CRM tích hợp                  |
+| 00:58.53 | Dashboard tổng quan           |
+| 01:10.13 | Bốn giá trị                   |
+| 01:15.17 | Khung kết BSDO                |
+
+## Sửa và xuất lại
+
+- Chạy `git lfs pull` để lấy audio và video. `index.html` là composition gốc. Chín cảnh trong `compositions/` chứa giao diện HTML chỉnh sửa được. `assets/motion.js` điều khiển các chuyển động trên một timeline GSAP cho mỗi cảnh.
+- Nếu cập nhật bố cục hoặc timecode trong storyboard, chạy lại bộ tạo sau khi phục vụ thư mục dự án BSDO trên máy. Bộ tạo đọc hình từ bản storyboard HTML và thời lượng chín tệp FLAC. Việc chỉnh trực tiếp các cảnh đã tạo sẽ cần áp lại sau khi chạy bộ tạo.
+- Font Noto Sans rút gọn cho tiếng Việt và ba hiệu ứng âm thanh kế thừa từ bản V4. Bản nháp có lời đọc và hiệu ứng ở thao tác chính.
+
+```bash
+python -m http.server 5382 --bind 127.0.0.1 --directory projects/bsdo
+```
+
+```bash
+node projects/bsdo/draft-v5/build.cjs http://127.0.0.1:5382/storyboard-v5/detail/
+node packages/cli/dist/cli.js lint projects/bsdo/draft-v5
+node packages/cli/dist/cli.js check projects/bsdo/draft-v5
+node packages/cli/dist/cli.js render projects/bsdo/draft-v5 --format mp4 --quality draft --crf 20 --fps 30 --output deliverables/BSDO_V5_360p.mp4
+```
+
+[Kết quả duyệt kỹ thuật](REVIEW.md)

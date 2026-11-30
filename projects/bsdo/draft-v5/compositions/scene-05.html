@@ -1,0 +1,132 @@
+<template>
+  <div id="root" data-composition-id="scene-05" data-width="640" data-height="360">
+    <div class="art frame-05 detail-art">
+      <div class="light"></div>
+      <div class="app" data-stage="business">
+        <div class="ui-screen ui-customer">
+          <div class="ui-sidebar">
+            <b>BSDO</b><small>Business Platform</small><span>Tổng quan</span><span>Doanh số</span
+            ><span>Sản lượng</span><span class="ui-selected">Khách hàng</span><span>CRM</span
+            ><span>Báo cáo</span>
+          </div>
+          <div class="ui-main">
+            <header class="ui-header"><b>Customer 360</b><span>Sales Miền Nam</span></header>
+            <div class="ui-customer-profile">
+              <span class="ui-avatar">A</span>
+              <div class="ui-profile-name">
+                <b>Khách hàng A</b><small>KH000123 · Long An</small>
+              </div>
+              <span class="ui-status">Đang hoạt động</span>
+            </div>
+            <p class="ui-tabs">Tổng quan　　Lịch sử mua hàng　　Doanh số &amp; Sản lượng</p>
+            <div class="ui-split ui-customer-details">
+              <section class="ui-panel">
+                <h4>Đặc điểm</h4>
+                <table class="ui-table">
+                  <thead>
+                    <tr>
+                      <th>Hồ sơ</th>
+                      <th>Thông tin</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Phân loại</td>
+                      <td>Trang trại</td>
+                    </tr>
+                    <tr>
+                      <td>Khu vực</td>
+                      <td>Long An</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </section>
+              <section class="ui-panel">
+                <h4>Thông tin trang trại</h4>
+                <table class="ui-table">
+                  <thead>
+                    <tr>
+                      <th>Chỉ số</th>
+                      <th>Giá trị</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Quy mô</td>
+                      <td>10.000 con</td>
+                    </tr>
+                    <tr>
+                      <td>Nhóm sản phẩm</td>
+                      <td>Thức ăn</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </section>
+            </div>
+            <div class="ui-split ui-customer-analysis">
+              <section class="ui-panel">
+                <h4>Lịch sử mua hàng</h4>
+                <div class="ui-plot">
+                  <div class="chart" aria-hidden="true">
+                    <i style="--bar: 27%"></i><i style="--bar: 37%"></i><i style="--bar: 43%"></i
+                    ><i style="--bar: 58%"></i><i style="--bar: 64%"></i><i style="--bar: 82%"></i>
+                  </div>
+                  <div class="ui-plot-labels">
+                    <span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span
+                    ><span>T6</span>
+                  </div>
+                </div>
+              </section>
+              <section class="ui-panel">
+                <h4>Tình hình kinh doanh</h4>
+                <div class="ui-stats">
+                  <div class="ui-stat"><span>Doanh số 12 tháng</span><b>12,4 tỷ</b></div>
+                  <div class="ui-stat"><span>Sản lượng 12 tháng</span><b>2.947 tấn</b></div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="screen-overlay">
+          <div class="customer-pin">
+            <div class="glass"><strong>Khách hàng A</strong><span>Hồ sơ đã chọn</span></div>
+          </div>
+          <div class="customer-board">
+            <div class="glass"><strong>Đặc điểm</strong><span>Thông tin hồ sơ</span></div>
+            <div class="glass"><strong>Lịch sử mua hàng</strong><span>Đơn hàng</span></div>
+            <div class="glass">
+              <strong>Tình hình kinh doanh</strong><span>Kết quả theo kỳ</span>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="32">
+            <div class="customer-pin customer-pick">
+              <div class="glass"><strong>Khách hàng A</strong></div>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="38">
+            <div class="glass customer-overlay active-detail">
+              <strong>Tổng quan khách hàng</strong><span>Một hồ sơ duy nhất</span>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="39">
+            <div class="glass customer-overlay active-detail">
+              <strong>Nhu cầu khách hàng</strong><span>Giao hàng đúng lịch</span>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="40">
+            <div class="glass customer-overlay active-detail">
+              <strong>Tiềm năng phát triển</strong><span>Mở rộng quy mô trang trại</span>
+            </div>
+          </div>
+          <div class="detail-pointer video-pointer">➤</div>
+          <div class="click-ripple" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="detail-chapter-title scene-title">Customer 360</div>
+      <span class="sample-label">Dữ liệu minh họa</span>
+    </div>
+  </div>
+  <script>
+    window.bsdoV5.mount("05");
+  </script>
+</template>

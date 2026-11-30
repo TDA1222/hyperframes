@@ -1,0 +1,121 @@
+<template>
+  <div id="root" data-composition-id="scene-06" data-width="640" data-height="360">
+    <div class="art frame-06 detail-art">
+      <div class="light"></div>
+      <div class="app">
+        <div class="ui-screen ui-crm">
+          <div class="ui-sidebar">
+            <b>BSDO</b><small>Business Platform</small><span>Tổng quan</span><span>Doanh số</span
+            ><span>Sản lượng</span><span>Khách hàng</span><span class="ui-selected">CRM</span
+            ><span>Báo cáo</span>
+          </div>
+          <div class="ui-main">
+            <header class="ui-header"><b>CRM tích hợp</b><span>Sales Miền Nam</span></header>
+            <p class="ui-filters">Khách hàng A　·　Lịch sử tương tác</p>
+            <div class="ui-stats">
+              <div class="ui-stat"><span>Tương tác</span><b>86</b></div>
+              <div class="ui-stat"><span>Cuộc gọi</span><b>34</b></div>
+              <div class="ui-stat"><span>Thăm khách</span><b>28</b></div>
+              <div class="ui-stat"><span>Công việc</span><b>12</b></div>
+            </div>
+            <p class="ui-tabs">Hoạt động　　Lịch làm việc　　Công việc　　Follow-up</p>
+            <section class="ui-panel">
+              <h4>Danh sách hoạt động</h4>
+              <table class="ui-table">
+                <thead>
+                  <tr>
+                    <th>Hoạt động</th>
+                    <th>Ngày</th>
+                    <th>Phụ trách</th>
+                    <th>Trạng thái</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Gọi xác nhận đơn</td>
+                    <td>12/06</td>
+                    <td>Sales A</td>
+                    <td>Đã hoàn tất</td>
+                  </tr>
+                  <tr>
+                    <td>Thăm khách hàng</td>
+                    <td>15/06</td>
+                    <td>Sales A</td>
+                    <td>Đã lên lịch</td>
+                  </tr>
+                  <tr>
+                    <td>Lịch làm việc</td>
+                    <td>17/06</td>
+                    <td>Sales A</td>
+                    <td>Đã lên lịch</td>
+                  </tr>
+                  <tr>
+                    <td>Theo dõi công việc</td>
+                    <td>18/06</td>
+                    <td>Sales B</td>
+                    <td>Đang xử lý</td>
+                  </tr>
+                  <tr>
+                    <td>Follow-up</td>
+                    <td>20/06</td>
+                    <td>Sales B</td>
+                    <td>Cần thực hiện</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+          </div>
+        </div>
+        <div class="screen-overlay">
+          <div class="overlay-state" data-state="43">
+            <div class="screen-highlight crm-activity-region"></div>
+            <div class="glass crm-callout active-detail">
+              <strong>Cuộc gọi</strong><span>Đã ghi nhận</span>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="44">
+            <div class="screen-highlight crm-activity-region"></div>
+            <div class="glass crm-callout active-detail">
+              <strong>Thăm khách hàng</strong><span>Đã hẹn ngày</span>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="45">
+            <div class="screen-highlight crm-activity-region"></div>
+            <div class="glass crm-callout active-detail">
+              <strong>Lịch làm việc</strong><span>Lịch hẹn sắp tới</span>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="46">
+            <div class="screen-highlight crm-activity-region"></div>
+            <div class="glass crm-callout active-detail">
+              <strong>Lịch sử tương tác</strong><span>Cuộc gọi · Thăm khách · Lịch làm việc</span>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="47">
+            <div class="screen-highlight crm-activity-region"></div>
+            <div class="glass crm-callout active-detail">
+              <strong>Công việc</strong><span>Đang theo dõi</span>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="48">
+            <div class="screen-highlight crm-activity-region"></div>
+            <div class="glass crm-callout active-detail">
+              <strong>Follow-up</strong><span>Việc cần làm tiếp</span>
+            </div>
+          </div>
+          <div class="overlay-state" data-state="49">
+            <div class="screen-highlight crm-customer-region"></div>
+            <div class="glass crm-callout active-detail">
+              <strong>Hồ sơ Khách hàng A</strong><span>Cuộc gọi · Thăm khách · Follow-up</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="detail-chapter-title scene-title">CRM tích hợp</div>
+      <span class="sample-label">Dữ liệu minh họa</span>
+    </div>
+  </div>
+  <script>
+    window.bsdoV5.mount("06");
+  </script>
+</template>

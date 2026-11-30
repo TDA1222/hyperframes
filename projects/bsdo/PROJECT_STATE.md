@@ -2,6 +2,7 @@
 
 ## Lượt duyệt hiện tại
 
+- [Bản nháp 360p V5](../../deliverables/BSDO_V5_360p.mp4) đã dựng theo storyboard 9 phần, dài 81,53 giây ở 640 × 360, 30 fps. [Nguồn dựng và mốc xem nhanh](draft-v5/README.md) · [Kết quả kiểm tra V5](draft-v5/REVIEW.md).
 - [Storyboard V5 theo hinh.docx](../../deliverables/BSDO_Storyboard_V5_ChiTiet.pdf) là tài liệu duyệt hiện tại. Gồm 9 phần và 66 khung minh họa, với 9 hình gốc đặt cạnh 9 đoạn đọc nguyên văn để đối chiếu. Chỉ dẫn trong Word được ghi riêng. [Lời đọc và ghi chú gốc](storyboard-v5/detail/script-docx.json) · [Mốc và chỉ dẫn từng khung](storyboard-v5/detail/frames.json) · [Nguồn trình bày](storyboard-v5/detail/index.html).
 - Các màn hình trong khung triển khai dựng lại chính diện, cạnh thẳng, bằng HTML/CSS theo bố cục trong Word. Báo cáo Sản lượng, Customer 360, CRM và Sales Workspace có sidebar, bảng dữ liệu và biểu đồ dựng bằng thành phần có thể chỉnh sửa. Số liệu trên giao diện là minh họa. Các trang có màn hình phần mềm đặt bản dựng lại cạnh hình tham chiếu.
 - Cảnh mở có bốn cửa sổ dữ liệu rời trước khi gom về tâm. Phần 02 chỉ hiện laptop ở giữa. Sáu icon ở phần 03 giữ ổn định quanh giây 19. Trong Customer 360, thẻ Khách hàng A thu về góc trên trái trước ba popup Đặc điểm, Lịch sử mua hàng và Tình hình kinh doanh.
@@ -17,7 +18,7 @@
 - 0–10 giây mở bằng thẻ dữ liệu rời rạc, gom về giữa rồi hiện màn hình BSDO. Sau đó lần lượt giới thiệu các nhóm chức năng. Sáu icon đứng yên quanh giây 19.
 - Đoạn doanh số có 12 popup theo từ khóa, gồm doanh số, sản lượng, KPI và tăng trưởng. Customer 360 thu thẻ Khách hàng A về góc trên trái sau click rồi mở sáu thẻ chi tiết theo thứ tự. Xanh lá sáng là màu chủ đạo, các nhóm dữ liệu dùng thêm xanh dương, tím, cam và hồng. Số liệu và hồ sơ trên màn hình là minh họa.
 
-## Kết quả kiểm tra
+## Kết quả kiểm tra bản V4
 
 - Hyperframes lint qua 11 tệp HTML. Browser check qua 42 mốc bố cục và 41 phép kiểm tra tương phản, với 0 lỗi. Còn 41 cảnh báo thời gian đọc, chủ yếu ở tiêu đề và các popup đổi nhanh theo lời.
 - Ba ảnh trình duyệt ở 18,95, 19,00 và 19,20 giây giống nhau từng pixel. Đã kiểm tra đoạn gom thẻ, 12 popup doanh số, thứ tự click rồi thu thẻ và 6 thẻ chi tiết Customer 360.
@@ -25,6 +26,6 @@
 
 ## Bước tiếp theo
 
-1. Duyệt storyboard V5 theo hinh.docx và các mốc hành động trước khi dựng video.
-2. Khi V5 được duyệt, dựng bản nháp 360p từ storyboard trên cùng nhánh. Chỉ xuất 1080p khi có đồng ý riêng. Video 80 giây/1080p và 99 giây/360p là các bản cũ.
+1. Duyệt hình, nhịp chuyển động và giọng đọc trên bản V5 360p.
+2. Chỉ xuất 1080p khi có đồng ý riêng. Video 80 giây/1080p và 99 giây/360p là các bản cũ.
 3. Trước khi đổi tài khoản, lưu source, audio, mốc dựng và kết quả kiểm tra ở đây, rồi commit và push cùng nhánh. Gói ZIP là bản chụp lúc bàn giao ban đầu.
