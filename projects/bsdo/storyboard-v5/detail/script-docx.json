@@ -1,0 +1,67 @@
+{
+  "source": "hinh.docx",
+  "sha256": "68e287ff88821f58e1deb558c330b11319b4deb7400831657207a1fbb815634a",
+  "scenes": [
+    {
+      "chapter": "01",
+      "voice": "Dữ liệu phân tán, thiếu kết nối. Thông tin kinh doanh chưa được tập trung trên một nền tảng thống nhất.",
+      "reference": "reference/01.jpg",
+      "notes": [
+        "Các cửa sổ dữ liệu lần lượt xuất hiện.",
+        "Các đường kết nối đứt đoạn, dấu X xuất hiện.",
+        "Thu gọn khung hình, chuyển sang cảnh các dữ liệu hội tụ vào BSDO Business Platform."
+      ]
+    },
+    {
+      "chapter": "02",
+      "voice": "BSDO Business Platform – nền tảng kết nối dữ liệu kinh doanh, khách hàng và hoạt động Sales trên cùng một hệ thống.",
+      "reference": "reference/02.jpg",
+      "notes": [
+        "(có thể phần này bung logo ra + voice + text như vậy thôi)",
+        "Gợi ý chuyển cảnh: Từ hình trước, các cửa sổ dữ liệu rời rạc bắt đầu di chuyển, hội tụ về chiếc laptop trung tâm. Logo BSDO xuất hiện cùng hiệu ứng ánh sáng xanh, sau đó các module lần lượt mở ra."
+      ]
+    },
+    {
+      "chapter": "03",
+      "voice": "Từ doanh số, sản lượng, nhân viên kinh doanh, khách hàng đến CRM và hệ thống Dashboard tổng quan – tất cả được kết nối trong một nền tảng thống nhất.",
+      "reference": "reference/03.jpg",
+      "notes": []
+    },
+    {
+      "chapter": "04",
+      "voice": "Theo dõi doanh số, sản lượng, KPI, tăng trưởng theo thời gian, khu vực, sản phẩm và khách hàng. Phân tích xu hướng, so sánh kết quả và nhanh chóng xác định những mục tiêu cần tập trung.",
+      "reference": "reference/04.jpg",
+      "notes": []
+    },
+    {
+      "chapter": "05",
+      "voice": "Customer 360 tập trung toàn bộ thông tin khách hàng trên một hồ sơ duy nhất. Từ đặc điểm, lịch sử mua hàng đến tình hình kinh doanh – giúp Sales hiểu rõ khách hàng, nắm bắt nhu cầu và phát hiện tiềm năng phát triển.",
+      "reference": "reference/05.jpg",
+      "notes": []
+    },
+    {
+      "chapter": "06",
+      "voice": "CRM tích hợp giúp quản lý cuộc gọi, thăm khách hàng, lịch làm việc và toàn bộ lịch sử tương tác. Theo dõi công việc, nhắc nhở Follow-up và kết nối mỗi hoạt động chăm sóc với hồ sơ khách hàng.",
+      "reference": "reference/06.jpg",
+      "notes": []
+    },
+    {
+      "chapter": "07",
+      "voice": "Hệ thống Dashboard tổng quan kết nối các chỉ số trọng yếu, cung cấp góc nhìn toàn diện về hoạt động kinh doanh – hỗ trợ Sales và Ban lãnh đạo theo dõi, phân tích và ra quyết định kịp thời dựa trên dữ liệu.",
+      "reference": "reference/07.jpg",
+      "notes": []
+    },
+    {
+      "chapter": "08",
+      "voice": "Ít thời gian tìm kiếm. Hiểu khách hàng hơn. Chủ động hơn. Hiệu quả hơn.",
+      "reference": "reference/08.jpg",
+      "notes": []
+    },
+    {
+      "chapter": "09",
+      "voice": "BSDO Business Platform – Kết nối dữ liệu. Thúc đẩy kinh doanh.",
+      "reference": "reference/09.jpg",
+      "notes": []
+    }
+  ]
+}

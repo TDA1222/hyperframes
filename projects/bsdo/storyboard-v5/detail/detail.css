@@ -190,55 +190,6 @@
   width: 100%;
   background: var(--brand-primary);
 }
-.team-profile-detail {
-  position: absolute;
-  inset: 24% 12% 12%;
-  display: grid;
-  align-content: center;
-  padding: 2cqw;
-}
-.team-profile-detail .meter {
-  margin-top: 1.2cqw;
-  width: 72%;
-}
-.is-highlighted,
-.detail-art .glass.active-detail {
-  background: var(--panel-lime);
-  outline: 1px solid var(--brand-primary);
-  outline-offset: -1px;
-}
-.team-detail {
-  position: absolute;
-  inset: 21% 5% 6%;
-  text-align: center;
-  display: grid;
-  align-content: center;
-  gap: 0.8cqw;
-}
-.team-lead {
-  justify-self: center;
-  min-width: 20%;
-}
-.team-reps {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1cqw;
-}
-.team-lead + .team-reps {
-  position: relative;
-  margin-top: 1cqw;
-}
-.team-lead + .team-reps::before {
-  content: "";
-  position: absolute;
-  inset: -1cqw 16% auto;
-  height: 1cqw;
-  border: 1px solid var(--brand-primary);
-  border-bottom: 0;
-}
-.team-task {
-  justify-self: center;
-}
 .detail-art .customer-pick {
   inset: 42% 24% auto;
   width: auto;
@@ -275,33 +226,154 @@
 .customer-overlay strong {
   font-size: 2.45cqw;
 }
-.detail-art .crm-actions .glass.active-detail {
-  align-content: center;
+.reference-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  margin-top: 20px;
 }
-.detail-art .crm-actions .glass.active-detail strong {
-  font-size: 1.9cqw;
+.reference-grid figure {
+  margin: 0;
 }
-.detail-art .crm-history-detail {
-  inset: 23% 7% 8%;
-  width: auto;
-  grid-template-rows: auto repeat(3, 1fr);
+.reference-image {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+.reference-grid figcaption {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.reference-copy {
+  padding: 16px 18px;
+  background: var(--brand-white);
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.reference-copy h3 {
   color: var(--brand-dark);
-  font-size: 1.85cqw;
+  font-size: 16px;
 }
-.dashboard-decision .chart i:last-child {
-  box-shadow: 0 0 1cqw #00e769;
-  border: 1px solid var(--brand-dark);
+.reference-copy h3:not(:first-child) {
+  margin-top: 16px;
 }
-.detail-art .levels {
-  display: flex;
-  gap: 1.2cqw;
-  align-items: center;
+.reference-copy ul {
+  padding-left: 1.25em;
+  margin: 5px 0 0;
 }
-.detail-art .levels b {
-  background: var(--brand-lime);
+.reference-copy li + li {
+  margin-top: 8px;
 }
-.detail-art .levels span {
-  white-space: nowrap;
+.source-screen {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+.detail-art .device,
+.detail-art .core {
+  overflow: hidden;
+  display: block;
+}
+.detail-art .device img,
+.detail-art .core img {
+  position: absolute;
+  inset: 0;
+}
+.detail-art .stand {
+  width: 70%;
+  height: 8%;
+  left: 15%;
+  top: 75%;
+  clip-path: polygon(9% 0, 91% 0, 100% 66%, 97% 85%, 3% 85%, 0 66%);
+  background: linear-gradient(#cce6d0, #198345 57%, #062c15 70%);
+}
+.detail-art .core {
+  border: 0.65cqw solid #102c1a;
+}
+.detail-art .modules .glass:nth-child(3) strong {
+  font-size: 1.65cqw;
+}
+.detail-art .fragment {
+  padding: 0.28cqw;
+  overflow: hidden;
+  background: var(--brand-white);
+}
+.detail-art .fragment img {
+  height: auto;
+  aspect-ratio: 16 / 8;
+  border-radius: 0.35cqw;
+}
+.detail-art .fragment strong {
+  display: block;
+  padding: 0.3cqw;
+  font-size: 1.65cqw;
+}
+.detail-art .app {
+  display: block;
+}
+.screen-overlay {
+  position: absolute;
+  inset: 0;
+}
+.screen-overlay .glass {
+  background: var(--brand-white);
+  box-shadow: 0 0.55cqw 1.4cqw #00341a59;
+}
+.screen-overlay .active-detail {
+  border-color: var(--brand-primary);
+}
+.screen-overlay .detail-focus {
+  inset: 31% 6% 21% 23%;
+}
+.customer-standby {
+  background: #edf4ec78;
+}
+.detail-art .customer-pin:not(.customer-pick) {
+  left: 17%;
+  top: 9%;
+  width: 31%;
+}
+.detail-art .customer-board {
+  inset: 64% 5% 9% 16%;
+}
+.detail-art .customer-board .glass {
+  align-content: center;
+  padding: 0.7cqw;
+}
+.screen-highlight {
+  position: absolute;
+  border: 0.55cqw solid var(--brand-lime);
+  border-radius: 0.8cqw;
+  box-shadow: 0 0 0 0.23cqw var(--brand-dark);
+}
+.crm-activity-region {
+  inset: 47% 5% 8% 20%;
+}
+.crm-customer-region {
+  inset: 5% 23% 74% 16%;
+}
+.crm-callout,
+.dashboard-callout {
+  position: absolute;
+  right: 4%;
+  bottom: 8%;
+  max-width: 58%;
+}
+.dash-kpis {
+  inset: 20% 3% 64% 15%;
+}
+.dash-kpi {
+  inset: 20% 66% 64% 15%;
+}
+.dash-overview {
+  inset: 20% 3% 7% 15%;
+}
+.dash-chart {
+  inset: 40% 64% 33% 15%;
 }
 .open-merge .fragment {
   opacity: 0.63;
@@ -334,6 +406,7 @@
 }
 .hero-build .stand {
   opacity: 0.7;
+  transform: scaleX(0.8) translateY(-24%);
 }
 .hero-sweep .device {
   box-shadow:
@@ -347,10 +420,11 @@
   margin: 2rem;
 }
 
-@media (max-width: 850px) {
+@media screen and (max-width: 850px) {
   .detail-sheet {
     padding: 18px;
   }
+  .reference-grid,
   .frame-row {
     grid-template-columns: 1fr;
     gap: 8px;

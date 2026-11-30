@@ -1,64 +1,65 @@
 {
   "fps": 30,
-  "durationFrames": 2942,
+  "durationFrames": 2446,
   "chapters": [
     {
       "chapter": "01",
       "title": "Dữ liệu phân tán",
       "art": "01",
+      "reference": "reference/01.jpg",
       "frames": [
         {
+          "frame": 1,
           "start": 0,
           "title": "Vào văn phòng",
           "visual": "open:1",
           "action": "Đặt nhân viên và laptop ở giữa, nền xanh đậm. Thẻ doanh số và sản lượng xuất hiện ở hai phía.",
           "transition": "Vào hình trực tiếp. Các thẻ lên lần lượt, giữ trục máy quay cố định.",
-          "frame": 1,
-          "end": 34
+          "end": 26
         },
         {
-          "start": 34,
+          "frame": 2,
+          "start": 26,
           "title": "Mỗi nguồn một cửa sổ",
           "visual": "open:2",
           "action": "Bổ sung hai thẻ Khách hàng và Sales quanh nhân viên. Bốn thẻ có khoảng cách rõ.",
           "transition": "Thẻ đến từ các phía với độ lệch nhỏ, rồi dừng.",
           "voice": "Dữ liệu phân tán,",
-          "readUntil": 60,
-          "frame": 2,
-          "end": 60
+          "end": 61,
+          "readUntil": 61
         },
         {
-          "start": 60,
+          "frame": 3,
+          "start": 61,
           "title": "Kết nối bị ngắt",
           "visual": "open:3",
           "action": "Nét đứt xuất hiện giữa các thẻ. Dấu × đỏ đặt đúng tại chỗ ngắt.",
           "transition": "Hiện nét đứt trước, sau đó nhấn dấu × một lần.",
           "voice": "thiếu kết nối.",
-          "readUntil": 84,
-          "frame": 3,
-          "end": 88
+          "end": 97,
+          "readUntil": 97
         },
         {
-          "start": 88,
+          "frame": 4,
+          "start": 97,
           "title": "Các nguồn vẫn tách rời",
           "visual": "open:4",
           "action": "Giữ nhân viên ở tâm và bốn cửa sổ ở các góc. Tăng nhẹ độ sáng của những đường nối dang dở.",
           "transition": "Tiến vào chậm, giữ chữ trên thẻ đủ đọc.",
           "voice": "Thông tin kinh doanh chưa được tập trung",
-          "readUntil": 137,
-          "frame": 4,
-          "end": 137
+          "end": 139,
+          "readUntil": 139
         },
         {
-          "start": 137,
+          "frame": 5,
+          "start": 139,
           "title": "Thu các cửa sổ về tâm",
           "visual": "open:merge",
           "action": "Cho chữ trên thẻ mờ trước, sau đó các khung kính đi theo quỹ đạo cong về một điểm sáng giữa màn hình.",
-          "transition": "Giảm tốc khi các lớp gặp nhau. Dùng chính điểm sáng đó để mở khung 02.",
+          "transition": "Chữ mờ trước. Cho bốn cửa sổ gom vào giữa, hướng về màn hình ở hình 02.",
           "voice": "trên một nền tảng thống nhất.",
-          "readUntil": 173,
-          "frame": 5,
-          "end": 184
+          "end": 188,
+          "readUntil": 177
         }
       ]
     },
@@ -66,48 +67,49 @@
       "chapter": "02",
       "title": "BSDO Business Platform",
       "art": "02",
+      "reference": "reference/02.jpg",
       "frames": [
         {
-          "start": 184,
-          "title": "Mở màn hình từ điểm hội tụ",
-          "visual": "hero:build",
-          "action": "Từ điểm sáng, hiện mặt kính và chân màn hình. Bố cục đối xứng.",
-          "transition": "Mở từ giữa ra hai bên, cho ánh xanh chanh lan trước chữ.",
           "frame": 6,
-          "end": 218
+          "start": 188,
+          "title": "Mở laptop ở tâm",
+          "visual": "hero:build",
+          "action": "Từ điểm hội tụ, hiện mặt kính của laptop đặt chính giữa. Ánh xanh làm nổi viền máy.",
+          "transition": "Dùng điểm sáng ở cuối hình 01 làm tâm của mặt kính.",
+          "end": 203
         },
         {
-          "start": 218,
+          "frame": 7,
+          "start": 203,
           "title": "Hiện tên nền tảng",
           "visual": "hero:brand",
-          "action": "Chữ BSDO và Business Platform ở giữa màn hình. Nền xanh đậm, viền xanh chanh.",
+          "action": "Hiện màn hình BSDO lấy từ hình 02, với tên nền tảng ở giữa laptop.",
           "transition": "Một lần tăng sáng viền, sau đó giữ chữ ổn định.",
           "voice": "BSDO Business Platform –",
-          "readUntil": 279,
-          "frame": 7,
-          "end": 279
+          "end": 255,
+          "readUntil": 255
         },
         {
-          "start": 279,
+          "frame": 8,
+          "start": 255,
           "title": "Giữ màn hình ở giữa",
           "visual": "hero:sweep",
           "action": "Cho dải gradient thương hiệu lướt trên mặt kính. Màn hình và chữ ở cùng vị trí.",
           "transition": "Ánh sáng lướt nhẹ từ trái sang phải.",
           "voice": "nền tảng kết nối dữ liệu kinh doanh,",
-          "readUntil": 345,
-          "frame": 8,
-          "end": 345
+          "end": 326,
+          "readUntil": 326
         },
         {
-          "start": 345,
+          "frame": 9,
+          "start": 326,
           "title": "Khép cảnh giới thiệu",
           "visual": "hero:hold",
-          "action": "Tiếp tục giữ màn hình BSDO ở giữa. Giảm dần đèn viền để chuẩn bị sang sáu phân hệ.",
-          "transition": "Cắt sang khung 03 khi lời chuyển sang liệt kê chức năng.",
+          "action": "Giữ laptop và tên BSDO ở giữa khi lời giới thiệu kết thúc.",
+          "transition": "Dịu ánh viền và chuyển sang sáu thẻ chức năng ở hình 03.",
           "voice": "khách hàng và hoạt động Sales trên cùng một hệ thống.",
-          "readUntil": 417,
-          "frame": 9,
-          "end": 428
+          "end": 424,
+          "readUntil": 413
         }
       ]
     },
@@ -115,311 +117,231 @@
       "chapter": "03",
       "title": "Sáu phân hệ",
       "art": "03",
+      "reference": "reference/03.jpg",
       "frames": [
         {
-          "start": 428,
+          "frame": 10,
+          "start": 424,
           "title": "Chuẩn bị sáu phân hệ",
           "visual": "modules:0",
           "action": "Hiện chữ BSDO trên kính ở trung tâm. Để trống vị trí các thẻ xung quanh.",
           "transition": "Giữ cùng tâm hình với khung 02.",
-          "frame": 10,
-          "end": 462
+          "end": 442
         },
         {
-          "start": 462,
+          "frame": 11,
+          "start": 442,
           "title": "Phân hệ Doanh số",
           "visual": "modules:1",
           "action": "Hiện thẻ Doanh số bên trái phía trên, với icon biểu đồ.",
           "transition": "Thẻ vào từ mép trái rồi dừng.",
           "voice": "Từ doanh số,",
-          "readUntil": 484,
-          "frame": 11,
-          "end": 484
+          "end": 467,
+          "readUntil": 467
         },
         {
-          "start": 484,
+          "frame": 12,
+          "start": 467,
           "title": "Phân hệ Sản lượng",
           "visual": "modules:2",
           "action": "Hiện thẻ Sản lượng bên phải phía trên.",
           "transition": "Giữ thẻ Doanh số đứng yên.",
           "voice": "sản lượng,",
-          "readUntil": 502,
-          "frame": 12,
-          "end": 502
+          "end": 490,
+          "readUntil": 490
         },
         {
-          "start": 502,
-          "title": "Phân hệ Đội ngũ",
-          "visual": "modules:3",
-          "action": "Hiện thẻ Đội ngũ ở hàng giữa, bên trái.",
-          "transition": "Thẻ xuất hiện từ một độ lệch nhỏ.",
-          "voice": "đội ngũ kinh doanh,",
-          "readUntil": 523,
           "frame": 13,
-          "end": 523
+          "start": 490,
+          "title": "Phân hệ Nhân viên kinh doanh",
+          "visual": "modules:3",
+          "action": "Mở thẻ Nhân viên kinh doanh ở hàng giữa bên trái. Đây là một trong sáu phân hệ.",
+          "transition": "Thẻ xuất hiện từ một độ lệch nhỏ.",
+          "voice": "nhân viên kinh doanh,",
+          "end": 526,
+          "readUntil": 526
         },
         {
-          "start": 523,
+          "frame": 14,
+          "start": 526,
           "title": "Phân hệ Khách hàng",
           "visual": "modules:4",
-          "action": "Hiện thẻ Khách hàng bên phải, cân với Đội ngũ.",
+          "action": "Hiện thẻ Khách hàng bên phải, đối diện Nhân viên kinh doanh.",
           "transition": "Giữ vị trí các icon đã hiện.",
           "voice": "khách hàng",
-          "readUntil": 536,
-          "frame": 14,
-          "end": 536
+          "end": 539,
+          "readUntil": 539
         },
         {
-          "start": 536,
+          "frame": 15,
+          "start": 539,
           "title": "Phân hệ CRM",
           "visual": "modules:5",
           "action": "Hiện thẻ CRM ở hàng dưới bên trái.",
           "transition": "Đưa thẻ lên bằng dịch chuyển nhẹ.",
           "voice": "đến CRM",
-          "readUntil": 564,
-          "frame": 15,
-          "end": 564
+          "end": 568,
+          "readUntil": 568
         },
         {
-          "start": 564,
+          "frame": 16,
+          "start": 568,
           "title": "Phân hệ Dashboard",
           "visual": "modules:6",
-          "action": "Hoàn tất thẻ Dashboard trước 00:19. Sáu icon đứng yên tại mốc này.",
-          "transition": "Dứt chuyển động thẻ trước mốc 00:19, giữ hình trong câu.",
-          "voice": "và Dashboard tổng quan.",
-          "readUntil": 602,
-          "frame": 16,
-          "end": 607
+          "action": "Mở thẻ Dashboard, hoàn tất sáu phân hệ. Giữ tất cả icon ổn định.",
+          "transition": "Icon Dashboard hiện bằng tăng độ rõ ngay tại vị trí. Cả sáu icon đứng yên quanh mốc 00:19.",
+          "voice": "và hệ thống Dashboard tổng quan –",
+          "end": 626,
+          "readUntil": 626
         },
         {
-          "start": 607,
+          "frame": 17,
+          "start": 626,
           "title": "Nối sáu phân hệ",
           "visual": "modules:link",
           "action": "Các đường nối xanh chanh sáng từ trung tâm BSDO tới cả sáu thẻ.",
           "transition": "Đường nối lên sáng một lượt. Cắt sang giao diện phân tích.",
-          "voice": "Tất cả được kết nối trên một nền tảng thống nhất.",
-          "readUntil": 672,
-          "frame": 17,
-          "end": 684
+          "voice": "tất cả được kết nối trong một nền tảng thống nhất.",
+          "end": 696,
+          "readUntil": 685
         }
       ]
     },
     {
-      "chapter": "04A",
-      "title": "Doanh số và phân tích",
+      "chapter": "04",
+      "title": "Doanh số, sản lượng và chỉ số",
       "art": "04",
+      "reference": "reference/04.jpg",
       "frames": [
         {
-          "start": 684,
+          "frame": 18,
+          "start": 696,
           "title": "Mở khung phân tích",
           "visual": "chapter:Phân tích kinh doanh",
           "action": "Đặt tiêu đề trên nền sáng, sau đó chuẩn bị cửa sổ app.",
           "transition": "Dissolve ngắn ở đầu mục, dùng cùng màu sidebar.",
-          "frame": 18,
-          "end": 718
+          "end": 721
         },
         {
-          "start": 718,
+          "frame": 19,
+          "start": 721,
           "title": "Popup Doanh số",
           "visual": "metric:revenue",
-          "action": "Hiện một popup Doanh số ở tâm app. Số liệu lớn và biểu đồ lục bảo.",
-          "transition": "Cột tăng một lượt. Giữ số đọc được trong khoảng nghỉ 0,5 giây sau cụm.",
+          "action": "Hiện popup Doanh số và biểu đồ cột trên màn hình Báo cáo Sản lượng từ hình 04.",
+          "transition": "Cột tăng một lượt. Giữ popup đến từ khóa Sản lượng.",
           "voice": "Theo dõi doanh số,",
-          "readUntil": 750,
-          "frame": 19,
-          "end": 765
+          "end": 745,
+          "readUntil": 745
         },
         {
-          "start": 765,
+          "frame": 20,
+          "start": 745,
           "title": "Popup Sản lượng",
           "visual": "metric:volume",
           "action": "Đổi tiêu điểm sang số tấn. Vẫn dùng một popup giữa khung.",
           "transition": "Tiêu đề thay ở đúng từ khóa, cột đi lên từ chân. SFX tham chiếu: pop nhẹ khi đổi sang Sản lượng.",
           "voice": "sản lượng,",
-          "readUntil": 781,
-          "frame": 20,
-          "end": 781
+          "end": 769,
+          "readUntil": 769
         },
         {
-          "start": 781,
+          "frame": 21,
+          "start": 769,
           "title": "Popup KPI",
           "visual": "metric:kpi",
           "action": "Hiện tỷ lệ và thanh tiến độ, nhấn bằng xanh chanh.",
           "transition": "Thanh tiến độ đi một lượt rồi giữ.",
-          "voice": "KPI",
-          "readUntil": 797,
-          "frame": 21,
-          "end": 797
+          "voice": "KPI,",
+          "end": 785,
+          "readUntil": 785
         },
         {
-          "start": 797,
+          "frame": 22,
+          "start": 785,
           "title": "Popup Tăng trưởng",
           "visual": "metric:growth",
           "action": "Thay bằng phần trăm tăng trưởng và đường xu hướng.",
           "transition": "Dùng một nét đi lên, giữ phần trăm làm điểm nhìn.",
-          "voice": "và tăng trưởng",
-          "readUntil": 822,
-          "frame": 22,
-          "end": 822
+          "voice": "tăng trưởng",
+          "end": 803,
+          "readUntil": 803
         },
         {
-          "start": 822,
+          "frame": 23,
+          "start": 803,
           "title": "Popup Thời gian",
           "visual": "metric:time",
           "action": "Chỉ hiển thị bộ lọc kỳ T1 đến T6 trong popup.",
           "transition": "Đổi nội dung tại chỗ để theo kịp lời đọc.",
           "voice": "theo thời gian,",
-          "readUntil": 839,
-          "frame": 23,
-          "end": 839
+          "end": 821,
+          "readUntil": 821
         },
         {
-          "start": 839,
+          "frame": 24,
+          "start": 821,
           "title": "Popup Khu vực",
           "visual": "metric:region",
           "action": "Hiện ba lựa chọn vùng với một vùng được chọn.",
           "transition": "Đổi nội dung tại chỗ, giữ vị trí popup.",
           "voice": "khu vực,",
-          "readUntil": 850,
-          "frame": 24,
-          "end": 850
+          "end": 833,
+          "readUntil": 833
         },
         {
-          "start": 850,
-          "title": "Popup Tỉnh thành",
-          "visual": "metric:province",
-          "action": "Hiện một địa bàn minh họa làm ô đang chọn.",
-          "transition": "Đổi nhanh bằng thay chữ và nền ô chọn.",
-          "voice": "tỉnh thành,",
-          "readUntil": 864,
           "frame": 25,
-          "end": 864
-        },
-        {
-          "start": 864,
+          "start": 833,
           "title": "Popup Sản phẩm",
           "visual": "metric:product",
           "action": "Hiện hai nhóm sản phẩm và nhấn nhóm đang chọn.",
           "transition": "Giữ cùng chiều cao và vị trí của popup trước.",
           "voice": "sản phẩm",
-          "readUntil": 885,
-          "frame": 26,
-          "end": 885
+          "end": 849,
+          "readUntil": 849
         },
         {
-          "start": 885,
+          "frame": 26,
+          "start": 849,
           "title": "Popup Khách hàng",
           "visual": "metric:client",
           "action": "Hiện thẻ lọc theo Khách hàng A ở giữa popup.",
           "transition": "Giữ một nhịp qua khoảng ngắt câu.",
           "voice": "và khách hàng.",
-          "readUntil": 905,
-          "frame": 27,
-          "end": 910
+          "end": 876,
+          "readUntil": 876
         },
         {
-          "start": 910,
+          "frame": 27,
+          "start": 876,
           "title": "Popup Xu hướng",
           "visual": "metric:trend",
           "action": "Hiện đường xu hướng qua sáu kỳ, bỏ số phụ khỏi tiêu điểm.",
           "transition": "Đường đồ thị vẽ từ trái sang phải.",
           "voice": "Phân tích xu hướng,",
-          "readUntil": 945,
-          "frame": 28,
-          "end": 945
+          "end": 902,
+          "readUntil": 902
         },
         {
-          "start": 945,
+          "frame": 28,
+          "start": 902,
           "title": "Popup So sánh kết quả",
           "visual": "metric:compare",
           "action": "Hiện hai thanh Kết quả và Mục tiêu trên cùng thang nhìn.",
           "transition": "Hai thanh mở từ cùng gốc, điểm chọn màu xanh chanh.",
           "voice": "so sánh kết quả",
-          "readUntil": 969,
-          "frame": 29,
-          "end": 969
+          "end": 929,
+          "readUntil": 929
         },
         {
-          "start": 969,
+          "frame": 29,
+          "start": 929,
           "title": "Popup Mục tiêu",
           "visual": "metric:goal",
           "action": "Hiện một mục tiêu chính với nhãn ngắn, chữ lớn.",
-          "transition": "Hạ biểu đồ, giữ thẻ mục tiêu rồi cắt sang Đội ngũ.",
-          "voice": "và xác định những mục tiêu cần tập trung.",
-          "readUntil": 1029,
-          "frame": 30,
-          "end": 1041
-        }
-      ]
-    },
-    {
-      "chapter": "04B",
-      "title": "Đội ngũ và điều phối",
-      "art": "04",
-      "frames": [
-        {
-          "start": 1041,
-          "title": "Giới thiệu Đội ngũ",
-          "visual": "chapter:Đội ngũ kinh doanh",
-          "action": "Hiện tiêu đề Đội ngũ kinh doanh rồi đưa người xem vào cửa sổ phân công.",
-          "transition": "Dissolve ngắn giữa hai phần.",
-          "frame": 31,
-          "end": 1075
-        },
-        {
-          "start": 1075,
-          "title": "Vùng phụ trách",
-          "visual": "team:region",
-          "action": "Hiện thẻ Nhân viên B kèm vùng Miền Trung.",
-          "transition": "Thẻ nâng nhẹ, giữ tên và địa bàn ở cùng hàng.",
-          "voice": "Nắm bắt phạm vi phụ trách",
-          "readUntil": 1115,
-          "frame": 32,
-          "end": 1115
-        },
-        {
-          "start": 1115,
-          "title": "Kết quả nhân viên",
-          "visual": "team:progress",
-          "action": "Giữ cùng thẻ và thêm thanh kết quả 80% minh họa.",
-          "transition": "Thanh chạy từ trái sang phải, số xuất hiện khi thanh dừng.",
-          "voice": "và kết quả của từng nhân viên.",
-          "readUntil": 1162,
-          "frame": 33,
-          "end": 1167
-        },
-        {
-          "start": 1167,
-          "title": "Việc của đội ngũ",
-          "visual": "team:work",
-          "action": "Thu thẻ về một ô trong sơ đồ. Mở danh sách việc của nhóm.",
-          "transition": "Camera lùi nhẹ để thấy ba ô nhân viên.",
-          "voice": "Giúp đội ngũ chủ động theo dõi công việc,",
-          "readUntil": 1223,
-          "frame": 34,
-          "end": 1223
-        },
-        {
-          "start": 1223,
-          "title": "Sơ đồ quản lý",
-          "visual": "team:manager",
-          "action": "Hiện quản lý ở trên, ba nhân viên ở dưới và các liên kết cùng cấp.",
-          "transition": "Đường nối đi từ quản lý xuống ba thẻ.",
-          "voice": "cấp quản lý đánh giá",
-          "readUntil": 1252,
-          "frame": 35,
-          "end": 1252
-        },
-        {
-          "start": 1252,
-          "title": "Phân công nhiệm vụ",
-          "visual": "team:assign",
-          "action": "Đánh dấu Nhân viên B và hiện một nhiệm vụ bên dưới thẻ.",
-          "transition": "Viền chọn lên sáng một lần. Cắt sang Customer 360.",
-          "voice": "và điều phối hiệu quả.",
-          "readUntil": 1283,
-          "frame": 36,
-          "end": 1295
+          "transition": "Giữ mục tiêu ở giữa rồi chuyển sang hồ sơ Customer 360.",
+          "voice": "và nhanh chóng xác định những mục tiêu cần tập trung.",
+          "end": 1014,
+          "readUntil": 1003
         }
       ]
     },
@@ -427,258 +349,227 @@
       "chapter": "05",
       "title": "Customer 360",
       "art": "05",
+      "reference": "reference/05.jpg",
       "frames": [
         {
-          "start": 1295,
+          "frame": 30,
+          "start": 1014,
           "title": "Vào Customer 360",
           "visual": "chapter:Customer 360",
           "action": "Mở mục Customer 360 và chuẩn bị chuyển vào cửa sổ hồ sơ.",
           "transition": "Tiêu đề lên trước, chuyển sang app sau một nhịp.",
-          "frame": 37,
-          "end": 1325
+          "end": 1041
         },
         {
-          "start": 1325,
-          "title": "Khung hồ sơ mở trước lời",
+          "frame": 31,
+          "start": 1041,
+          "title": "Hồ sơ mở trước lời",
           "visual": "customer:empty",
-          "action": "Cửa sổ Customer 360 hiện với vùng nội dung sáng trống.",
-          "transition": "Giữ cửa sổ khoảng 0,67 giây trước khi bắt đầu lời.",
-          "frame": 38,
-          "end": 1345
+          "action": "Đặt màn hình Customer 360 từ hình 05. Làm dịu nền dữ liệu trước khi chọn hồ sơ.",
+          "transition": "Giữ cửa sổ trước khi hiện thẻ Khách hàng A.",
+          "end": 1057
         },
         {
-          "start": 1345,
+          "frame": 32,
+          "start": 1057,
           "title": "Chọn Khách hàng A",
           "visual": "customer:pick",
           "action": "Thẻ Khách hàng A xuất hiện ở giữa cửa sổ. Đặt con trỏ ở mép phải.",
           "transition": "Đưa con trỏ tới thẻ theo một hướng rõ.",
-          "voice": "Customer 360 tập trung thông tin khách hàng",
-          "readUntil": 1415,
-          "frame": 39,
-          "end": 1415
+          "voice": "Customer 360 tập trung toàn bộ thông tin khách hàng",
+          "end": 1145,
+          "readUntil": 1145
         },
         {
-          "start": 1415,
+          "frame": 33,
+          "start": 1145,
           "title": "Click thẻ Khách hàng A",
           "visual": "customer:click",
           "action": "Con trỏ nhấn vào thẻ khi kết thúc ý. Vòng click xuất hiện đúng lúc nhấn.",
-          "transition": "Bắt đầu thu thẻ về góc trên trái ngay sau click. SFX tham chiếu: click nhẹ tại 00:48:03.",
+          "transition": "Con trỏ nhấn ở cuối cụm. Thu nhỏ thẻ về góc trên trái, sau đó mở các thông tin.",
           "voice": "trên một hồ sơ duy nhất.",
-          "readUntil": 1452,
-          "frame": 40,
-          "end": 1453
+          "end": 1181,
+          "readUntil": 1181
         },
         {
-          "start": 1453,
-          "title": "Thẻ thu lên góc trái",
+          "frame": 34,
+          "start": 1181,
+          "title": "Neo Khách hàng A vào góc",
           "visual": "customer:dock",
-          "action": "Cùng một thẻ đã nhỏ lại và neo ở góc trên trái, để trống vùng chi tiết.",
-          "transition": "Cho thẻ an vị trước khi hiện thông tin.",
-          "frame": 41,
-          "end": 1457
+          "action": "Thẻ Khách hàng A thu nhỏ và dừng ở góc trên bên trái; chưa mở thẻ chi tiết.",
+          "transition": "Thẻ thu gọn theo một đường cong nhẹ rồi dừng trước popup đầu tiên.",
+          "end": 1196
         },
         {
-          "start": 1457,
-          "title": "Mở thông tin khách hàng",
+          "frame": 35,
+          "start": 1196,
+          "title": "Đặc điểm khách hàng",
           "visual": "customer:info",
-          "action": "Hiện ô Thông tin đầu tiên bên dưới thẻ đang neo.",
-          "transition": "Ô hiện nhẹ, giữ nguyên thẻ Khách hàng A.",
-          "voice": "Từ",
-          "readUntil": 1461,
-          "frame": 42,
-          "end": 1461
+          "action": "Giữ Khách hàng A ở góc trái. Mở thẻ Đặc điểm đầu tiên phía dưới.",
+          "transition": "Thẻ neo xong rồi thông tin mới xuất hiện.",
+          "voice": "Từ đặc điểm,",
+          "end": 1219,
+          "readUntil": 1219
         },
         {
-          "start": 1461,
-          "title": "Trang trại và quy mô",
-          "visual": "customer:farm",
-          "action": "Thêm ô Trang trại với quy mô minh họa.",
-          "transition": "Cho thẻ thứ hai đến sau thẻ Thông tin.",
-          "voice": "trang trại, quy mô chăn nuôi,",
-          "readUntil": 1510,
-          "frame": 43,
-          "end": 1510
-        },
-        {
-          "start": 1510,
+          "frame": 36,
+          "start": 1219,
           "title": "Lịch sử mua hàng",
           "visual": "customer:history",
-          "action": "Thêm ô Lịch sử với số đơn minh họa.",
-          "transition": "Giữ bố cục, hiện theo hàng từ trái sang phải.",
+          "action": "Mở thẻ Lịch sử mua hàng bên cạnh Đặc điểm.",
+          "transition": "Hai thẻ giữ cùng hàng.",
           "voice": "lịch sử mua hàng",
-          "readUntil": 1531,
-          "frame": 44,
-          "end": 1531
+          "end": 1241,
+          "readUntil": 1241
         },
         {
-          "start": 1531,
-          "title": "Sản phẩm sử dụng",
-          "visual": "customer:product",
-          "action": "Thêm ô Sản phẩm với hai nhóm minh họa.",
-          "transition": "Ô vào hàng dưới, giữ các ô đã hiện.",
-          "voice": "đến sản phẩm sử dụng,",
-          "readUntil": 1567,
-          "frame": 45,
-          "end": 1567
+          "frame": 37,
+          "start": 1241,
+          "title": "Tình hình kinh doanh",
+          "visual": "customer:business",
+          "action": "Mở thẻ Tình hình kinh doanh. Giữ các thông tin vừa hiện cùng hồ sơ.",
+          "transition": "Hoàn tất cụm ba thẻ trước lời về Sales.",
+          "voice": "đến tình hình kinh doanh –",
+          "end": 1274,
+          "readUntil": 1274
         },
         {
-          "start": 1567,
-          "title": "Doanh số của khách",
-          "visual": "customer:revenue",
-          "action": "Thêm ô Doanh số theo kỳ.",
-          "transition": "Hiện số ở đúng vị trí trong ô mới.",
-          "voice": "doanh số",
-          "readUntil": 1578,
-          "frame": 46,
-          "end": 1578
-        },
-        {
-          "start": 1578,
-          "title": "Sản lượng của khách",
-          "visual": "customer:volume",
-          "action": "Thêm ô Sản lượng để hoàn tất lưới sáu ô.",
-          "transition": "Giữ đủ sáu ô một nhịp sau câu.",
-          "voice": "và sản lượng.",
-          "readUntil": 1601,
-          "frame": 47,
-          "end": 1606
-        },
-        {
-          "start": 1606,
+          "frame": 38,
+          "start": 1274,
           "title": "Tổng quan khách hàng",
           "visual": "customer:overview",
           "action": "Giữ Khách hàng A ở góc; thay vùng chi tiết bằng thẻ Tổng quan.",
           "transition": "Cho lưới mờ đi trước khi thẻ nổi xuất hiện.",
-          "voice": "Giúp Sales hiểu rõ khách hàng,",
-          "readUntil": 1651,
-          "frame": 48,
-          "end": 1656
+          "voice": "giúp Sales hiểu rõ khách hàng,",
+          "end": 1332,
+          "readUntil": 1332
         },
         {
-          "start": 1656,
+          "frame": 39,
+          "start": 1332,
           "title": "Nhu cầu khách hàng",
           "visual": "customer:needs",
           "action": "Thẻ Nhu cầu thay chỗ thẻ Tổng quan, với một ý chính ngắn.",
           "transition": "Giữ cùng tâm và kích thước thẻ.",
           "voice": "nắm bắt nhu cầu",
-          "readUntil": 1682,
-          "frame": 49,
-          "end": 1687
+          "end": 1355,
+          "readUntil": 1355
         },
         {
-          "start": 1687,
+          "frame": 40,
+          "start": 1355,
           "title": "Tiềm năng phát triển",
           "visual": "customer:potential",
           "action": "Mở thẻ Tiềm năng với gợi ý mở rộng quy mô.",
           "transition": "Giữ thẻ đến hết câu, cắt sang CRM.",
           "voice": "và phát hiện tiềm năng phát triển.",
-          "readUntil": 1740,
-          "frame": 50,
-          "end": 1751
+          "end": 1413,
+          "readUntil": 1402
         }
       ]
     },
     {
       "chapter": "06",
-      "title": "CRM gắn với hồ sơ",
+      "title": "CRM tích hợp",
       "art": "06",
+      "reference": "reference/06.jpg",
       "frames": [
         {
-          "start": 1751,
+          "frame": 41,
+          "start": 1413,
           "title": "Vào CRM",
           "visual": "chapter:CRM",
           "action": "Đặt tiêu đề CRM trước cửa sổ theo dõi tương tác.",
           "transition": "Dissolve ngắn, giữ bảng màu Customer 360.",
-          "frame": 51,
-          "end": 1785
+          "end": 1437
         },
         {
-          "start": 1785,
+          "frame": 42,
+          "start": 1437,
           "title": "CRM ở cùng hồ sơ",
           "visual": "crm:home",
-          "action": "Giữ nhãn Khách hàng A trong thanh ứng dụng, hiện khung lịch ở bên trái.",
-          "transition": "Mở layout trước, để trống phần thao tác.",
-          "voice": "CRM tích hợp trong Customer 360",
-          "readUntil": 1847,
-          "frame": 52,
-          "end": 1847
+          "action": "Mở màn hình CRM từ hình 06, gồm ngữ cảnh khách hàng và bảng hoạt động.",
+          "transition": "Giữ ảnh nguyên trước khi nhấn hoạt động đầu tiên.",
+          "voice": "CRM tích hợp giúp quản lý",
+          "end": 1486,
+          "readUntil": 1486
         },
         {
-          "start": 1847,
+          "frame": 43,
+          "start": 1486,
           "title": "Ghi nhận cuộc gọi",
           "visual": "crm:call",
           "action": "Hiện thẻ Cuộc gọi ở cột thao tác.",
           "transition": "Thẻ vào từ phải, rồi về một vị trí cố định.",
-          "voice": "giúp ghi nhận cuộc gọi,",
-          "readUntil": 1901,
-          "frame": 53,
-          "end": 1901
+          "voice": "cuộc gọi,",
+          "end": 1510,
+          "readUntil": 1510
         },
         {
-          "start": 1901,
+          "frame": 44,
+          "start": 1510,
           "title": "Thăm khách",
           "visual": "crm:visit",
-          "action": "Đổi sang thẻ Thăm khách, nhấn ngày hẹn tương ứng.",
-          "transition": "Ô lịch sáng đúng lúc thẻ thay nội dung.",
-          "voice": "thăm khách hàng",
-          "readUntil": 1916,
-          "frame": 54,
-          "end": 1916
+          "action": "Đổi sang thẻ Thăm khách hàng và nhấn vùng hoạt động trên ảnh CRM.",
+          "transition": "Hiện thẻ mới tại cùng vị trí.",
+          "voice": "thăm khách hàng,",
+          "end": 1535,
+          "readUntil": 1535
         },
         {
-          "start": 1916,
-          "title": "Cuộc họp",
-          "visual": "crm:meeting",
-          "action": "Đổi sang thẻ Cuộc họp với trạng thái đã lên lịch.",
-          "transition": "Giữ khung lịch làm điểm tựa.",
-          "voice": "và cuộc họp.",
-          "readUntil": 1939,
-          "frame": 55,
-          "end": 1943
-        },
-        {
-          "start": 1943,
+          "frame": 45,
+          "start": 1535,
           "title": "Lập lịch làm việc",
           "visual": "crm:schedule",
-          "action": "Đổi sang thẻ Lịch làm việc, cho thấy một lịch hẹn mẫu.",
-          "transition": "Ô đang chọn đổi màu, không dời toàn bộ lịch.",
-          "voice": "Lập lịch làm việc,",
-          "readUntil": 1974,
-          "frame": 56,
-          "end": 1974
+          "action": "Đổi sang thẻ Lịch làm việc và giữ bảng hoạt động gốc bên dưới.",
+          "transition": "Viền vùng cần đọc lên sáng nhẹ.",
+          "voice": "lịch làm việc",
+          "end": 1551,
+          "readUntil": 1551
         },
         {
-          "start": 1974,
+          "frame": 46,
+          "start": 1551,
+          "title": "Lịch sử tương tác",
+          "visual": "crm:history",
+          "action": "Hiện lịch sử gồm cuộc gọi, thăm khách và lịch làm việc.",
+          "transition": "Hiện thẻ tổng hợp trên vùng hoạt động của hồ sơ.",
+          "voice": "và toàn bộ lịch sử tương tác.",
+          "end": 1601,
+          "readUntil": 1601
+        },
+        {
+          "frame": 47,
+          "start": 1601,
           "title": "Theo dõi công việc",
           "visual": "crm:task",
           "action": "Đổi sang thẻ Công việc cùng một trạng thái xử lý.",
           "transition": "Thẻ cũ mờ, thẻ mới lên ở cùng vị trí.",
-          "voice": "theo dõi công việc,",
-          "readUntil": 2006,
-          "frame": 57,
-          "end": 2006
+          "voice": "Theo dõi công việc,",
+          "end": 1628,
+          "readUntil": 1628
         },
         {
-          "start": 2006,
-          "title": "Nhắc lịch chăm sóc",
+          "frame": 48,
+          "start": 1628,
+          "title": "Nhắc nhở Follow-up",
           "visual": "crm:reminder",
-          "action": "Đổi sang thẻ Nhắc chăm sóc và nhấn việc tiếp theo.",
-          "transition": "Dùng viền xanh chanh, giữ trạng thái dễ đọc.",
-          "voice": "nhắc lịch chăm sóc",
-          "readUntil": 2032,
-          "frame": 58,
-          "end": 2037
+          "action": "Hiện một thẻ Follow-up với việc cần làm tiếp.",
+          "transition": "Viền xanh chanh làm rõ lời nhắc.",
+          "voice": "nhắc nhở Follow-up",
+          "end": 1661,
+          "readUntil": 1661
         },
         {
-          "start": 2037,
-          "title": "Lịch sử tương tác",
-          "visual": "crm:history",
-          "action": "Các việc đã ghi nhận trở thành danh sách lịch sử trong cùng hồ sơ Khách hàng A.",
-          "transition": "Thu vùng thao tác thành danh sách. Cắt sang Dashboard.",
-          "voice": "và kết nối toàn bộ lịch sử tương tác với hồ sơ khách hàng.",
-          "readUntil": 2131,
-          "frame": 59,
-          "end": 2143
+          "frame": 49,
+          "start": 1661,
+          "title": "Gắn hoạt động vào hồ sơ",
+          "visual": "crm:linked",
+          "action": "Gom cuộc gọi, thăm khách và Follow-up vào hồ sơ Khách hàng A.",
+          "transition": "Giữ hồ sơ ở một nơi, rồi chuyển sang Dashboard.",
+          "voice": "và kết nối mỗi hoạt động chăm sóc với hồ sơ khách hàng.",
+          "end": 1756,
+          "readUntil": 1746
         }
       ]
     },
@@ -686,136 +577,82 @@
       "chapter": "07",
       "title": "Dashboard tổng quan",
       "art": "07",
+      "reference": "reference/07.jpg",
       "frames": [
         {
-          "start": 2143,
+          "frame": 50,
+          "start": 1756,
           "title": "Mở phần Dashboard",
           "visual": "chapter:Dashboard tổng quan",
           "action": "Hiện tiêu đề Dashboard tổng quan trước cửa sổ số liệu.",
           "transition": "Dùng cùng hướng chuyển với các phần trước.",
-          "frame": 60,
-          "end": 2177
+          "end": 1782
         },
         {
-          "start": 2177,
-          "title": "Khung chỉ số tổng quan",
+          "frame": 51,
+          "start": 1782,
+          "title": "Mở Dashboard tổng quan",
           "visual": "dash:base",
-          "action": "Hiện thanh cấp phân tích và khung chỉ số trống trước dữ liệu.",
-          "transition": "Khung app hiện trước, các ô dữ liệu đến sau.",
-          "voice": "Dashboard tổng quan kết nối các chỉ số trọng yếu",
-          "readUntil": 2255,
-          "frame": 61,
-          "end": 2255
+          "action": "Hiện toàn bộ màn hình Sales Workspace từ hình 07.",
+          "transition": "Mở khung cửa sổ trước.",
+          "voice": "Hệ thống Dashboard tổng quan",
+          "end": 1827,
+          "readUntil": 1827
         },
         {
-          "start": 2255,
-          "title": "Doanh số trên Dashboard",
-          "visual": "dash:revenue",
-          "action": "Điền số doanh số minh họa vào thẻ đầu, bắt đầu dựng cột.",
-          "transition": "Cột đi lên, số xuất hiện sau khung.",
-          "voice": "về doanh số,",
-          "readUntil": 2287,
-          "frame": 62,
-          "end": 2287
-        },
-        {
-          "start": 2287,
-          "title": "Sản lượng trên Dashboard",
-          "visual": "dash:volume",
-          "action": "Điền số sản lượng ở thẻ thứ hai.",
-          "transition": "Giữ doanh số ở nguyên vị trí.",
-          "voice": "sản lượng,",
-          "readUntil": 2301,
-          "frame": 63,
-          "end": 2301
-        },
-        {
-          "start": 2301,
-          "title": "Chỉ số khách hàng",
-          "visual": "dash:client",
-          "action": "Điền chỉ số khách hàng ở thẻ thứ ba.",
-          "transition": "Nhấn viền thẻ mới, tiếp tục giữ bố cục.",
-          "voice": "khách hàng",
-          "readUntil": 2315,
-          "frame": 64,
-          "end": 2315
-        },
-        {
-          "start": 2315,
-          "title": "Hiệu quả kinh doanh",
+          "frame": 52,
+          "start": 1827,
+          "title": "Kết nối các chỉ số",
           "visual": "dash:performance",
-          "action": "Thêm thẻ hiệu quả và nhấn biểu đồ tổng hợp.",
-          "transition": "Giữ đủ bốn chỉ số cho đến đoạn chọn cấp.",
-          "voice": "và hiệu quả kinh doanh.",
-          "readUntil": 2350,
-          "frame": 65,
-          "end": 2355
+          "action": "Viền xanh làm rõ hàng bốn ô chỉ số trên màn hình gốc.",
+          "transition": "Cho viền xanh sáng lên một lượt.",
+          "voice": "kết nối các chỉ số trọng yếu,",
+          "end": 1876,
+          "readUntil": 1876
         },
         {
-          "start": 2355,
-          "title": "Cấp Toàn quốc",
-          "visual": "dash:nation",
-          "action": "Chọn Toàn quốc, hiển thị dữ liệu tổng hợp minh họa.",
-          "transition": "Đánh dấu tab hiện hành.",
-          "voice": "Từ toàn quốc",
-          "readUntil": 2372,
-          "frame": 66,
-          "end": 2372
+          "frame": 53,
+          "start": 1876,
+          "title": "Toàn cảnh kinh doanh",
+          "visual": "dash:overview",
+          "action": "Mở rộng viền từ hàng chỉ số xuống biểu đồ và các bảng bên dưới.",
+          "transition": "Giữ nguyên nội dung trên màn hình sau khi viền dừng.",
+          "voice": "cung cấp góc nhìn toàn diện về hoạt động kinh doanh –",
+          "end": 1954,
+          "readUntil": 1954
         },
         {
-          "start": 2372,
-          "title": "Cấp Khu vực",
-          "visual": "dash:region",
-          "action": "Chuyển tab sang Khu vực. Thay số liệu trong cùng layout.",
-          "transition": "Cột thay chiều cao, khung chart đứng yên.",
-          "voice": "đến khu vực,",
-          "readUntil": 2394,
-          "frame": 67,
-          "end": 2394
+          "frame": 54,
+          "start": 1954,
+          "title": "Theo dõi chỉ số",
+          "visual": "dash:monitor",
+          "action": "Giữ Dashboard đầy đủ và nhấn thẻ chỉ số đang được theo dõi.",
+          "transition": "Sáng viền thẻ đang chọn.",
+          "voice": "hỗ trợ Sales và Ban lãnh đạo theo dõi,",
+          "end": 2016,
+          "readUntil": 2016
         },
         {
-          "start": 2394,
-          "title": "Cấp Chi nhánh",
-          "visual": "dash:branch",
-          "action": "Chọn Chi nhánh, dùng số liệu và mặt cắt nhỏ hơn.",
-          "transition": "Thay số trên thẻ theo cấp đang chọn.",
-          "voice": "chi nhánh",
-          "readUntil": 2406,
-          "frame": 68,
-          "end": 2406
-        },
-        {
-          "start": 2406,
-          "title": "Cấp Khách hàng",
-          "visual": "dash:customer",
-          "action": "Chọn Khách hàng và giữ tiêu điểm ở một hồ sơ minh họa.",
-          "transition": "Chốt chuỗi phân tích bằng một nhịp giữ.",
-          "voice": "và khách hàng,",
-          "readUntil": 2429,
-          "frame": 69,
-          "end": 2434
-        },
-        {
-          "start": 2434,
-          "title": "Phân tích cùng số liệu",
+          "frame": 55,
+          "start": 2016,
+          "title": "Phân tích dữ liệu",
           "visual": "dash:analysis",
-          "action": "Giữ các cấp và lộ rõ vùng so sánh trên biểu đồ.",
-          "transition": "Nhấn nhẹ cột đang được phân tích.",
-          "voice": "hỗ trợ Sales và Ban lãnh đạo phân tích,",
-          "readUntil": 2500,
-          "frame": 70,
-          "end": 2500
+          "action": "Đổi tiêu điểm sang cột nổi bật trên biểu đồ.",
+          "transition": "Hạ độ sáng các cột còn lại để dẫn mắt.",
+          "voice": "phân tích",
+          "end": 2027,
+          "readUntil": 2027
         },
         {
-          "start": 2500,
-          "title": "Ra quyết định",
+          "frame": 56,
+          "start": 2027,
+          "title": "Ra quyết định dựa trên dữ liệu",
           "visual": "dash:decision",
-          "action": "Giữ lại dữ liệu chính, tăng sáng thẻ hỗ trợ quyết định.",
-          "transition": "Giữ hình qua cuối lời rồi chuyển sang lợi ích.",
-          "voice": "ra quyết định kịp thời dựa trên dữ liệu.",
-          "readUntil": 2561,
-          "frame": 71,
-          "end": 2573
+          "action": "Giữ các chỉ số và biểu đồ trong cùng khung khi kết lời.",
+          "transition": "Giữ hình một nhịp rồi cắt sang lợi ích.",
+          "voice": "và ra quyết định kịp thời dựa trên dữ liệu.",
+          "end": 2104,
+          "readUntil": 2093
         }
       ]
     },
@@ -823,59 +660,60 @@
       "chapter": "08",
       "title": "Bốn giá trị",
       "art": "08",
+      "reference": "reference/08.jpg",
       "frames": [
         {
-          "start": 2573,
+          "frame": 57,
+          "start": 2104,
           "title": "Chuẩn bị bốn giá trị",
           "visual": "benefits:0",
           "action": "Đặt cửa sổ BSDO ở trung tâm, chừa không gian quanh cửa sổ.",
           "transition": "Mở bố cục trước lời đầu.",
-          "frame": 72,
-          "end": 2607
+          "end": 2125
         },
         {
-          "start": 2607,
+          "frame": 58,
+          "start": 2125,
           "title": "Ít thời gian tìm kiếm",
           "visual": "benefits:1",
           "action": "Hiện thẻ lợi ích đầu tiên ở góc trên trái.",
           "transition": "Thẻ trượt nhẹ về vị trí rồi dừng.",
           "voice": "Ít thời gian tìm kiếm.",
-          "readUntil": 2643,
-          "frame": 73,
-          "end": 2648
+          "end": 2166,
+          "readUntil": 2166
         },
         {
-          "start": 2648,
+          "frame": 59,
+          "start": 2166,
           "title": "Hiểu khách hàng hơn",
           "visual": "benefits:2",
           "action": "Hiện thẻ thứ hai ở góc trên phải.",
           "transition": "Hai thẻ đứng yên sau khi vào vị trí.",
           "voice": "Hiểu khách hàng hơn.",
-          "readUntil": 2677,
-          "frame": 74,
-          "end": 2682
+          "end": 2197,
+          "readUntil": 2197
         },
         {
-          "start": 2682,
+          "frame": 60,
+          "start": 2197,
           "title": "Chủ động hơn",
           "visual": "benefits:3",
           "action": "Hiện thẻ thứ ba ở góc dưới trái.",
           "transition": "Dùng cùng nhịp xuất hiện với thẻ trước.",
           "voice": "Chủ động hơn.",
-          "readUntil": 2703,
-          "frame": 75,
-          "end": 2708
+          "end": 2219,
+          "readUntil": 2219
         },
         {
-          "start": 2708,
+          "frame": 61,
+          "start": 2219,
           "title": "Hiệu quả hơn",
           "visual": "benefits:4",
           "action": "Hiện thẻ thứ tư ở góc dưới phải, đủ bốn lợi ích.",
           "transition": "Giữ đủ bốn thẻ đến hết lời rồi cắt vào vòng sáng.",
           "voice": "Hiệu quả hơn.",
-          "readUntil": 2728,
-          "frame": 76,
-          "end": 2749
+          "end": 2255,
+          "readUntil": 2239
         }
       ]
     },
@@ -883,57 +721,58 @@
       "chapter": "09",
       "title": "Khung kết BSDO",
       "art": "09",
+      "reference": "reference/09.jpg",
       "frames": [
         {
-          "start": 2749,
+          "frame": 62,
+          "start": 2255,
           "title": "Vào khung kết",
           "visual": "end:light",
           "action": "Vòng sáng và dải gradient ở đáy xuất hiện trước.",
           "transition": "Mở sáng dần từ giữa.",
-          "frame": 77,
-          "end": 2760
+          "end": 2265
         },
         {
-          "start": 2760,
+          "frame": 63,
+          "start": 2265,
           "title": "Tên BSDO ở chính giữa",
           "visual": "end:brand",
           "action": "Đưa chữ BSDO / Business Platform vào lõi sáng.",
           "transition": "Dừng toàn bộ dịch chuyển sau khi chữ đứng giữa.",
-          "voice": "BSDO Business Platform.",
-          "readUntil": 2821,
-          "frame": 78,
-          "end": 2826
+          "voice": "BSDO Business Platform –",
+          "end": 2321,
+          "readUntil": 2321
         },
         {
-          "start": 2826,
+          "frame": 64,
+          "start": 2321,
           "title": "Hiện nửa đầu thông điệp",
           "visual": "end:first",
           "action": "Hiện “Kết nối dữ liệu.” dưới tên nền tảng.",
           "transition": "Chữ lên theo giọng, giữ nguyên vị trí tên BSDO. SFX tham chiếu: chime nhẹ khi hiện thông điệp.",
           "voice": "Kết nối dữ liệu.",
-          "readUntil": 2860,
-          "frame": 79,
-          "end": 2860
+          "end": 2357,
+          "readUntil": 2357
         },
         {
-          "start": 2860,
+          "frame": 65,
+          "start": 2357,
           "title": "Hoàn tất thông điệp",
           "visual": "end:complete",
-          "action": "Hoàn tất câu “Kết nối dữ liệu. Thúc đẩy kinh doanh.”",
-          "transition": "Giảm nhịp sáng sau chữ cuối.",
+          "action": "Hiện đủ dòng Kết nối dữ liệu. Thúc đẩy kinh doanh.",
+          "transition": "Cho ánh sáng dịu xuống sau chữ cuối.",
           "voice": "Thúc đẩy kinh doanh.",
-          "readUntil": 2888,
-          "frame": 80,
-          "end": 2888
+          "end": 2392,
+          "readUntil": 2392
         },
         {
-          "start": 2888,
+          "frame": 66,
+          "start": 2392,
           "title": "Giữ hình kết",
           "visual": "end:complete",
           "action": "Giữ chữ và thông điệp ở giữa thêm khoảng 1,8 giây.",
           "transition": "Giữ khung tĩnh tới timecode kết.",
-          "frame": 81,
-          "end": 2942
+          "end": 2446
         }
       ]
     }

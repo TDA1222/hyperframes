@@ -23,12 +23,24 @@ function setText(parent, selector, text) {
   parent.querySelector(selector).textContent = text;
 }
 
-function appMain(art, title) {
-  const main = art.querySelector(".app-main");
-  const bar = main.querySelector(".app-bar");
-  setText(bar, "b", title);
-  main.replaceChildren(bar);
-  return main;
+function screenImage(key, alt) {
+  const image = node("img", "source-screen");
+  image.src = "screens/" + key + ".jpg";
+  image.alt = alt;
+  return image;
+}
+
+function appMain(art, key, title) {
+  const app = art.querySelector(".app");
+  const image = screenImage(key, title + " · Hình " + key + " trong hinh.docx");
+  app.replaceChildren(image);
+  const overlay = node("div", "screen-overlay");
+  app.append(overlay);
+  return overlay;
+}
+
+function highlight(parent, className) {
+  parent.append(node("div", "screen-highlight " + className));
 }
 
 function tile(title, value, className = "") {
@@ -50,17 +62,16 @@ function chart(heights = [31, 43, 37, 62, 77, 92]) {
 }
 
 const metrics = {
-  revenue: ["Doanh số", "1.256 tỷ VNĐ", "Tổng doanh số", "chart"],
-  volume: ["Sản lượng", "28.450 tấn", "Tổng sản lượng", "chart"],
-  kpi: ["KPI", "92%", "Mức hoàn thành", "progress"],
-  growth: ["Tăng trưởng", "+12,8%", "So với kỳ trước", "chart"],
+  revenue: ["Doanh số", "Tổng doanh số", "Theo kỳ báo cáo", "chart"],
+  volume: ["Sản lượng", "58.420 tấn", "Tổng sản lượng", "chart"],
+  kpi: ["KPI", "105%", "Mức hoàn thành", "progress"],
+  growth: ["Tăng trưởng", "+9,8%", "So với kỳ trước", "chart"],
   time: ["Thời gian", "T1 → T6", "6 kỳ báo cáo", "choice"],
   region: ["Khu vực", "Bắc · Trung · Nam", "3 khu vực", "choice"],
-  province: ["Tỉnh thành", "Đồng Nai", "Địa bàn minh họa", "choice"],
   product: ["Sản phẩm", "Thức ăn · Thú y", "2 nhóm sản phẩm", "choice"],
   client: ["Khách hàng", "Khách hàng A", "Lọc theo hồ sơ", "choice"],
   trend: ["Xu hướng", "Qua 6 kỳ", "Theo dõi biến động", "chart"],
-  compare: ["So sánh kết quả", "92% / 100%", "Kết quả / mục tiêu", "compare"],
+  compare: ["So sánh kết quả", "105% / 100%", "Kết quả / mục tiêu", "compare"],
   goal: ["Mục tiêu", "100%", "Kế hoạch kỳ tới", "progress"],
 };
 
@@ -77,7 +88,7 @@ function trendLine() {
 }
 
 function metricArt(art, stage) {
-  const main = appMain(art, "Phân tích kinh doanh");
+  const main = appMain(art, "04", "Báo cáo Sản lượng");
   const [title, value, label, graphic] = metrics[stage];
   const panel = node("div", "glass detail-focus");
   panel.append(
@@ -93,7 +104,7 @@ function metricArt(art, stage) {
     );
   } else if (graphic === "progress" || graphic === "compare") {
     const meter = node("div", "meter");
-    meter.style.setProperty("--progress", stage === "goal" ? "100%" : "92%");
+    meter.style.setProperty("--progress", stage === "goal" ? "100%" : "95%");
     meter.append(node("i"));
     if (graphic === "compare") {
       meter.classList.add("comparison");
@@ -107,142 +118,85 @@ function metricArt(art, stage) {
   art.querySelector(".art-caption")?.remove();
 }
 
-function teamArt(art, stage) {
-  const main = appMain(art, "Đội ngũ kinh doanh");
-  art.querySelector(".art-caption")?.remove();
-  if (stage === "region" || stage === "progress") {
-    const profile = tile("Nhân viên B", "Phụ trách khu vực Miền Trung", "team-profile-detail");
-    if (stage === "progress") {
-      profile.append(node("b", "detail-value", "80%"), node("span", "", "Kết quả thực hiện"));
-      const meter = node("div", "meter");
-      meter.style.setProperty("--progress", "80%");
-      meter.append(node("i"));
-      profile.append(meter);
-    }
-    main.append(profile);
-    return;
-  }
-  const team = node("div", "team-detail");
-  if (stage !== "work") team.append(tile("Quản lý", "", "team-lead"));
-  const reps = node("div", "team-reps");
-  ["Nhân viên A", "Nhân viên B", "Nhân viên C"].forEach((name, index) => {
-    const selected = stage === "assign" && index === 1;
-    reps.append(
-      tile(
-        name + (selected ? " ✓" : ""),
-        ["Miền Bắc", "Miền Trung", "Miền Nam"][index],
-        selected ? "active-detail" : "",
-      ),
-    );
-  });
-  team.append(reps);
-  if (stage === "work")
-    team.append(tile("Theo dõi công việc", "Việc của các khu vực", "team-task"));
-  if (stage === "assign") team.append(tile("Nhiệm vụ", "Phát triển 5 khách hàng mới", "team-task"));
-  main.append(team);
-}
-
 function customerArt(art, stage) {
   const pin = art.querySelector(".customer-pin");
   const board = art.querySelector(".customer-board");
+  const overlay = appMain(art, "05", "Customer 360");
   if (stage === "empty") {
-    pin.remove();
-    board.remove();
+    overlay.classList.add("customer-standby");
     return;
   }
+
   if (stage === "pick" || stage === "click") {
     pin.classList.add("customer-pick");
     pin.querySelector(".glass span").remove();
-    board.remove();
     const pointer = node("div", "detail-pointer", "➤");
     pointer.ariaHidden = "true";
     if (stage === "click") pin.classList.add("customer-click");
     pin.append(pointer);
+    overlay.append(pin);
     return;
   }
-  const fields = ["info", "farm", "history", "product", "revenue", "volume"];
+  overlay.append(pin);
+  if (stage === "dock") return;
+  overlay.append(board);
+  const fields = ["info", "history", "business"];
   const count = fields.indexOf(stage) + 1;
+  board.replaceChildren(
+    tile("Đặc điểm", "Thông tin hồ sơ"),
+    tile("Lịch sử mua hàng", "Đơn hàng"),
+    tile("Tình hình kinh doanh", "Kết quả theo kỳ"),
+  );
   if (count) {
     revealCount(board, ".glass", count);
     board.children[count - 1].classList.add("active-detail");
   } else {
-    board.remove();
     const focusText = {
-      overview: ["Tổng quan khách hàng", "Một hồ sơ duy nhất."],
-      needs: ["Nhu cầu khách hàng", "Giao hàng đúng lịch."],
-      potential: ["Tiềm năng phát triển", "Mở rộng quy mô trang trại."],
+      overview: ["Tổng quan khách hàng", "Một hồ sơ duy nhất"],
+      needs: ["Nhu cầu khách hàng", "Giao hàng đúng lịch"],
+      potential: ["Tiềm năng phát triển", "Mở rộng quy mô trang trại"],
     }[stage];
-    if (focusText)
-      art.querySelector(".app-main").append(tile(...focusText, "customer-overlay active-detail"));
+    overlay.append(tile(...focusText, "customer-overlay active-detail"));
   }
 }
 
 const crmActions = {
   call: ["Cuộc gọi", "Đã ghi nhận"],
-  visit: ["Thăm khách", "Đã hẹn ngày"],
-  meeting: ["Cuộc họp", "Đã lên lịch"],
+  visit: ["Thăm khách hàng", "Đã hẹn ngày"],
   schedule: ["Lịch làm việc", "Lịch hẹn sắp tới"],
   task: ["Công việc", "Đang theo dõi"],
-  reminder: ["Nhắc chăm sóc", "Việc tiếp theo"],
+  reminder: ["Follow-up", "Việc cần làm tiếp"],
+  linked: ["Hồ sơ Khách hàng A", "Cuộc gọi · Thăm khách · Follow-up"],
 };
 
 function crmArt(art, stage) {
-  const list = art.querySelector(".crm-actions");
-  const calendar = art.querySelector(".calendar");
-  list.replaceChildren();
-  calendar.querySelector(".selected")?.classList.remove("selected");
+  const overlay = appMain(art, "06", "CRM tích hợp");
+  if (stage === "home") return;
   if (stage === "history") {
-    calendar.remove();
-    list.classList.add("crm-history-detail");
-    list.append(node("b", "", "Lịch sử tương tác"));
-    ["Cuộc gọi", "Thăm khách", "Cuộc họp"].forEach((label) => {
-      list.append(tile(label, "Đã ghi nhận"));
-    });
-  } else if (stage !== "home") {
-    const day = { call: 9, visit: 17, meeting: 19, schedule: 20, task: 20, reminder: 22 }[stage];
-    calendar.children[day - 1].classList.add("selected");
-    list.append(tile(...crmActions[stage], "active-detail"));
+    highlight(overlay, "crm-activity-region");
+    overlay.append(
+      tile(
+        "Lịch sử tương tác",
+        "Cuộc gọi · Thăm khách · Lịch làm việc",
+        "crm-callout active-detail",
+      ),
+    );
+  } else {
+    highlight(overlay, stage === "linked" ? "crm-customer-region" : "crm-activity-region");
+    overlay.append(tile(...crmActions[stage], "crm-callout active-detail"));
   }
 }
 
 function dashboardArt(art, stage) {
-  const main = art.querySelector(".app-main");
-  const cards = main.querySelector(".metrics");
-  const labels = ["Doanh số", "Sản lượng", "Khách hàng", "Hiệu quả"];
-  const defaults = ["32,8 tỷ", "1.460 tấn", "320", "92%"];
-  const rows = {
-    region: ["12,6 tỷ", "580 tấn", "118", "90%"],
-    branch: ["4,2 tỷ", "175 tấn", "42", "86%"],
-    customer: ["1,20 tỷ", "82 tấn", "1", "95%"],
-  };
-  const activeLevel = { nation: 0, region: 1, branch: 2, customer: 3, analysis: 3, decision: 3 }[
-    stage
-  ];
-  const values = rows[stage] || (activeLevel === 3 ? rows.customer : defaults);
-  const shown = { base: 0, revenue: 1, volume: 2, client: 3, performance: 4 }[stage] ?? 4;
-  const levels = main.querySelector(".levels");
-  levels.replaceChildren(
-    ...["Toàn quốc", "Khu vực", "Chi nhánh", "Khách hàng"].map((name, i) =>
-      node(i === activeLevel ? "b" : "span", "", name),
-    ),
-  );
-  cards.replaceChildren(...labels.map((label, i) => tile(i < shown ? values[i] : "—", label)));
-  if (shown && ["revenue", "volume", "client", "performance"].includes(stage)) {
-    cards.children[shown - 1].classList.add("active-detail");
+  const overlay = appMain(art, "07", "Sales Workspace · Dashboard tổng quan");
+  if (stage === "performance" || stage === "monitor") {
+    highlight(overlay, stage === "monitor" ? "dash-kpi" : "dash-kpis");
+  } else if (stage === "overview" || stage === "analysis") {
+    highlight(overlay, stage === "analysis" ? "dash-chart" : "dash-overview");
+  } else if (stage === "decision") {
+    highlight(overlay, "dash-overview");
+    overlay.append(tile("Ra quyết định", "Dựa trên dữ liệu", "dashboard-callout active-detail"));
   }
-  const oldChart = main.querySelector(".chart");
-  if (!shown) {
-    oldChart.remove();
-    return;
-  }
-  const bars = {
-    region: [29, 42, 47, 57, 70, 86],
-    branch: [45, 50, 43, 68, 77, 81],
-    customer: [21, 36, 47, 66, 60, 89],
-  };
-  oldChart.replaceWith(chart(bars[stage] || (activeLevel === 3 ? bars.customer : undefined)));
-  art.classList.toggle("dashboard-decision", stage === "analysis" || stage === "decision");
-  if (stage === "decision") cards.lastElementChild.classList.add("active-detail");
 }
 
 function renderArtwork(templates, chapter, frame) {
@@ -253,22 +207,34 @@ function renderArtwork(templates, chapter, frame) {
   if (kind === "chapter") {
     art.replaceChildren(node("div", "light"), node("div", "detail-chapter-title", stage));
   } else if (kind === "open") {
+    art.querySelectorAll(".fragment").forEach((fragment, index) => {
+      const label = fragment.querySelector("strong").textContent;
+      fragment.replaceChildren(
+        screenImage("01-" + "abcd"[index], label + " · Hình 01 trong hinh.docx"),
+        node("strong", "", label),
+      );
+    });
     if (stage === "merge") art.classList.add("open-merge");
     if (stage === "1") revealCount(art, ".fragment", 2);
     if (Number(stage) < 3 || stage === "merge") art.querySelector(".breaks").remove();
     if (stage === "merge") art.append(node("div", "merge-light"));
   } else if (kind === "hero") {
-    if (stage === "build") art.querySelector(".wordmark").remove();
+    const laptop = art.querySelector(".device");
+    laptop.replaceChildren();
+    if (stage !== "build")
+      laptop.append(screenImage("02", "Màn hình BSDO · Hình 02 trong hinh.docx"));
     art.classList.add(`hero-${stage}`);
   } else if (kind === "modules") {
+    art
+      .querySelector(".core")
+      .replaceChildren(screenImage("03", "Màn hình BSDO · Hình 03 trong hinh.docx"));
+    art.querySelectorAll(".modules .glass strong")[2].textContent = "Nhân viên kinh doanh";
     if (stage !== "link") {
       art.querySelector(".module-links").remove();
       revealCount(art, ".modules .glass", Number(stage));
     }
   } else if (kind === "metric") {
     metricArt(art, stage);
-  } else if (kind === "team") {
-    teamArt(art, stage);
   } else if (kind === "customer") {
     customerArt(art, stage);
   } else if (kind === "crm") {
@@ -276,6 +242,7 @@ function renderArtwork(templates, chapter, frame) {
   } else if (kind === "dash") {
     dashboardArt(art, stage);
   } else if (kind === "benefits") {
+    appMain(art, "08", "Sales Workspace");
     revealCount(art, ".benefits .glass", Number(stage));
   } else if (kind === "end") {
     if (stage === "light") art.querySelector(".outro").remove();
@@ -331,7 +298,7 @@ function renderCover(templates, data) {
   setText(
     cover,
     ".cover-note",
-    "Timecode theo mm:ss:ff, mốc ra là điểm chuyển sang khung kế. Mốc cụm lời lấy từ bản đọc Adam nam miền Nam; các điểm chia trong câu được căn theo nhận dạng từ cục bộ và là mốc tham chiếu khi dựng. Số liệu và giao diện là minh họa.",
+    "Lời đọc và màn hình lấy từ hinh.docx. Mỗi phần có hình gốc để đối chiếu, sau đó là các khung triển khai. Timecode mm:ss:ff dựa trên bản đọc tham chiếu Adam nam miền Nam. Mốc ra là điểm chuyển sang khung kế.",
   );
   const nav = cover.querySelector("nav");
   nav.replaceChildren(
@@ -344,29 +311,65 @@ function renderCover(templates, data) {
   return cover;
 }
 
+function pageHeader(chapter, pageNumber) {
+  const header = node("header", "detail-header");
+  header.append(
+    node("h2", "", chapter.chapter + " · " + chapter.title),
+    node("span", "", "BSDO V5 / " + pageNumber),
+  );
+  return header;
+}
+
+function renderReference(chapter, script, pageNumber) {
+  const page = node("section", "sheet detail-sheet reference-sheet");
+  page.id = "chapter-" + chapter.chapter;
+  const grid = node("div", "reference-grid");
+  const figure = node("figure");
+  const image = node("img", "reference-image");
+  image.src = script.reference;
+  image.alt = chapter.title + " · Hình " + chapter.chapter + " trong " + script.filename;
+  figure.append(
+    image,
+    node("figcaption", "", "Hình " + chapter.chapter + " trong " + script.filename),
+  );
+  const copy = node("div", "reference-copy");
+  copy.append(node("h3", "", "Lời đọc nguyên văn"), node("p", "", script.voice));
+  if (script.notes.length) {
+    const list = node("ul");
+    list.append(...script.notes.map((note) => node("li", "", note)));
+    copy.append(node("h3", "", "Ghi chú trong Word"), list);
+  }
+  grid.append(figure, copy);
+  page.append(pageHeader(chapter, pageNumber), grid);
+  return page;
+}
+
 async function render() {
-  const [source, beats] = await Promise.all([fetch("../index.html"), fetch("frames.json")]);
-  if (!source.ok || !beats.ok) throw new Error("Không đọc được storyboard và dữ liệu mốc.");
+  const [source, beats, transcript] = await Promise.all([
+    fetch("../index.html"),
+    fetch("frames.json"),
+    fetch("script-docx.json"),
+  ]);
+  if (!source.ok || !beats.ok || !transcript.ok) {
+    throw new Error("Không đọc được mẫu hình, dữ liệu mốc hoặc lời đọc.");
+  }
   const templates = new DOMParser().parseFromString(await source.text(), "text/html");
   const photo = templates.querySelector(".subject");
   photo.setAttribute("src", "../" + photo.getAttribute("src"));
   const data = await beats.json();
+  const script = await transcript.json();
   root.append(renderCover(templates, data));
   let pageNumber = 2;
-  data.chapters.forEach((chapter) => {
+  data.chapters.forEach((chapter, index) => {
+    const scene = script.scenes[index];
+    root.append(renderReference(chapter, { ...scene, filename: script.source }, pageNumber++));
     for (let i = 0; i < chapter.frames.length; i += 3) {
       const page = node("section", "sheet detail-sheet");
-      if (!i) page.id = "chapter-" + chapter.chapter;
-      const header = node("header", "detail-header");
-      header.append(
-        node("h2", "", chapter.chapter + " · " + chapter.title),
-        node("span", "", "BSDO V5 / " + pageNumber++),
-      );
-      page.append(header);
+      page.dataset.chapter = chapter.chapter;
       const rows = chapter.frames
         .slice(i, i + 3)
         .map((frame) => renderFrame(templates, chapter, frame));
-      page.append(...rows);
+      page.append(pageHeader(chapter, pageNumber++), ...rows);
       root.append(page);
     }
   });
