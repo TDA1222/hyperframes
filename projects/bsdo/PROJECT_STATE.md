@@ -1,6 +1,12 @@
 # PROJECT_STATE — BSDO
 
-## Trạng thái hiện tại
+## Lượt duyệt hiện tại
+
+- [Storyboard V5](../../deliverables/BSDO_Storyboard_V5.pdf) bám thứ tự chín hình trong `hinh.docx`, gồm trang bảng màu và chín khung 16:9. [Bảng tổng quan](../../deliverables/BSDO_Storyboard_V5_Overview.jpg) và [nguồn chỉnh sửa](storyboard-v5/index.html) nằm cùng nhánh.
+- Hướng màu dựa vào ảnh Word. Mở đầu xanh đen, phần sản phẩm phối lục bảo, xanh ngọc phát sáng, cyan và trắng kính. Đỏ dùng cho điểm đứt kết nối. Thương hiệu dùng chữ BSDO / Business Platform, thiết bị vật lý xuất hiện ở phần mở đầu.
+- Nhịp 04B giữ phần đội ngũ trong lời đọc V4. Các mốc trên storyboard là tham chiếu từ bản giọng Adam nam miền Nam đã có. Trạng thái V5 đang chờ duyệt màu và khung hình.
+
+## Bản dựng V4 để đối chiếu
 
 - Nhánh bàn giao chung `bsdo-video-download` tại `TDA1222/hyperframes`.
 - Storyboard V4 đã được người dùng duyệt. Đã dựng đủ 10 phần. Bản 360p hiện tại đã chỉnh motion và màu theo góp ý sau lượt duyệt V4. Tệp duyệt gốc trong `approved-v4/` giữ nguyên nội dung tại thời điểm bàn giao.
@@ -17,6 +23,6 @@
 
 ## Bước tiếp theo
 
-1. Người dùng duyệt bản 360p đã chỉnh, ưu tiên nhịp chuyển ở 10 giây đầu và thời gian đọc các popup theo lời.
-2. Nếu có góp ý, cập nhật nguồn và dựng lại 360p trên cùng nhánh. Chỉ xuất 1080p khi có đồng ý riêng. Video 80 giây/1080p và 99 giây/360p là các bản cũ.
+1. Duyệt bảng màu và chín khung V5 trước khi dựng video.
+2. Khi V5 được duyệt, dựng bản nháp 360p từ storyboard trên cùng nhánh. Chỉ xuất 1080p khi có đồng ý riêng. Video 80 giây/1080p và 99 giây/360p là các bản cũ.
 3. Trước khi đổi tài khoản, lưu source, audio, mốc dựng và kết quả kiểm tra ở đây, rồi commit và push cùng nhánh. Gói ZIP là bản chụp lúc bàn giao ban đầu.

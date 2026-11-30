@@ -2,7 +2,9 @@
 
 **Bắt đầu bằng [PROJECT_STATE.md](PROJECT_STATE.md), rồi đọc [START_HERE.md](START_HERE.md).**
 
-[Storyboards V4 đã duyệt](approved-v4/storyboard.json) · [Word kịch bản và 24 khung hình](approved-v4/BSDO_Kich_ban_Storyboard_V4.docx)
+[Storyboard V5 để duyệt](../../deliverables/BSDO_Storyboard_V5.pdf) · [Tổng quan 9 khung](../../deliverables/BSDO_Storyboard_V5_Overview.jpg) · [Nguồn hình và ghi chú](storyboard-v5/index.html)
+
+[Storyboard V4 đã duyệt](approved-v4/storyboard.json) · [Word kịch bản và 24 khung hình](approved-v4/BSDO_Kich_ban_Storyboard_V4.docx)
 
 Nguồn và trạng thái cập nhật được lưu ở thư mục này để chuyển qua lại Business/Plus. Không cần đóng gói ZIP sau mỗi lần đổi tài khoản. Trước khi đổi, commit/push công việc và cập nhật PROJECT_STATE.md; bên còn lại lấy phiên bản mới nhất trên cùng nhánh.
 
