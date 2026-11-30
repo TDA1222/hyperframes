@@ -27,7 +27,7 @@
       const x = center.left + center.width / 2 - box.left - box.width / 2;
       const y = center.top + center.height * 0.5 - box.top - box.height / 2;
       const at = time(5) + i * 0.055;
-      tl.to(panel, { x, y, scale: 0.16, opacity: 0, duration: 1.17, ease: "power3.inOut" }, at);
+      tl.to(panel, { x, y, scale: 0.16, opacity: 0, duration: 1.48, ease: "power3.inOut" }, at);
     });
     tl.to(scene.querySelector(".opening-title"), { opacity: 0, duration: 0.28 }, time(5) + 0.32);
     tl.fromTo(
@@ -35,8 +35,8 @@
       { opacity: 0, scale: 0.2 },
       {
         opacity: 1,
-        scale: 0.94,
-        duration: 0.62,
+        scale: 1.22,
+        duration: 0.76,
         ease: "power3.inOut",
       },
       time(5) + 0.81,
@@ -46,8 +46,19 @@
   function revealLaptop(tl, scene, time) {
     const device = scene.querySelector(".device");
     tl.fromTo(
+      scene.querySelector(".hero-orbit"),
+      { opacity: 0.18, scale: 0.35 },
+      {
+        opacity: 1,
+        scale: 1,
+        duration: 1,
+        ease: "power3.out",
+      },
+      0,
+    );
+    tl.fromTo(
       device,
-      { opacity: 0.14, scaleX: 0.11, scaleY: 0.11, y: 16 },
+      { opacity: 0.32, scaleX: 0.2, scaleY: 0.065, y: 8 },
       {
         opacity: 1,
         scaleX: 1,
@@ -93,9 +104,22 @@
       time(8),
     );
     tl.to(beam, { opacity: 0.45, duration: 0.7, ease: "power2.out" }, time(9));
+    const fold = tl.duration() - 0.56;
+    tl.to(device, { scale: 0.59, y: 15, duration: 0.55, ease: "power3.inOut" }, fold);
+    tl.to(
+      scene.querySelectorAll(".stand, .hero-floor"),
+      {
+        opacity: 0,
+        duration: 0.32,
+        ease: "power2.in",
+      },
+      fold,
+    );
   }
 
   function connectModules(tl, scene, time) {
+    const hub = scene.querySelector(".core");
+    tl.fromTo(hub, { scale: 1.03 }, { scale: 1, duration: 0.32, ease: "power3.out" }, 0);
     const cards = [...scene.querySelectorAll(".modules .glass")];
     cards.forEach((card, index) => {
       if (index === 5) {
@@ -134,31 +158,56 @@
     );
   }
 
-  function introduceApp(tl, scene, at) {
-    const title = scene.querySelector(".scene-title");
+  function introduceApp(tl, scene) {
+    const app = scene.querySelector(".app");
     tl.fromTo(
-      title,
-      { opacity: 0.82, y: 5 },
+      app,
+      { opacity: 0.85, scale: 0.965, y: 11 },
       {
         opacity: 1,
+        scale: 1,
         y: 0,
-        ease: "power3.out",
-        duration: 0.19,
+        ease: "power4.out",
+        duration: 0.36,
       },
       0,
     );
-    tl.to(title, { opacity: 0, y: -7, ease: "power2.in", duration: 0.19 }, at - 0.19);
+  }
+
+  function showMetrics(tl, scene, time) {
+    introduceApp(tl, scene);
+    const charts = scene.querySelectorAll(".ui-main > .ui-split");
+    tl.to(charts, { opacity: 0, duration: 0.22, ease: "power2.in" }, time(19) - 0.22);
+    const groups = scene.querySelectorAll(".metric-topics span");
+    tl.set(groups, { backgroundColor: "#e3eee3", color: "#285338" }, 0);
+    [19, 23, 27].forEach((id, index) => {
+      const at = time(id);
+      if (index)
+        tl.to(
+          groups[index - 1],
+          { backgroundColor: "#e3eee3", color: "#285338", duration: 0.16 },
+          at,
+        );
+      tl.to(groups[index], { backgroundColor: "#005812", color: "#edf4ec", duration: 0.16 }, at);
+    });
+    sequence(tl, scene, time, 19, 29, { offset: 3, duration: 0.11, tail: 0.035 });
+    const panel = scene.querySelector('[data-state="19"] .detail-focus');
     tl.fromTo(
-      scene.querySelectorAll(".app, .sample-label"),
-      { opacity: 0, y: 9 },
+      panel,
+      { clipPath: "inset(42% 0 42% 0 round 8px)" },
       {
-        opacity: 1,
-        y: 0,
+        clipPath: "inset(0% 0 0% 0 round 8px)",
+        duration: 0.28,
         ease: "power4.out",
-        duration: 0.35,
       },
-      at - 0.08,
+      time(19),
     );
+    for (let id = 19; id <= 29; id++) {
+      const fill = scene.querySelector('[data-state="' + id + '"] .metric-progress');
+      const at = time(id);
+      const duration = id === 29 ? 2.3 : time(id + 1) - at;
+      tl.fromTo(fill, { scaleX: 0 }, { scaleX: 1, duration, ease: "none" }, at);
+    }
   }
 
   function sequence(tl, scene, time, first, last, options = {}) {
@@ -179,7 +228,12 @@
         at,
       );
       if (id < last) {
-        tl.to(content, { opacity: 0, y: -3, duration: 0.1, ease: "power1.in" }, time(id + 1) - 0.1);
+        const tail = options.tail ?? 0.1;
+        tl.to(
+          content,
+          { opacity: 0, y: -2, duration: 0.1, ease: "power1.in" },
+          time(id + 1) - tail,
+        );
       }
       const bars = state.querySelectorAll(".chart i, .meter i");
       if (bars.length)
@@ -198,7 +252,7 @@
   }
 
   function openCustomer(tl, scene, time) {
-    introduceApp(tl, scene, time(31));
+    introduceApp(tl, scene);
     const docked = scene.querySelector(".screen-overlay > .customer-pin");
     const large = scene.querySelector('[data-state="32"] .customer-pick');
     const pointer = scene.querySelector(".video-pointer");
@@ -222,9 +276,9 @@
         duration: 0.6,
         ease: "power3.out",
       },
-      time(33) + 0.1,
+      time(33) - 0.19,
     );
-    const click = time(34) - 0.36;
+    const click = time(34) - 0.48;
     tl.to(pointer, { scale: 0.82, duration: 0.08 }, click);
     const ripple = scene.querySelector(".click-ripple");
     tl.set(ripple, { opacity: 0 }, 0);
@@ -245,10 +299,10 @@
         x,
         y,
         scale: target.width / source.width,
-        duration: 0.4,
+        duration: 0.48,
         ease: "power3.inOut",
       },
-      time(34) - 0.38,
+      time(34) - 0.46,
     );
     tl.set(large, { opacity: 0 }, time(34) + 0.02);
     tl.set(docked, { opacity: 1 }, time(34) + 0.02);
@@ -323,17 +377,14 @@
     "01": openWindows,
     "02": revealLaptop,
     "03": connectModules,
-    "04": (tl, scene, time) => {
-      introduceApp(tl, scene, time(19));
-      sequence(tl, scene, time, 19, 29);
-    },
+    "04": showMetrics,
     "05": openCustomer,
     "06": (tl, scene, time) => {
-      introduceApp(tl, scene, time(42));
+      introduceApp(tl, scene);
       sequence(tl, scene, time, 43, 49);
     },
     "07": (tl, scene, time) => {
-      introduceApp(tl, scene, time(51));
+      introduceApp(tl, scene);
       sequence(tl, scene, time, 52, 56, { offset: 0, duration: 0.13 });
     },
     "08": showBenefits,

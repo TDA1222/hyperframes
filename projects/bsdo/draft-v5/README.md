@@ -14,6 +14,12 @@
 | 01:10.13 | Bốn giá trị                   |
 | 01:15.17 | Khung kết BSDO                |
 
+## Bản chỉnh theo mẫu SaaS
+
+Nền xanh đậm, ánh sáng dọc cạnh kính và chuyển động tập trung từng thao tác lấy cảm hứng từ video xem trước 28 giây. V4 là mốc đối chiếu nhịp vào cảnh và các thẻ theo từng từ khóa. Giao diện thực hiện bằng các thành phần HTML nhìn chính diện theo bố cục Word. [SaaS Product Promo – Unique Ai Website](https://app.envato.com/search/video-templates/14835b27-eaca-4d42-a069-920e128c4dad?itemType=video-templates&term=saas+promo+web).
+
+Bốn cửa sổ gom vào điểm sáng. Laptop hiện từ điểm đó rồi thu về khung BSDO ở tâm sáu phân hệ. Các cảnh tính năng vào thẳng giao diện. Popup doanh số có nhãn nhóm Kết quả, Bộ lọc hoặc Phân tích. Customer 360 nhấn vị trí bấm trước khi chuyển thẻ Khách hàng A về góc. Thứ tự và thời lượng của chín đoạn đọc đi theo storyboard.
+
 ## Sửa và xuất lại
 
 - Chạy `git lfs pull` để lấy audio và video. `index.html` là composition gốc. Chín cảnh trong `compositions/` chứa giao diện HTML chỉnh sửa được. `assets/motion.js` điều khiển các chuyển động trên một timeline GSAP cho mỗi cảnh.

@@ -33,7 +33,7 @@ async function build() {
     );
     const plan = {};
     for (const chapter of board.chapters) {
-      const { chapter: key, title, frames: beats } = chapter;
+      const { chapter: key, frames: beats } = chapter;
       const first = beats[0].start;
       const end = beats.at(-1).end;
       const voice = beats.find((beat) => beat.voice).start;
@@ -66,7 +66,7 @@ async function build() {
         ),
       };
       const scene = await page.evaluate(
-        ({ key, title, frames }) => {
+        ({ key, frames }) => {
           const baseId = {
             "01": 4,
             "02": 8,
@@ -91,10 +91,6 @@ async function build() {
             base.append(flash);
           }
           if (["04", "05", "06", "07"].includes(key)) {
-            const titleCard = document.createElement("div");
-            titleCard.className = "detail-chapter-title scene-title";
-            titleCard.textContent = title;
-            base.append(titleCard);
             const badge = document.createElement("span");
             badge.className = "sample-label";
             badge.textContent = "Dữ liệu minh họa";
@@ -108,7 +104,16 @@ async function build() {
               "06": [43, 44, 45, 46, 47, 48, 49],
               "07": [52, 53, 54, 55, 56],
             }[key] || [];
-          if (key === "04") overlay.replaceChildren();
+          if (key === "04") {
+            const topics = document.createElement("div");
+            topics.className = "metric-topics";
+            for (const label of ["Kết quả", "Bộ lọc", "Phân tích"]) {
+              const topic = document.createElement("span");
+              topic.textContent = label;
+              topics.append(topic);
+            }
+            overlay.replaceChildren(topics);
+          }
           for (const id of steps) {
             const state = document.createElement("div");
             state.className = "overlay-state";
@@ -120,6 +125,12 @@ async function build() {
               ),
             );
             state.querySelector(".detail-pointer")?.remove();
+            if (key === "04") {
+              const progress = document.createElement("i");
+              progress.className = "metric-progress";
+              progress.ariaHidden = "true";
+              state.querySelector(".detail-focus").append(progress);
+            }
             overlay.append(state);
           }
           if (key === "05") {
@@ -143,7 +154,7 @@ async function build() {
           }
           return base.outerHTML;
         },
-        { key, title, frames },
+        { key, frames },
       );
       const id = `scene-${key}`;
       fs.writeFileSync(
