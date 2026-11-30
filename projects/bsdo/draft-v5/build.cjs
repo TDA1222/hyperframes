@@ -89,6 +89,14 @@ async function build() {
           if (key === "01") {
             const flash = document.createElement("div");
             flash.className = "merge-light";
+            const paths = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+            paths.setAttribute("class", "gather-paths");
+            paths.setAttribute("viewBox", "0 0 640 360");
+            paths.setAttribute("aria-hidden", "true");
+            paths.setAttribute("data-layout-ignore", "");
+            for (let i = 0; i < 4; i++)
+              paths.append(document.createElementNS(paths.namespaceURI, "path"));
+            base.append(paths);
             const orbits = document.createElement("div");
             orbits.className = "gather-orbits";
             orbits.setAttribute("data-layout-ignore", "");
@@ -109,6 +117,23 @@ async function build() {
             rig.className = "hero-rig";
             device.before(rig);
             rig.append(device, base.querySelector(".stand"));
+            const sweep = document.createElement("span");
+            sweep.className = "hero-glass-sweep";
+            sweep.ariaHidden = "true";
+            device.append(sweep);
+          }
+          const titles = {
+            "04": "Phân tích kinh doanh",
+            "05": "Hồ sơ khách hàng",
+            "06": "Quản lý tương tác",
+            "07": "Tổng quan kinh doanh",
+            "08": "Hiệu quả kinh doanh",
+          };
+          if (titles[key]) {
+            const heading = document.createElement("h2");
+            heading.className = "feature-label";
+            heading.textContent = titles[key];
+            base.append(heading);
           }
           if (["04", "05", "06", "07"].includes(key)) {
             const badge = document.createElement("span");
@@ -207,6 +232,15 @@ async function build() {
             body.append(indicator, history);
             panel.append(body);
           }
+          if (key === "08") {
+            for (const card of base.querySelectorAll(".benefits .glass")) {
+              const symbol = document.createElement("span");
+              symbol.className = "benefit-check";
+              symbol.textContent = "✓";
+              symbol.ariaHidden = "true";
+              card.prepend(symbol);
+            }
+          }
           if (key === "09") {
             const subtitle = base.querySelector(".outro p");
             const second = document.createElement("span");
@@ -248,6 +282,7 @@ async function build() {
       audio(`voice-${key}`, `voice/${key}.flac`, start(beat.voice), beat.duration, 1, "voice", 1),
     ]);
     clips.push(
+      audio("sfx-converge", "whoosh-short.mp3", start(161), 0.53, 2, "sfx", 0.1),
       audio("sfx-pop", "pop.mp3", start(748), 0.25, 2, "sfx", 0.11),
       audio("sfx-click", "click-soft.mp3", start(1172), 0.2, 2, "sfx", 0.14),
       audio("sfx-outro", "chime.mp3", start(2265), 1.15, 2, "sfx", 0.11),

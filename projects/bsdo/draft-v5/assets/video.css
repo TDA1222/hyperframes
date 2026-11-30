@@ -552,3 +552,227 @@ body,
 .scene .frame-01 .opening-title {
   z-index: 2;
 }
+
+/* Branded surfaces and one reading area per feature. */
+.scene .art {
+  background:
+    radial-gradient(ellipse at 93% 12%, #abecb0 0, transparent 43%),
+    linear-gradient(148deg, #f1faf0 0%, #e0f6df 68%, #c3ebc2);
+}
+.scene .art:not(.frame-01, .frame-02)::before {
+  opacity: 0.05;
+}
+.scene .art > .light {
+  opacity: 0.22;
+}
+.scene .frame-01,
+.scene .frame-02 {
+  background:
+    radial-gradient(ellipse at 50% 49%, #f1ffeb 0%, #d3f7cd 45%, transparent 69%),
+    linear-gradient(132deg, #bcecbc, #67cc86);
+}
+.scene .frame-01 .fragment {
+  border-width: 1px;
+  box-shadow:
+    0 7px 23px #176b3e2e,
+    0 1px 3px #14643c40;
+}
+.scene .frame-01 .fragment strong {
+  padding: 0.64cqw 0.95cqw;
+}
+.gather-paths {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.gather-paths path {
+  fill: none;
+  stroke: #147a47;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+}
+.gather-paths path:nth-child(2) {
+  stroke: #2b7894;
+}
+.gather-paths path:nth-child(3) {
+  stroke: #765591;
+}
+.gather-paths path:nth-child(4) {
+  stroke: #a55b29;
+}
+
+.scene .frame-02 .hero-orbit {
+  border-color: #2d915f66;
+  outline-color: #45895845;
+}
+.hero-glass-sweep {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(108deg, transparent 33%, #fff8 51%, transparent 70%);
+  pointer-events: none;
+}
+.scene .frame-03 .core {
+  border-color: #246c48;
+  box-shadow: 0 5px 16px #0b4c2d26;
+}
+.scene .frame-03 .modules .glass {
+  background: #fafff9;
+  box-shadow: 0 3px 13px #195f3522;
+}
+.scene .frame-03 .modules strong {
+  font-size: 2.03cqw;
+}
+.scene .frame-03 .modules .glass:nth-child(3) strong {
+  font-size: 1.67cqw;
+}
+.feature-label {
+  position: absolute;
+  margin: 0;
+  top: 3.6%;
+  left: 8%;
+  color: #093823;
+  font-size: 4cqw;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+.feature-label::before {
+  content: "";
+  display: inline-block;
+  width: 0.8cqw;
+  height: 0.8em;
+  margin-right: 1.5cqw;
+  border-radius: 3px;
+  background: #299342;
+}
+.scene :is(.frame-04, .frame-05, .frame-06, .frame-07) .app {
+  inset: 15% 8% 7%;
+}
+.scene :is(.frame-04, .frame-05, .frame-06, .frame-07) .promo-outline {
+  inset: 15.8% 8.6% 7.8%;
+}
+.scene .app {
+  border: 1px solid #a8cdb3;
+  box-shadow:
+    0 10px 24px #134d3225,
+    0 2px 7px #164f3322;
+}
+.scene .ui-main {
+  padding: 1.2cqw 1.6cqw;
+}
+.scene .ui-plot .chart {
+  height: 6.8cqw;
+}
+.scene .ui-header b {
+  font-size: 2.9cqw;
+}
+.scene .frame-04 .detail-focus {
+  inset: 29% 4% 16% 25%;
+  background: #fff;
+  box-shadow: 0 5px 16px #0d4c362b;
+}
+.scene .frame-04 .detail-focus strong {
+  font-size: 3.25cqw;
+}
+.scene .frame-04 .detail-value {
+  letter-spacing: -0.035em;
+}
+.scene .frame-05 .customer-pick .glass {
+  border-left-width: 5px;
+  box-shadow: 0 5px 16px #145b3536;
+}
+.scene .frame-05 .customer-board .glass span {
+  color: #305942;
+}
+.scene .frame-06 .crm-history {
+  border-color: #b2d3bd;
+  background: #edf8ee;
+}
+.scene .frame-06 .crm-events li {
+  border-bottom: 1px solid transparent;
+}
+.scene .frame-06 :is(.crm-popup, .crm-summary) {
+  box-shadow: 0 6px 19px #1b673c29;
+}
+.scene .frame-08 .app {
+  inset: 26% 49% 22% 8%;
+}
+.scene .frame-08 .promo-outline {
+  inset: 26.8% 49.8% 22.8% 8.8%;
+}
+.scene .frame-08 .benefits {
+  inset: 23% 8% 19% 54%;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1.3cqw;
+}
+.scene .frame-08 .benefits .glass {
+  align-content: center;
+  height: 100%;
+  padding: 1.3cqw;
+}
+.scene .frame-08 .benefits strong {
+  font-size: 2cqw;
+  line-height: 1.24;
+}
+.scene .frame-08 .benefit-check {
+  display: grid;
+  width: 3.3cqw;
+  height: 3.3cqw;
+  place-items: center;
+  border-radius: 50%;
+  background: #e2f6e4;
+  color: #005812;
+  font-size: 2cqw;
+  font-weight: 700;
+  margin-bottom: 0.7cqw;
+}
+.scene .frame-09 {
+  background:
+    radial-gradient(ellipse at 50% 47%, #efffed 0, #d2f7c9 52%, transparent 76%),
+    linear-gradient(145deg, #a1e6a2, #68cb86);
+}
+.scene .frame-09 .halo {
+  border-color: #2681518f;
+  box-shadow:
+    0 4px 36px #43b26840,
+    inset 0 0 55px #f4fff0;
+}
+.scene .frame-09 .outro .wordmark strong {
+  font-size: 11.6cqw;
+}
+
+.scene .frame-07 .ui-plot .chart {
+  height: 5.6cqw;
+}
+.scene .frame-07 .ui-main > .ui-panel {
+  padding-block: 0.65cqw;
+}
+.scene .frame-07 .ui-main > .ui-panel .ui-table :is(th, td) {
+  padding-block: 0.26cqw;
+}
+
+.scene .frame-07 .app {
+  bottom: 4.6%;
+}
+.scene .frame-07 .ui-main > .ui-panel {
+  margin-bottom: 1px;
+}
+.scene .frame-07 .dashboard-callout {
+  top: 1.4%;
+  bottom: auto;
+  right: 2.1%;
+  padding: 0.5cqw 0.9cqw;
+}
+.scene .frame-07 .dashboard-callout span {
+  display: none;
+}
+.scene .frame-07 .sample-label {
+  bottom: 0.3%;
+}
+
+.scene .frame-07 .ui-main > .ui-panel .ui-table {
+  line-height: 1.3;
+}

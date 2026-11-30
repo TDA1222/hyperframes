@@ -32,11 +32,15 @@ Nền xanh sáng, giao diện trắng và tiêu đề đậm tham chiếu ảnh 
 
 Bốn cửa sổ gom theo cung cong khi các vòng sáng quay vào một tâm. Vệt sáng ngang nối từ khung cuối của cảnh 01 sang khung đầu cảnh 02. Cách gom và nối cảnh tham chiếu đoạn 00:19–00:28 của mẫu Envato. Laptop tiến gần theo một chuyển động chung cho màn hình và chân máy. Dashboard mở khung trước, sau đó lần lượt hiện KPI, biểu đồ và bảng theo nhịp trong đoạn 00:06–00:11 của mẫu. [Animated SaaS Product Promo](https://app.envato.com/search/video-templates/340eda1b-01e0-4ce5-89d2-e6b2160d0db9?itemType=video-templates&term=saas+promo+web).
 
+## Lượt dựng Shotcraft
+
+[Thiết kế và bảng cảnh](SHOTCRAFT.md) ghi cách áp dụng các mẫu cảnh vào cả chín phần. Bản này dùng cùng composition HyperFrames với giao diện HTML. Mốc thoại khớp các tệp nguồn V5.
+
 ## Sửa và xuất lại
 
 - Chạy `git lfs pull` để lấy audio và video. `index.html` là composition gốc. Chín cảnh trong `compositions/` chứa giao diện HTML chỉnh sửa được. `assets/motion.js` điều khiển các chuyển động trên một timeline GSAP cho mỗi cảnh.
 - Nếu cập nhật bố cục hoặc timecode trong storyboard, chạy lại bộ tạo sau khi phục vụ thư mục dự án BSDO trên máy. Bộ tạo đọc hình từ bản storyboard HTML và thời lượng chín tệp FLAC. Việc chỉnh trực tiếp các cảnh đã tạo sẽ cần áp lại sau khi chạy bộ tạo.
-- Font Noto Sans rút gọn cho tiếng Việt và ba hiệu ứng âm thanh kế thừa từ bản V4. Bản nháp có lời đọc và hiệu ứng ở thao tác chính.
+- Font Noto Sans rút gọn cho tiếng Việt và các hiệu ứng âm thanh kế thừa từ bản V4 và V2. Bản nháp có lời đọc và hiệu ứng ở thao tác chính.
 
 ```bash
 python -m http.server 5382 --bind 127.0.0.1 --directory projects/bsdo
