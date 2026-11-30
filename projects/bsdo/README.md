@@ -2,7 +2,11 @@
 
 **Bắt đầu bằng [PROJECT_STATE.md](PROJECT_STATE.md), rồi đọc [START_HERE.md](START_HERE.md).**
 
-[MP4 V5 360p để duyệt](../../deliverables/BSDO_V5_360p.mp4) · [Nguồn dựng V5](draft-v5/README.md)
+[Video V6 360p](../../deliverables/BSDO_V6_360p.mp4) · [Storyboard V6](../../deliverables/BSDO_Storyboard_V6.pdf) · [Nguồn dựng V6](draft-v6/README.md)
+
+## Các bản trước
+
+[MP4 V5 360p](../../deliverables/BSDO_V5_360p.mp4) · [Nguồn dựng V5](draft-v5/README.md)
 
 [Storyboard V5 theo hinh.docx · 66 khung với giao diện dựng lại](../../deliverables/BSDO_Storyboard_V5_ChiTiet.pdf) · [Nguồn storyboard chi tiết](storyboard-v5/detail/index.html)
 

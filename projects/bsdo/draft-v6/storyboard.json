@@ -1,0 +1,112 @@
+[
+  {
+    "title": "Các nguồn rời rạc",
+    "beats": {
+      "1": "Bốn cửa sổ có nhãn Doanh số, Sản lượng, Khách hàng và CRM trượt vào từ bốn góc. Mỗi cửa sổ có một màu nhấn và một cụm cột dữ liệu riêng.",
+      "2": "Chữ Dữ liệu phân tán hiện trong khoảng trống ở giữa. Giữ các thẻ cách nhau và cố định trục nhìn.",
+      "3": "Hai đường đứt đoạn xuất hiện giữa các thẻ, kèm dấu × ở chỗ đứt.",
+      "4": "Giữ bố cục phân tán để thấy mỗi nguồn đứng ở một vị trí riêng. Nhấn chữ phân tán bằng đổi sắc nhẹ.",
+      "5": "Để khung hình đứng đủ lâu cho hết câu. Chữ và đường đứt tắt trước khi các thẻ bắt đầu gom."
+    }
+  },
+  {
+    "title": "Một nền tảng kết nối",
+    "beats": {
+      "6": "Bốn thẻ lượn thành hai nhịp, thu nhỏ vào cùng vị trí giữa khung rồi chìm sau màn hình.",
+      "7": "Laptop hiện chính diện với logo BSDO và dòng Business Platform sáng dần trên màn hình.",
+      "8": "Dòng Một nền tảng kết nối hiện dưới laptop.",
+      "9": "Giữ laptop và logo chính diện đến hết câu."
+    }
+  },
+  {
+    "title": "Sáu phân hệ",
+    "beats": {
+      "10": "Cắt từ logo trong laptop sang logo nằm giữa bản đồ phân hệ trên nền sáng.",
+      "11": "Thẻ Doanh số trượt vào hàng trên bên trái.",
+      "12": "Thẻ Sản lượng vào hàng giữa bên trái.",
+      "13": "Thẻ Nhân viên kinh doanh vào hàng dưới bên trái.",
+      "14": "Thẻ Khách hàng vào hàng trên bên phải.",
+      "15": "Thẻ CRM vào hàng giữa bên phải.",
+      "16": "Thẻ Dashboard đã dừng ở hàng dưới bên phải ngay trước giây 19, để cả sáu biểu tượng đứng yên ở mốc này.",
+      "17": "Sáu đường kết nối được vẽ lần lượt từ BSDO đến từng phân hệ."
+    }
+  },
+  {
+    "title": "Từng chỉ số và góc phân tích",
+    "beats": {
+      "18": "Biểu đồ chuyển động bên trong chữ DOANH SỐ. Máy quay tiến xuyên qua chữ để sang báo cáo chính diện.",
+      "19": "Popup Doanh số mở bằng màn che trượt lên trong một vùng cố định của báo cáo.",
+      "20": "Popup Sản lượng thay Doanh số ở cùng vị trí.",
+      "21": "Popup KPI mở độc lập.",
+      "22": "Popup Tăng trưởng mở độc lập.",
+      "23": "Popup Thời gian chuyển sang nhóm phạm vi lọc.",
+      "24": "Popup Khu vực mở độc lập.",
+      "25": "Popup Sản phẩm mở độc lập.",
+      "26": "Popup Khách hàng mở độc lập.",
+      "27": "Popup Xu hướng hiện và các cột biểu đồ bên dưới lần lượt tăng lên.",
+      "28": "Popup So sánh kết quả giữ một nhịp ở giữa, cạnh bảng kết quả.",
+      "29": "Popup Mục tiêu trọng tâm hiện ở cùng vị trí rồi trả lại toàn màn báo cáo."
+    }
+  },
+  {
+    "title": "Một hồ sơ Customer 360",
+    "beats": {
+      "30": "Cắt sang màn Customer 360 chính diện với sidebar và ô tìm kiếm dựa trên mẫu trong Word.",
+      "31": "Giữ vùng tìm kiếm để người xem định vị hồ sơ.",
+      "32": "Thẻ Khách hàng A xuất hiện ở vùng làm việc.",
+      "33": "Vòng click mở một lần. Thẻ nổi bằng bóng đổ, thu nhỏ rồi neo góc trên bên trái của khu vực hồ sơ.",
+      "35": "Popup Đặc điểm hiện bên trái dưới thẻ khách hàng.",
+      "36": "Popup Lịch sử mua hàng hiện ở giữa.",
+      "37": "Popup Tình hình kinh doanh hiện bên phải, có biểu đồ sản lượng.",
+      "38": "Thanh kết luận Hiểu rõ khách hàng hiện dưới ba popup.",
+      "39": "Thanh kết luận đổi thành Nắm bắt nhu cầu.",
+      "40": "Thanh kết luận đổi thành Phát hiện tiềm năng phát triển."
+    }
+  },
+  {
+    "title": "Hoạt động CRM vào lịch sử",
+    "beats": {
+      "41": "CRM chính diện với Khách hàng A phía trên, lịch sử bên trái và thẻ thao tác bên phải.",
+      "42": "Giữ bố cục để nhìn thấy vùng thao tác và lịch sử.",
+      "43": "Mở thẻ Cuộc gọi bên phải. Dòng Cuộc gọi rơi vào đúng chỗ trống của danh sách bên trái.",
+      "44": "Mở thẻ Thăm khách hàng và đưa dòng tương ứng vào lịch sử.",
+      "45": "Mở thẻ Lịch làm việc và đưa dòng tương ứng vào lịch sử.",
+      "46": "Làm sáng nền bảng lịch sử để nhấn ba hoạt động đã xuất hiện.",
+      "47": "Mở thẻ Công việc và bổ sung một dòng.",
+      "48": "Mở thẻ Nhắc Follow-up và bổ sung một dòng.",
+      "49": "Đổi thẻ bên phải thành Hồ sơ khách hàng. Giữ đầy đủ năm dòng bên trái."
+    }
+  },
+  {
+    "title": "Từ chỉ số tới quyết định",
+    "beats": {
+      "50": "Sales Workspace tiến nhẹ vào hình. Giữ thanh điều hướng và tên màn hình.",
+      "51": "Dừng ở giao diện Dashboard chính diện.",
+      "52": "Bốn ô KPI hiện theo nhịp khi lời đọc nói kết nối các chỉ số trọng yếu.",
+      "53": "Biểu đồ và bảng theo khu vực hiện, sau đó mặt phẳng nghiêng và ba lớp dữ liệu tách theo chiều sâu. Nhãn cho biết nhóm số, xu hướng và theo khu vực.",
+      "monitor": "Các lớp khép lại về màn hình chính diện trước khi vùng KPI được viền sáng và hiện nhãn Theo dõi chỉ số.",
+      "analysis": "Viền vùng biểu đồ và hiện nhãn Phân tích xu hướng.",
+      "decision": "Chuyển vùng nhấn xuống bảng và hiện nhãn Ra quyết định kịp thời.",
+      "evidence": "Giữ bảng trong khung và đổi nhãn thành Dựa trên dữ liệu."
+    }
+  },
+  {
+    "title": "Bốn thay đổi trong công việc",
+    "beats": {
+      "57": "Cắt sang nền tối với lưới bốn thẻ ở trạng thái mờ.",
+      "58": "Một nét chạy quanh thẻ Ít thời gian tìm kiếm, rồi nội dung sáng lên.",
+      "59": "Quét viền cam nhạt cho Hiểu khách hàng hơn.",
+      "60": "Quét viền tím cho Chủ động hơn.",
+      "61": "Quét viền xanh sáng cho Hiệu quả hơn. Giữ cả bốn thẻ."
+    }
+  },
+  {
+    "title": "Kết nối dữ liệu. Thúc đẩy kinh doanh.",
+    "beats": {
+      "0": "Bốn thẻ lợi ích xoay cạnh, lượn thành một chồng rồi gom vào tâm theo quỹ đạo cong. Vòng sáng tỏa ra tại điểm chụm.",
+      "63": "Logo BSDO đứng yên ở tâm. Từ khóa đi từ sâu ra mép hình theo hai nhịp.",
+      "64": "Dòng Kết nối dữ liệu hiện dưới logo.",
+      "65": "Dòng Thúc đẩy kinh doanh hiện tiếp. Giữ nhận diện và hai dòng đến hết khung."
+    }
+  }
+]

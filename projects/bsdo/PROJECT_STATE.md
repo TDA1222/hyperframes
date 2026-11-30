@@ -1,6 +1,15 @@
 # PROJECT_STATE — BSDO
 
-## Lượt duyệt hiện tại
+## Lượt duyệt hiện tại · V6
+
+- [Video nháp V6 360p](../../deliverables/BSDO_V6_360p.mp4) · [Storyboard V6 có ảnh từng nhịp](../../deliverables/BSDO_Storyboard_V6.pdf) · [Nguồn dựng, mốc và mẫu chuyển động](draft-v6/README.md). Bản 640 × 360, 30 fps, dài 84,13 giây.
+- Theo yêu cầu dựng mới, toàn bộ bố cục, phân cảnh và chuyển động V6 được dựng lại từ lời trong `hinh.docx`. Các chương có màn hình lấy bố cục và thành phần từ mẫu trong Word. Giọng Adam nam miền Nam giữ nguyên chín đoạn đọc.
+- Phần mở là các dữ liệu rời gom vào laptop. Cảnh laptop chỉ giữ nhận diện. Sáu biểu tượng ở bản đồ chức năng đứng yên quanh 19 giây. Báo cáo có popup theo từ khóa. Customer 360 thu thẻ Khách hàng A lên góc trên trái trước khi hiện ba nhóm hồ sơ. CRM mở thao tác và ghi dòng lịch sử. Dashboard tách lớp ở “góc nhìn toàn diện” rồi về chính diện ở “theo dõi”.
+- Mốc lời đọc và hình cho từng nhịp nằm trong [STORYBOARD.md](draft-v6/STORYBOARD.md). Nguồn và kết quả kiểm tra được lưu trên nhánh `bsdo-video-download`. Mốc xuất duyệt hiện tại là 360p.
+
+- Kiểm tra V6: HyperFrames lint và browser check đạt 0 lỗi. Còn cảnh báo về cấu trúc composition đơn, lớp chồng trong chuyển cảnh và thời gian đọc của một số popup ngắn. Ba ảnh ở 18,93, 19,00 và 19,20 giây có cùng hàm băm. FFmpeg giải mã đủ 2.524 hình và tiếng. Chín đoạn đọc lệch tối đa khoảng 0,4 ms so với mốc nguồn. Âm lượng tổng −16,5 LUFS và true peak −1,2 dBFS. Storyboard PDF có 15 trang và 65 nhịp minh họa.
+
+## Lịch sử V5
 
 - [Bản nháp 360p V5](../../deliverables/BSDO_V5_360p.mp4) đã dựng theo storyboard 9 phần, dài 81,53 giây ở 640 × 360, 30 fps. [Nguồn dựng và mốc xem nhanh](draft-v5/README.md) · [Kết quả kiểm tra V5](draft-v5/REVIEW.md).
 - Lượt chỉnh hiện tại lấy phần hình 0–11,4 giây từ bản 80 giây đầu tiên còn trong lịch sử kho mã, rồi giữ khung BSDO để khớp lời đọc trước khi vào sáu phân hệ ở 14,13 giây. Phần còn lại dùng chuyển động ngắn, ổn định vị trí cửa sổ. [Bản hình sớm để đối chiếu](../../deliverables/BSDO_80s_1080p.mp4).
@@ -10,7 +19,7 @@
 - Lượt trước dựng CRM từ bố cục V4 với lịch sử Khách hàng A bên trái và thẻ thao tác lớn bên phải. Năm hoạt động theo lời đọc V5 lần lượt được thêm vào lịch sử trước thẻ tổng hợp. Cảnh 04–08 dùng chuyển động trượt ngang, lớp viền sáng đi qua và khoảng giữ giao diện. [Mẫu Universal Website Promo trên Envato](https://app.envato.com/search/video-templates/c6117653-98f3-4b0b-9431-c7f6c85f3269?itemType=video-templates&term=saas+promo+web).
 - Lượt tham chiếu Resident dùng nền xanh sáng, giao diện trắng và chữ đậm theo ảnh bìa trên trang Resident. Trình phát mở được thông tin video Resident, còn phần hình gián đoạn do kết nối đến máy chủ phát video. [Video Resident](https://www.youtube.com/watch?v=jpfFKQh3cTM) · [Trang chính chủ](https://resident.vn/).
 - Đoạn 00:19–00:28 của mẫu Envato tham chiếu cho phần mở. Bốn cửa sổ đi theo cung cong về điểm sáng, vòng quỹ đạo thu lại và vệt sáng nối trực tiếp sang laptop. Đoạn 00:06–00:11 của mẫu tham chiếu cho cú tiến gần và cách hiện lần lượt nội dung. Dashboard hiện KPI, biểu đồ rồi đến bảng kết quả, sau đó tiến nhẹ tới vùng số liệu. [Animated SaaS Product Promo](https://app.envato.com/search/video-templates/340eda1b-01e0-4ce5-89d2-e6b2160d0db9?itemType=video-templates&term=saas+promo+web).
-- [Storyboard V5 theo hinh.docx](../../deliverables/BSDO_Storyboard_V5_ChiTiet.pdf) là tài liệu duyệt hiện tại. Gồm 9 phần và 66 khung minh họa, với 9 hình gốc đặt cạnh 9 đoạn đọc nguyên văn để đối chiếu. Chỉ dẫn trong Word được ghi riêng. [Lời đọc và ghi chú gốc](storyboard-v5/detail/script-docx.json) · [Mốc và chỉ dẫn từng khung](storyboard-v5/detail/frames.json) · [Nguồn trình bày](storyboard-v5/detail/index.html).
+- [Storyboard V5 theo hinh.docx](../../deliverables/BSDO_Storyboard_V5_ChiTiet.pdf) là tài liệu duyệt của lượt V5. Gồm 9 phần và 66 khung minh họa, với 9 hình gốc đặt cạnh 9 đoạn đọc nguyên văn để đối chiếu. Chỉ dẫn trong Word được ghi riêng. [Lời đọc và ghi chú gốc](storyboard-v5/detail/script-docx.json) · [Mốc và chỉ dẫn từng khung](storyboard-v5/detail/frames.json) · [Nguồn trình bày](storyboard-v5/detail/index.html).
 - Các màn hình trong khung triển khai dựng lại chính diện, cạnh thẳng, bằng HTML/CSS theo bố cục trong Word. Báo cáo Sản lượng, Customer 360, CRM và Sales Workspace có sidebar, bảng dữ liệu và biểu đồ dựng bằng thành phần có thể chỉnh sửa. Số liệu trên giao diện là minh họa. Các trang có màn hình phần mềm đặt bản dựng lại cạnh hình tham chiếu.
 - Sáu icon ở phần 03 đứng yên quanh giây 19. Trong Customer 360, thẻ Khách hàng A thu về góc trên trái trước ba popup Đặc điểm, Lịch sử mua hàng và Tình hình kinh doanh.
 - Màu triển khai gồm xanh chủ đạo `#299342`, xanh đậm `#005812`, xanh chanh `#00E722` và trắng `#EDF4EC`, với gradient `#00E722 → #005812` trên ánh sáng, đường nối và viền nhấn.
@@ -33,6 +42,6 @@
 
 ## Bước tiếp theo
 
-1. Duyệt hình, nhịp chuyển động và giọng đọc trên bản V5 360p.
+1. Duyệt hình, nhịp chuyển động và giọng đọc trên bản V6 360p.
 2. Chỉ xuất 1080p khi có đồng ý riêng. Video 80 giây/1080p và 99 giây/360p là các bản cũ.
 3. Trước khi đổi tài khoản, lưu source, audio, mốc dựng và kết quả kiểm tra ở đây, rồi commit và push cùng nhánh. Gói ZIP là bản chụp lúc bàn giao ban đầu.
