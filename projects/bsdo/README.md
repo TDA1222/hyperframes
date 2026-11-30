@@ -2,7 +2,7 @@
 
 **Bắt đầu bằng [PROJECT_STATE.md](PROJECT_STATE.md), rồi đọc [START_HERE.md](START_HERE.md).**
 
-[Storyboard V5 theo hinh.docx · 66 khung](../../deliverables/BSDO_Storyboard_V5_ChiTiet.pdf) · [Nguồn storyboard chi tiết](storyboard-v5/detail/index.html)
+[Storyboard V5 theo hinh.docx · 66 khung với giao diện dựng lại](../../deliverables/BSDO_Storyboard_V5_ChiTiet.pdf) · [Nguồn storyboard chi tiết](storyboard-v5/detail/index.html)
 
 [Storyboard V5 tổng quan lượt trước](../../deliverables/BSDO_Storyboard_V5.pdf) · [Tổng quan 9 khung](../../deliverables/BSDO_Storyboard_V5_Overview.jpg) · [Nguồn hình và ghi chú](storyboard-v5/index.html)
 

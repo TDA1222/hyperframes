@@ -3,8 +3,9 @@
 ## Lượt duyệt hiện tại
 
 - [Storyboard V5 theo hinh.docx](../../deliverables/BSDO_Storyboard_V5_ChiTiet.pdf) là tài liệu duyệt hiện tại. Gồm 9 phần và 66 khung minh họa, với 9 hình gốc đặt cạnh 9 đoạn đọc nguyên văn để đối chiếu. Chỉ dẫn trong Word được ghi riêng. [Lời đọc và ghi chú gốc](storyboard-v5/detail/script-docx.json) · [Mốc và chỉ dẫn từng khung](storyboard-v5/detail/frames.json) · [Nguồn trình bày](storyboard-v5/detail/index.html).
-- Các khung triển khai dùng [ảnh màn hình cắt từ Word](storyboard-v5/detail/screens) ở cảnh dữ liệu rời, laptop BSDO, sáu phân hệ, Báo cáo Sản lượng, Customer 360, CRM và Sales Workspace. Popup, viền nhấn và chuyển động được đặt trên ảnh gốc. Phần 02 chỉ hiện laptop ở giữa. Sáu icon ở phần 03 giữ ổn định quanh giây 19. Trong Customer 360, thẻ Khách hàng A thu về góc trên trái trước ba popup Đặc điểm, Lịch sử mua hàng và Tình hình kinh doanh.
-- Màu triển khai gồm xanh chủ đạo `#299342`, xanh đậm `#005812`, xanh chanh `#00E722` và trắng `#EDF4EC`, với gradient `#00E722 → #005812` trên ánh sáng, đường nối và viền nhấn. Màu và nội dung trong ảnh màn hình đi theo hình gốc trong Word.
+- Các màn hình trong khung triển khai dựng lại chính diện, cạnh thẳng, bằng HTML/CSS theo bố cục trong Word. Báo cáo Sản lượng, Customer 360, CRM và Sales Workspace có sidebar, bảng dữ liệu và biểu đồ dựng bằng thành phần có thể chỉnh sửa. Số liệu trên giao diện là minh họa. Các trang có màn hình phần mềm đặt bản dựng lại cạnh hình tham chiếu.
+- Cảnh mở có bốn cửa sổ dữ liệu rời trước khi gom về tâm. Phần 02 chỉ hiện laptop ở giữa. Sáu icon ở phần 03 giữ ổn định quanh giây 19. Trong Customer 360, thẻ Khách hàng A thu về góc trên trái trước ba popup Đặc điểm, Lịch sử mua hàng và Tình hình kinh doanh.
+- Màu triển khai gồm xanh chủ đạo `#299342`, xanh đậm `#005812`, xanh chanh `#00E722` và trắng `#EDF4EC`, với gradient `#00E722 → #005812` trên ánh sáng, đường nối và viền nhấn.
 - Mốc tham chiếu đo trên bản đọc Adam nam miền Nam của chín đoạn mới, căn theo nhận dạng từ cục bộ. Tổng 2.446 frame ở 30 fps. Bản [V5 tổng quan](../../deliverables/BSDO_Storyboard_V5.pdf) lưu để đối chiếu bố cục và màu của lượt trước.
 
 ## Bản dựng V4 để đối chiếu
