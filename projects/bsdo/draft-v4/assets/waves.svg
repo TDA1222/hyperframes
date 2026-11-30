@@ -1,18 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
   <defs>
-    <linearGradient id="sky" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#c6efdf"/><stop offset=".5" stop-color="#f4fcf7"/><stop offset="1" stop-color="#c4f0dd"/>
+    <linearGradient id="base" x1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e2f9c9"/><stop offset=".51" stop-color="#fbfff5"/><stop offset="1" stop-color="#d5f7d5"/>
     </linearGradient>
-    <linearGradient id="mint" x1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#eafbf2"/><stop offset="1" stop-color="#56ba8c"/>
+    <linearGradient id="ribbon" x1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#baeea0"/><stop offset=".52" stop-color="#dff9a8"/><stop offset="1" stop-color="#73d6a1"/>
     </linearGradient>
-    <linearGradient id="leaf" x2="1" y2="0" gradientUnits="objectBoundingBox">
-      <stop stop-color="#8dd8b3"/><stop offset=".55" stop-color="#d8f4e5"/><stop offset="1" stop-color="#49af7d"/>
-    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1a7548" opacity=".15"/>
+    </pattern>
   </defs>
-  <path fill="url(#sky)" d="M0 0h640v360H0z"/>
-  <path fill="#fff" opacity=".33" d="M300 0H0v170C129 126 133 31 300 0zM640 0v80c-160 31-289 35-398 1C408 77 507 34 579 0z"/>
-  <path fill="url(#mint)" d="M0 258c99-29 160 46 262 65 146 27 271-106 378-118v155H0z"/>
-  <path fill="url(#leaf)" d="M0 305c119 4 174 59 284 38 114-22 248-76 356-52v69H0z"/>
-  <path fill="none" stroke="#f7fffa" stroke-width="1.4" d="M0 259c99-29 160 46 262 65 146 27 271-106 378-118M0 306c119 4 174 59 284 38 114-22 248-76 356-52"/>
+  <path fill="url(#base)" d="M0 0h640v360H0z"/>
+  <path fill="#ffefb4" opacity=".42" d="M490 0h150v151c-95-12-153-79-150-151z"/>
+  <path fill="#c9eee9" opacity=".52" d="M0 0h135C98 59 53 86 0 89z"/>
+  <path fill="url(#ribbon)" d="M0 294c127-42 218 48 335 35 124-13 184-97 305-77v108H0z"/>
+  <path fill="none" stroke="#fbfff3" stroke-width="2" d="M0 294c127-42 218 48 335 35 124-13 184-97 305-77"/>
+  <path fill="url(#dots)" d="M0 0h640v360H0z"/>
 </svg>

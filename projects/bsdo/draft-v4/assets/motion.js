@@ -1,61 +1,131 @@
 (() => {
   const draw = {
-    1({ tl, reveal, select, cue, cut }) {
-      reveal(".employee", cut, { y: 7 });
-      reveal(".scatter", cut + 0.12, { y: 7, stagger: 0.24 });
-      reveal(".breaks", cue("scattered", 0.49));
-      reveal(".break-mark", cue("scattered", 0.6), { scale: 0.8, stagger: 0.29 });
+    1({ tl, reveal, select, cue }) {
+      const gather = cue("unified", 0.43);
+      reveal(".scatter", 0, { y: 13, scale: 0.91, duration: 0.47, stagger: 0.17 });
+      reveal(".intro-heading, .intro-signal", 0.49, { y: 8, duration: 0.42, stagger: 0.1 });
       tl.to(
-        select(".employee"),
-        { scale: 1.035, duration: 1.65, ease: "sine.inOut" },
-        cue("unified"),
+        select(".intro-heading, .intro-signal"),
+        { opacity: 0, y: -9, duration: 0.3 },
+        gather - 0.07,
       );
-    },
-    2({ tl, reveal, select, cut, cue }) {
-      reveal(".laptop", cut, { y: 11, scale: 0.9, duration: 0.49 });
       tl.to(
-        select(".laptop"),
-        { scale: 1.065, duration: 4.4, ease: "sine.inOut" },
-        cue("platform", 0.12),
+        select(".scatter span, .scatter small"),
+        {
+          opacity: 0,
+          duration: 0.17,
+          ease: "sine.inOut",
+        },
+        gather + 0.25,
       );
+      tl.to(
+        select(".scatter"),
+        {
+          x: (i) => [172, -171, 181, -178][i],
+          y: (i) => [110, 99, -89, -77][i],
+          scale: 0.14,
+          duration: 0.81,
+          stagger: 0.035,
+          ease: "power3.inOut",
+        },
+        gather,
+      );
+      tl.to(select(".scatter"), { opacity: 0, duration: 0.23, stagger: 0.035 }, gather + 0.56);
+      reveal(".intro-seed", gather + 0.7, { scale: 0.4, duration: 0.24 });
+      tl.to(select(".intro-seed"), { scale: 1.52, opacity: 0, duration: 0.3 }, gather + 0.94);
+      reveal(".intro-device", gather + 0.88, { y: 13, scale: 0.61, duration: 0.57 });
+      reveal(".intro-brand", gather + 1.23, { y: 8, duration: 0.34 });
     },
-    3({ reveal, cue, cut }) {
-      reveal(".module-brand", cut, { scale: 0.91 });
-      [0.08, 0.21, 0.32, 0.51, 0.68, 0.8].forEach((fraction, i) => {
-        reveal(`.m${i + 1}`, cue("modules", fraction), { y: 9, scale: 0.94 });
+    2({ tl, reveal, select, voiceStart }) {
+      tl.to(
+        select(".intro-device"),
+        {
+          scale: 1.036,
+          duration: 1.44,
+          repeat: 1,
+          yoyo: true,
+          ease: "sine.inOut",
+        },
+        0.18,
+      );
+      tl.to(
+        select(".intro-device"),
+        {
+          x: -91,
+          scale: 0.73,
+          duration: 0.69,
+          ease: "power3.inOut",
+        },
+        voiceStart + 2.71,
+      );
+      [3.52, 4.22, 4.74].forEach((at, i) => {
+        reveal(`.intro-pillar:nth-child(${i + 1})`, voiceStart + at, {
+          x: 19,
+          y: 4,
+          duration: 0.39,
+        });
       });
-      reveal(".module-lines", cue("linked"));
     },
-    4({ tl, reveal, select, cue, cut, bars }) {
-      const revenue = cue("revenue");
-      const volume = cue("volume");
-      reveal(".app", cut, { y: 9, scale: 0.95 });
-      reveal(".revenue-pane", revenue);
-      tl.fromTo(
-        select(".revenue-pane"),
-        { scale: 0.96 },
-        { scale: 1.025, duration: 0.47, ease: "power2.out" },
-        revenue,
-      );
-      bars(".revenue-pane .bar", revenue + 0.13);
-      reveal(".revenue-pane .trend", revenue + 0.49);
-      reveal(".revenue-pane .metric-value, .revenue-pane .metric-growth", volume - 0.7, {
-        duration: 0.2,
+    3({ reveal, cue, cut, voiceStart }) {
+      reveal(".module-brand", cut, { scale: 0.91, duration: 0.32 });
+      // The last icon is already at rest by the 19-second review point.
+      [0.18, 0.72, 1.34, 2.04, 2.66, 3.22].forEach((at, i) => {
+        reveal(`.m${i + 1}`, voiceStart + at, { y: 8, duration: 0.3 });
       });
-      tl.set(select(".revenue-pane, .revenue-title"), { opacity: 0 }, volume);
-      tl.set(select(".revenue-nav"), { backgroundColor: "transparent", fontWeight: "400" }, volume);
-      tl.set(select(".volume-nav"), { backgroundColor: "#2a7553", fontWeight: "700" }, volume);
-      reveal(".volume-title, .volume-pane", volume);
-      bars(".volume-pane .bar", volume + 0.06);
-      reveal(".volume-pane .metric-value, .volume-pane .metric-growth", volume + 0.55);
-      reveal(".volume-pane .target-strip", cue("volume", 0.21), { y: 5 });
-      reveal(".volume-pane .filter-strip:not(.target-strip)", cue("volume", 0.42), { y: 5 });
-      reveal(".target-line", cue("targets", 0.44), { scaleX: 0, duration: 0.52 });
-      tl.to(
-        select(".target-strip span:last-child"),
-        { backgroundColor: "#c5ecd3", duration: 0.32 },
-        cue("targets"),
-      );
+      reveal(".module-lines", cue("linked"), { duration: 0.43 });
+    },
+    4({ tl, reveal, select, cut, voiceStart }) {
+      reveal(".app", cut, { y: 10, scale: 0.96, duration: 0.42 });
+      const entries = [
+        ["revenue", 0.22],
+        ["volume", 1.62],
+        ["kpi", 2.1],
+        ["growth", 2.96],
+        ["time", 3.58],
+        ["area", 4.02],
+        ["province", 4.4],
+        ["products", 4.88],
+        ["customer", 5.7],
+        ["trend", 6.74],
+        ["compare", 7.56],
+        ["target", 9.16],
+      ];
+      entries.forEach(([key, offset], index) => {
+        const at = voiceStart + offset;
+        const card = `[data-focus="${key}"]`;
+        if (index > 0) {
+          const previous = `[data-focus="${entries[index - 1][0]}"]`;
+          tl.to(
+            select(previous),
+            { opacity: 0, y: -3, duration: 0.11, ease: "power1.in" },
+            at - 0.11,
+          );
+        }
+        reveal(card, at, { y: 9, scale: 0.979, duration: 0.25 });
+        const bars = select(`${card} .focus-bars i`);
+        if (bars.length) {
+          tl.fromTo(
+            bars,
+            { scaleY: 0.02 },
+            {
+              scaleY: 1,
+              duration: 0.3,
+              stagger: 0.03,
+              ease: "power3.out",
+            },
+            at + 0.06,
+          );
+        }
+        const meter = select(`${card} .focus-meter i`);
+        if (meter.length) {
+          tl.fromTo(
+            meter,
+            { scaleX: 0 },
+            { scaleX: 1, duration: 0.37, ease: "power3.out" },
+            at + 0.07,
+          );
+        }
+      });
     },
     5({ tl, reveal, select, cue, cut }) {
       reveal(".team-profile", cut, { y: 13 });
@@ -69,26 +139,51 @@
       tl.set(select(".rep-b"), { backgroundColor: "#e0f7ea", borderColor: "#2c925b" }, assign);
       reveal(".checkmark, .assignment", assign, { y: 4, stagger: 0.13 });
     },
-    6({ tl, reveal, select, cue, cut, popupSequence }) {
-      reveal(".app", cut, { y: 5, duration: 0.26 });
-      reveal(".customer-card", cue("profile", 0.22), { scale: 0.91 });
-      const click = cue("details") - 0.25;
-      reveal(".cursor", click - 0.43, { x: 55, y: 16, duration: 0.37 });
-      tl.to(select(".cursor"), { scale: 0.82, duration: 0.08, repeat: 1, yoyo: true }, click);
-      tl.to(select(".cursor"), { opacity: 0, duration: 0.16 }, click + 0.18);
-      tl.to(select(".customer-card"), { scale: 0.66, y: 15, duration: 0.28 }, click);
-      reveal(".customer-links", click + 0.19);
-      ["info", "farm", "history", "products", "sales", "volume"].forEach((key, i) => {
-        const fraction = [0, 0.07, 0.35, 0.57, 0.79, 0.89][i];
-        reveal(`[data-detail="${key}"]`, cue("details", fraction), { y: 4, duration: 0.24 });
-      });
+    6({ tl, reveal, select, cue, cut, popupSequence, voiceStart }) {
+      reveal(".app", cut, { y: 8, scale: 0.975, duration: 0.4 });
+      reveal(".customer-card", cue("profile", 0.22), { y: 8, scale: 0.94, duration: 0.39 });
+      const click = cue("details") - 0.48;
+      reveal(".cursor", click - 0.47, { x: 47, y: 19, duration: 0.4 });
+      tl.to(select(".cursor"), { scale: 0.86, duration: 0.1 }, click);
+      tl.to(select(".cursor"), { opacity: 0, duration: 0.13 }, click + 0.1);
+      tl.set(select(".click-ring"), { opacity: 0.72, scale: 0.56 }, click);
       tl.to(
-        select(".detail-grid, .customer-card, .customer-links"),
-        { opacity: 0, duration: 0.18 },
-        cue("overview"),
+        select(".click-ring"),
+        {
+          opacity: 0,
+          scale: 2.12,
+          duration: 0.36,
+          ease: "power2.out",
+        },
+        click,
       );
+      tl.to(
+        select(".customer-card"),
+        {
+          scale: 0.69,
+          x: -133,
+          y: -85,
+          duration: 0.42,
+          ease: "power3.inOut",
+        },
+        click + 0.03,
+      );
+
+      const details = [
+        ["info", cue("details") + 0.02],
+        ["farm", voiceStart + 3.86],
+        ["history", voiceStart + 5.5],
+        ["products", voiceStart + 6.38],
+        ["sales", voiceStart + 7.4],
+        ["volume", voiceStart + 7.96],
+      ];
+      details.forEach(([key, at]) => {
+        reveal(`[data-detail="${key}"]`, at, { y: 9, scale: 0.96, duration: 0.32 });
+      });
+      const overview = cue("overview");
+      tl.to(select(".detail-grid"), { opacity: 0, y: -4, duration: 0.17 }, overview);
       popupSequence([
-        ["overview", cue("overview")],
+        ["overview", overview + 0.17],
         ["needs", cue("needs")],
         ["potential", cue("potential")],
       ]);
@@ -143,6 +238,11 @@
         { borderColor: "#53a97c", duration: 0.4, stagger: 0.1 },
         cue("decisions"),
       );
+      tl.to(
+        select(".trend"),
+        { stroke: "#136b42", strokeWidth: 4, duration: 0.38, ease: "sine.inOut" },
+        cue("decisions", 0.58),
+      );
     },
     9({ tl, reveal, select, cue, duration }) {
       ["search", "understand", "proactive", "efficient"].forEach((key) => {
@@ -168,19 +268,19 @@
     const id = `scene-${String(number).padStart(2, "0")}`;
     const art = document.getElementById(`${id}-art`);
     if (!art) throw new Error(`Missing BSDO scene artwork: ${id}`);
-    const { cut, cues, duration } = window.bsdoCues[number];
+    const { cut, cues, duration, voice_start: voiceStart } = window.bsdoCues[number];
     const tl = timeline(duration);
     const select = (selector) => Array.from(art.querySelectorAll(selector));
     const cue = (key, fraction = 0) => cues[key].at + cues[key].duration * fraction;
     const reveal = (selector, at, options = {}) => {
-      const { duration = 0.26, stagger = 0, ...from } = options;
+      const { duration = 0.34, stagger = 0, ...from } = options;
       const to = Object.fromEntries(
         Object.keys(from).map((key) => [key, key.startsWith("scale") ? 1 : 0]),
       );
       tl.fromTo(
         select(selector),
         { opacity: 0, ...from },
-        { opacity: 1, ...to, duration, stagger, ease: "power2.out" },
+        { opacity: 1, ...to, duration, stagger, ease: "power3.out" },
         at,
       );
     };
@@ -191,14 +291,24 @@
         const previous = entries[i - 1]?.[0];
         if (previous)
           tl.to(select(`[data-popup="${previous}"]`), { opacity: 0, duration: 0.12 }, at - 0.12);
-        reveal(`[data-popup="${key}"]`, at, { y: 6, duration: 0.18 });
+        reveal(`[data-popup="${key}"]`, at, { y: 8, scale: 0.97, duration: 0.25 });
       });
 
-    if (cut) {
+    if (cut && select(".title").length) {
+      tl.to(
+        select(".title h1, .title .subhead, .title .accent"),
+        {
+          opacity: 0,
+          y: -5,
+          duration: 0.14,
+          ease: "sine.inOut",
+        },
+        cut - 0.14,
+      );
       tl.set(select(".title"), { opacity: 0 }, cut);
       tl.set(select(".content"), { opacity: 1 }, cut);
     }
-    draw[number]({ tl, select, reveal, bars, cue, cut, duration, popupSequence });
+    draw[number]({ tl, select, reveal, bars, cue, cut, duration, popupSequence, voiceStart });
     register(id, tl);
   }
 

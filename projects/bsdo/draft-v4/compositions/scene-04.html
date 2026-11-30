@@ -16,76 +16,93 @@
         <div class="app reveal">
           <aside class="sidebar">
             <strong class="side-brand">BSDO</strong><span class="side-sub">Business Platform</span
-            ><span class="side-item">Tổng quan</span
-            ><span class="side-item active revenue-nav">Doanh số</span
-            ><span class="side-item volume-nav">Sản lượng</span
-            ><span class="side-item">Đội ngũ</span><span class="side-item">Customer 360</span
-            ><span class="side-item">CRM</span>
+            ><span class="side-item">Tổng quan</span><span class="side-item active">Doanh số</span
+            ><span class="side-item">Sản lượng</span><span class="side-item">Đội ngũ</span
+            ><span class="side-item">Customer 360</span><span class="side-item">CRM</span>
           </aside>
           <main class="app-main">
             <div class="app-header">
-              <h2 class="metric-title">
-                <span class="revenue-title">Doanh số</span
-                ><span class="volume-title reveal">Sản lượng</span>
-              </h2>
+              <h2>Phân tích kinh doanh</h2>
               <span class="window-controls" aria-hidden="true">– □ ×</span>
             </div>
-            <div class="metric-pane revenue-pane reveal">
-              <div class="metric-summary">
-                <div>
-                  <small>Tổng doanh số</small><b class="metric-value reveal">1.256 tỷ VNĐ</b>
+            <div class="sales-focus">
+              <article class="focus-popup tile reveal tone-green" data-focus="revenue">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Doanh số</h3>
+                <strong>1.256 tỷ VNĐ</strong>
+                <p>Tổng doanh số</p>
+                <div class="focus-bars" aria-hidden="true">
+                  <i style="--h: 26%"></i><i style="--h: 44%"></i><i style="--h: 39%"></i
+                  ><i style="--h: 65%"></i><i style="--h: 76%"></i><i style="--h: 94%"></i>
                 </div>
-                <span class="badge metric-growth reveal">▲ 12,8%</span>
-              </div>
-              <div class="chart">
-                <i class="bar" style="--h: 24%"></i><i class="bar" style="--h: 40%"></i
-                ><i class="bar" style="--h: 48%"></i><i class="bar" style="--h: 57%"></i
-                ><i class="bar" style="--h: 73%"></i><i class="bar" style="--h: 84%"></i
-                ><svg
-                  class="trend reveal"
-                  viewBox="0 0 360 100"
-                  preserveAspectRatio="none"
-                  aria-hidden="true"
-                >
-                  <polyline points="29,70 89,58 151,62 208,42 270,33 331,17" />
+              </article>
+              <article class="focus-popup tile reveal tone-blue" data-focus="volume">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Sản lượng</h3>
+                <strong>28.450 tấn</strong>
+                <p>Tổng sản lượng</p>
+                <div class="focus-bars" aria-hidden="true">
+                  <i style="--h: 26%"></i><i style="--h: 44%"></i><i style="--h: 39%"></i
+                  ><i style="--h: 65%"></i><i style="--h: 76%"></i><i style="--h: 94%"></i>
+                </div>
+              </article>
+              <article class="focus-popup tile reveal tone-violet" data-focus="kpi">
+                <h3><i class="focus-dot" aria-hidden="true"></i>KPI</h3>
+                <strong>92%</strong>
+                <p>Mức hoàn thành</p>
+                <div class="focus-meter" aria-hidden="true"><i></i></div>
+              </article>
+              <article class="focus-popup tile reveal tone-amber" data-focus="growth">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Tăng trưởng</h3>
+                <strong>+12,8%</strong>
+                <p>So với kỳ trước</p>
+                <svg class="focus-curve" viewBox="0 0 100 58" aria-hidden="true">
+                  <path d="M3 51 23 37 41 40 64 19 79 22 97 5" />
                 </svg>
-              </div>
-              <div class="chart-labels">
-                <span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span
-                ><span>T6</span>
-              </div>
-              <div class="filter-strip reveal">
-                <span>Thời gian</span><span>Khu vực</span><span>Tỉnh thành</span
-                ><span>Sản phẩm</span><span>Khách hàng</span>
-              </div>
-              <div class="filter-strip target-strip reveal">
-                <span>KPI</span><span>Tăng trưởng</span><span>Kết quả ↔ Mục tiêu</span>
-              </div>
-            </div>
-            <div class="metric-pane volume-pane reveal">
-              <div class="metric-summary">
-                <div>
-                  <small>Tổng sản lượng</small><b class="metric-value reveal">28.450 tấn</b>
-                </div>
-                <span class="badge metric-growth reveal">▲ 9,6%</span>
-              </div>
-              <div class="chart">
-                <i class="target-line reveal" aria-hidden="true"></i>
-                <i class="bar" style="--h: 30%"></i><i class="bar" style="--h: 46%"></i
-                ><i class="bar" style="--h: 51%"></i><i class="bar" style="--h: 64%"></i
-                ><i class="bar" style="--h: 77%"></i><i class="bar" style="--h: 94%"></i>
-              </div>
-              <div class="chart-labels">
-                <span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span
-                ><span>T6</span>
-              </div>
-              <div class="filter-strip reveal">
-                <span>Thời gian</span><span>Khu vực</span><span>Tỉnh thành</span
-                ><span>Sản phẩm</span><span>Khách hàng</span>
-              </div>
-              <div class="filter-strip target-strip reveal">
-                <span>KPI</span><span>Tăng trưởng</span><span>Kết quả ↔ Mục tiêu</span>
-              </div>
+              </article>
+              <article class="focus-popup tile reveal tone-blue" data-focus="time">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Thời gian</h3>
+                <strong>T1 → T6</strong>
+                <p>6 kỳ báo cáo</p>
+              </article>
+              <article class="focus-popup tile reveal tone-green" data-focus="area">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Khu vực</h3>
+                <strong>Bắc · Trung · Nam</strong>
+                <p>3 khu vực</p>
+              </article>
+              <article class="focus-popup tile reveal tone-violet" data-focus="province">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Tỉnh thành</h3>
+                <strong>Đồng Nai</strong>
+                <p>Ví dụ theo địa bàn</p>
+              </article>
+              <article class="focus-popup tile reveal tone-amber" data-focus="products">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Sản phẩm</h3>
+                <strong>Thức ăn · Thú y</strong>
+                <p>2 nhóm sản phẩm</p>
+              </article>
+              <article class="focus-popup tile reveal tone-rose" data-focus="customer">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Khách hàng</h3>
+                <strong>Khách hàng A</strong>
+                <p>Ví dụ theo hồ sơ</p>
+              </article>
+              <article class="focus-popup tile reveal tone-blue" data-focus="trend">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Xu hướng</h3>
+                <strong>Tăng qua 6 kỳ</strong>
+                <p>Doanh số theo thời gian</p>
+                <svg class="focus-curve" viewBox="0 0 100 58" aria-hidden="true">
+                  <path d="M3 51 23 37 41 40 64 19 79 22 97 5" />
+                </svg>
+              </article>
+              <article class="focus-popup tile reveal tone-violet" data-focus="compare">
+                <h3><i class="focus-dot" aria-hidden="true"></i>So sánh kết quả</h3>
+                <strong>92%</strong>
+                <p>Kết quả so với mục tiêu</p>
+                <div class="focus-meter" aria-hidden="true"><i></i></div>
+              </article>
+              <article class="focus-popup tile reveal tone-green" data-focus="target">
+                <h3><i class="focus-dot" aria-hidden="true"></i>Mục tiêu</h3>
+                <strong>100%</strong>
+                <p>Kế hoạch kỳ tới</p>
+                <div class="focus-meter" aria-hidden="true"><i></i></div>
+              </article>
             </div>
           </main>
         </div>

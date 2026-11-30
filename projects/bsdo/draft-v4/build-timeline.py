@@ -62,7 +62,7 @@ def main():
         if scene in (4, 6, 10):
             cue, offset, filename, effect_length = {
                 4: ("volume", 0, "pop", 0.25),
-                6: ("details", -0.25, "click-soft", 0.20),
+                6: ("details", -0.48, "click-soft", 0.20),
                 10: ("tagline", 0, "chime", 1.15),
             }[scene]
             effects.append(audio(f"sfx-{scene:02}", f"assets/{filename}.mp3",

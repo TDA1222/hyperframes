@@ -1,6 +1,6 @@
 # BSDO V4 · Bản nháp có lời đọc
 
-Storyboard V4 đã duyệt nằm trong [approved-v4](../approved-v4/storyboard.json). Bản dựng gồm 10 phần, tương ứng 24 khung storyboard. Ảnh nhân viên được cắt từ khung 02. Font, GSAP và ba hiệu ứng âm thanh lấy từ V2. Số liệu, khách hàng và giao diện trên màn hình dùng dữ liệu minh họa.
+Storyboard V4 đã duyệt nằm trong [approved-v4](../approved-v4/storyboard.json). Bản dựng gồm 10 phần. Motion đã cập nhật theo lượt duyệt sau V4, với mở đầu liên tục từ dữ liệu rời rạc sang màn hình BSDO. Font, GSAP và ba hiệu ứng âm thanh lấy từ V2. Số liệu, khách hàng và giao diện trên màn hình dùng dữ liệu minh họa.
 
 ## Mốc xem nhanh
 
@@ -17,11 +17,16 @@ Storyboard V4 đã duyệt nằm trong [approved-v4](../approved-v4/storyboard.j
 | 01:25.77  | Bốn giá trị           | 22–23    |
 | 01:31.63  | Thương hiệu kết thúc  | 24       |
 
+## Tham khảo chuyển động
+
+- Cách hướng nhiều lớp về cùng tâm và phân biệt lớp bằng màu sáng. [Webflow · A New Era of No Code](https://www.ordinaryfolk.co/project/webflow-a-new-era-of-no-code), [Webflow Ecommerce](https://www.ordinaryfolk.co/project/webflow-ecommerce), [Webflow · Welcome to the Age of No Code](https://www.ordinaryfolk.co/project/webflow-welcome-to-the-age-of-no-code)
+- Cách giữ khung giao diện làm điểm tựa trong khi từng lớp nội dung xuất hiện theo thao tác. [Framer](https://www.framer.com/), [Slack Channels](https://a.slack-edge.com/5cb5052/marketing/img/homepage/revamped-25/hero/hp-channels.mp4), [Slack Workflows](https://a.slack-edge.com/5cb5052/marketing/img/homepage/revamped-25/hero/hp-workflows.mp4)
+
 ## Chỉnh sửa và xuất lại 360p
 
 - Cài Git LFS và chạy `git lfs pull` để lấy MP4, audio và font trên bản checkout mới.
 - Sửa bố cục và nội dung trong `compositions/` và `assets/style.css`. Sửa chuyển động trong `assets/motion.js`.
-- `assets/voice/` có 10 tệp FLAC. `voice-timings.json` lưu thời điểm và độ dài từng cụm đọc trong tệp tương ứng. `assets/cues.js` và `timeline.json` đưa các mốc này vào hình. Vị trí của từng từ trong một cụm dài được ước lượng từ thời lượng cụm.
+- `assets/voice/` có 10 tệp FLAC. `voice-timings.json` lưu thời điểm và độ dài từng cụm đọc trong tệp tương ứng. `assets/cues.js` và `timeline.json` đưa các mốc này vào hình. Các mốc từ chính cho đoạn doanh số và Customer 360 được căn thêm bằng nhận dạng lời đọc cục bộ. Các phần khác bám theo mốc cụm đọc.
 - Voice dùng VieNeu 3.8.5, model [VieNeu-TTS-v3-Turbo](https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo), preset **Adam** (nam miền Nam, giọng tự nhiên). `narration-cues.json` giữ nguyên lời V4. Bộ tạo voice phiên âm một số tên tiếng Anh và chữ viết tắt cho máy đọc.
 - Khi cần tạo lại audio, cài `vieneu==3.8.5` trong môi trường Python riêng rồi chạy `python generate-voice.py --cache /đường/dẫn/cache` trong thư mục này. Lần đầu cần tải checkpoint và codec.
 - Chạy `python build-timeline.py` trong thư mục này sau khi thay đổi mốc voice. Các lệnh sau chạy từ thư mục gốc của repo đã build.
